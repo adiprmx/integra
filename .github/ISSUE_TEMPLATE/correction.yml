@@ -1,0 +1,57 @@
+name: Koreksi item
+description: Laporkan item yang duplikat, salah tempat, ambigu, atau ejaannya tidak konsisten.
+title: "fix: "
+labels: ["correction", "triage"]
+body:
+  - type: dropdown
+    id: jenis
+    attributes:
+      label: Jenis koreksi
+      options:
+        - Duplikat (item sama muncul dua kali)
+        - Salah bagian (item lebih tepat di bagian lain)
+        - Ambigu (maksud item bisa ditafsirkan berbeda)
+        - Ejaan tidak konsisten
+        - Item tidak relevan untuk produk web
+        - Lainnya
+    validations:
+      required: true
+
+  - type: input
+    id: item
+    attributes:
+      label: Item yang dikoreksi
+      placeholder: "copy persis nama item yang ada di checklist"
+    validations:
+      required: true
+
+  - type: input
+    id: bagian
+    attributes:
+      label: Bagian
+      placeholder: "01, 02, 03, 04, 05, atau 06"
+    validations:
+      required: true
+
+  - type: textarea
+    id: masalah
+    attributes:
+      label: Apa masalahnya
+    validations:
+      required: true
+
+  - type: textarea
+    id: usul
+    attributes:
+      label: Usulan perbaikan
+      description: Kalau perlu mengganti nama item, tulis nama barunya persis.
+
+  - type: checkboxes
+    id: cek
+    attributes:
+      label: Sebelum mengirim
+      options:
+        - label: Sudah memeriksa `data/checklist.json` dan `checklist/*.md`
+          required: true
+        - label: Saya tidak mengubah file apa pun tanpa pull request
+          required: true

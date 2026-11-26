@@ -1,0 +1,64 @@
+name: Usulan item baru
+description: Usulkan satu item yang belum ada di checklist.
+title: "feat: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Satu issue = satu item. Sebelum mengirim, cari dulu di `data/checklist.json` dan `checklist/*.md` — termasuk ejaan yang mirip.
+
+  - type: input
+    id: item
+    attributes:
+      label: Nama item
+      description: Satu baris, satu konsep. Huruf kecil, istilah teknis dalam bahasa Inggris asli.
+      placeholder: "webhook delivery log"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: bagian
+    attributes:
+      label: Bagian
+      options:
+        - "01 Shell global"
+        - "02 Landing / marketing"
+        - "03 Onboarding"
+        - "04 Dashboard aplikasi"
+        - "05 Developer-facing"
+        - "06 Lintas-potong"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alasan
+    attributes:
+      label: Mengapa item ini perlu
+      description: Masalah nyata yang diselesaikan item ini, bukan sekadar "produk lain punya".
+    validations:
+      required: true
+
+  - type: textarea
+    id: bukti
+    attributes:
+      label: Contoh produk yang sudah melakukannya
+      description: Satu atau dua contoh, sertakan tautan.
+
+  - type: textarea
+    id: duplikat
+    attributes:
+      label: Pemeriksaan duplikat
+      description: Sebut item serupa yang sudah ada (kalau ada) dan jelaskan bedanya.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: cek
+    attributes:
+      label: Sebelum mengirim
+      options:
+        - label: Sudah mencari di `data/checklist.json` dan `checklist/*.md`
+          required: true
+        - label: Ini satu item, bukan gabungan dua fitur
+          required: true

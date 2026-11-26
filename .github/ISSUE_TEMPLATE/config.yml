@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Pertanyaan pemakaian
+    url: https://github.com/adiprmx/integra/blob/main/SUPPORT.md
+    about: Cara memakai checklist, arti skor, dan pertanyaan umum.
+  - name: Temuan keamanan
+    url: https://github.com/adiprmx/integra/security/advisories/new
+    about: Laporkan secara privat, jangan lewat issue publik.
+  - name: Diskusi
+    url: https://github.com/adiprmx/integra/discussions
+    about: Ide, pertanyaan terbuka, dan pemakaian repo ini untuk produkmu.

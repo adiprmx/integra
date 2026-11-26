@@ -1,27 +1,32 @@
-## Deskripsi perubahan
+## Ringkasan
 
-<!-- Jelaskan apa yang diubah dan kenapa. Satu PR untuk satu tujuan. -->
+<!-- Apa yang diubah dan mengapa. Satu atau dua kalimat. -->
 
-## Bagian yang diubah
+## Jenis perubahan
 
-<!-- Centang bagian yang diubah. -->
+- [ ] Item checklist ditambah
+- [ ] Item checklist dihapus atau diganti nama
+- [ ] Koreksi koreksi/ejaan/duplikat
+- [ ] Dokumen
+- [ ] Skrip atau CI
+
+## Bagian yang tersentuh
 
 - [ ] 01 Shell global
-- [ ] 02 Landing/marketing
+- [ ] 02 Landing / marketing
 - [ ] 03 Onboarding
 - [ ] 04 Dashboard aplikasi
 - [ ] 05 Developer-facing
 - [ ] 06 Lintas-potong
-- [ ] Lainnya (docs, template, tooling — sebutkan di deskripsi)
 
-## Cek duplikat
+## Bukti
 
-- [ ] Saya sudah mengecek `data/checklist.json` — item yang ditambah/diubah bukan duplikat dari item yang sudah ada.
-- [ ] Saya sudah mengecek `checklist/*.md` — item yang ditambah/diubah bukan duplikat dari item yang sudah ada.
+<!-- Untuk item baru: contoh produk yang sudah melakukannya. Untuk koreksi duplikat: item apa yang dianggap sama. -->
 
-## Checklist
+## Verifikasi
 
-- [ ] Tidak ada bagian baru yang ditambahkan (repo ini tetap 6 bagian).
-- [ ] Tidak ada item yang dikarang tanpa dasar — setiap item baru punya alasan yang ditulis di deskripsi.
-- [ ] `data/checklist.json` dan `checklist/*.md` sudah konsisten satu sama lain (kalau keduanya diubah).
-- [ ] Angka total/Punya/Belum diperbarui kalau jumlah item berubah.
+- [ ] `python3 scripts/validate.py` lulus
+- [ ] `python3 scripts/build_context.py` dijalankan kalau `data/checklist.json` berubah
+- [ ] `python3 -m unittest discover -s tests -v` lulus
+- [ ] Perubahan `data/checklist.json` disertai perubahan di `checklist/*.md`
+- [ ] Satu topik saja dalam PR ini

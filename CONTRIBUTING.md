@@ -1,46 +1,96 @@
-# Contributing — Integra
+# Contributing
 
-Terima kasih mau berkontribusi. Aturan di bawah ini menjaga checklist tetap rapi, konsisten, dan bebas duplikat.
+Terima kasih mau berkontribusi. Repo ini tumbuh dari koreksi kecil: satu item yang lebih jelas, satu duplikat yang dibuang, satu ejaan yang disamakan. Semua itu berarti.
 
-## Cara tambah item baru tanpa duplikat
+Baca dulu [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
-1. **Cek dulu di `data/checklist.json` DAN di `checklist/*.md`.** Cari dua hal:
-   - ejaan yang **sama / persis**, dan
-   - ejaan yang **mirip** (beda kata tapi maksudnya sama, mis. `user menu` vs `menu pengguna`).
-2. **Jangan tambah kalau sudah ada** — termasuk kalau item itu sudah ada di **bagian lain dengan konteks yang sama**. Satu konsep = satu item, di satu bagian yang paling pas.
-3. Kalau item yang mirip sudah ada tapi konteksnya beda (mis. `search` di shell global vs `search` di dashboard), sebutkan perbedaannya dengan jelas di pull request.
-4. Kalau ragu apakah sesuatu itu duplikat atau bukan, ajukan issue dulu daripada langsung menambah.
+## Yang bisa dikerjakan
 
-## Format item baru
+| Jenis | Label | Cocok untuk |
+|---|---|---|
+| Ejaan, typo, konsistensi istilah | `good first issue` | Kontributor pertama |
+| Duplikat item antar bagian | `good first issue` | Kontributor pertama |
+| Item baru untuk bagian yang sudah ada | `enhancement` | Yang paham produknya |
+| Perbaikan dokumen atau skrip | `documentation`, `tooling` | Developer |
+| Laporan bug pada validator/CI | `bug` | Developer |
 
-- **Satu baris, satu item.** Tiap item ditulis sekali, dalam satu baris daftar.
-- **Ejaan konsisten.** Ikuti ejaan dan gaya penulisan item yang sudah ada di bagian itu (huruf kecil, istilah teknis dalam bahasa Inggris asli).
-- **Pemisah:** item di daftar item dipisah dengan `·`; item di daftar **Belum** dipisah dengan koma (`,`).
-- **Bahasa:** Bahasa Indonesia, dengan istilah teknis dalam bahasa Inggris asli (mis. `command palette`, `breadcrumb`, `webhook`, `dashboard`). Jangan menerjemahkan istilah teknis yang sudah umum dipakai.
-- **Satu konsep per item.** Jangan menggabungkan dua fitur yang berbeda dalam satu item.
+Tidak ada bagian ke-7. Repo ini selalu 6 bagian.
 
-## Cara update JSON
+## Aturan item
 
-- `data/checklist.json` adalah sumber kebenaran terstruktur — setiap perubahan di file `.md` **wajib** tercermin di JSON, dan sebaliknya.
-- **Ejaan item di JSON harus sama persis dengan di file `.md`** — karakter per karakter, termasuk huruf besar/kecil, tanda baca, dan spasi.
-- Tambahkan item baru ke array yang benar: `items` (semua item bagian itu), lalu ke `have` (kalau sudah Punya) atau `missing` (kalau masih Belum). Perbarui `order` hanya kalau urutan prioritas ikut berubah.
-- Setelah mengubah JSON, pastikan file tetap valid JSON (mis. jalankan `python3 -m json.tool data/checklist.json > /dev/null`).
+1. **Satu baris, satu item.** Satu konsep per item, jangan gabung dua fitur.
+2. **Cek duplikat dua tempat** — `data/checklist.json` dan `checklist/*.md`. Cari ejaan yang sama dan ejaan yang mirip (`user menu` vs `menu pengguna`).
+3. **Jangan tambah kalau sudah ada**, termasuk kalau ada di bagian lain dengan konteks sama.
+4. **Ejaan konsisten** dengan item lain di bagian itu: huruf kecil, istilah teknis dalam bahasa Inggris asli.
+5. **Ejaan di JSON harus identik** dengan di Markdown — karakter per karakter.
 
-## Cara ajukan pull request / issue
+Contoh yang baik:
 
-### Pull request
+```text
+webhook delivery log
+```
 
-1. Fork repo ini, buat branch baru dari `main`.
-2. Ubah **dua tempat sekaligus**: file `checklist/*.md` yang relevan DAN `data/checklist.json`.
-3. Di deskripsi pull request, tulis: item apa yang ditambah/diubah, di bagian mana, dan hasil cek duplikatmu.
-4. Satu pull request untuk satu topik — jangan campur banyak perubahan yang tidak berhubungan.
+Contoh yang ditolak:
 
-### Issue
+```text
+Webhook log dan retry manual sekaligus di UI
+```
 
-- **Usulan item baru:** tulis nama item, bagian yang diusulkan, dan kenapa item itu belum tercakup.
-- **Koreksi / duplikat:** tulis item yang bermasalah, file dan barisnya, dan ejaan yang diusulkan.
-- **Pertanyaan:** pakai issue juga — sertakan konteks yang cukup supaya bisa dijawab tanpa bolak-balik.
+Alasannya: dua konsep dalam satu item, huruf besar di awal, dan bercampur bahasa tanpa alasan.
 
-## Lisensi
+## Alur pull request
 
-Dengan berkontribusi, kamu menyetujui bahwa kontribusimu dilisensikan di bawah [lisensi MIT](LICENSE) repo ini.
+```bash
+# 1. fork lalu clone
+git clone https://github.com/<username>/integra && cd integra
+
+# 2. branch baru dari main
+git checkout -b fix/duplikat-01-shell-global
+
+# 3. ubah dua tempat sekaligus
+#    checklist/*.md  DAN  data/checklist.json
+
+# 4. verifikasi sebelum push
+python3 scripts/validate.py
+
+# 5. kalau mengubah data/checklist.json, regenerasi konteks
+python3 scripts/build_context.py
+
+# 6. commit dan push
+git commit -am "fix: buang duplikat breadcrumb di 01 shell global"
+git push origin fix/duplikat-01-shell-global
+```
+
+Lalu buka pull request ke `main`. Satu PR untuk satu topik.
+
+## Format commit
+
+Conventional Commits, pesan dalam bahasa Indonesia:
+
+```text
+feat: tambah item webhook bulk retry di 05
+fix: samakan ejaan command palette antara JSON dan Markdown
+docs: perjelas cara hitung skor di how-to-use
+chore: perbarui workflow validate
+```
+
+## Yang diperiksa otomatis
+
+CI menjalankan `python3 scripts/validate.py` pada setiap pull request. Yang digagalkan:
+
+- JSON tidak valid atau struktur bagian berubah.
+- Jumlah item per bagian tidak sama dengan tabel di README.
+- Item duplikat dalam satu bagian.
+- File `checklist/*.md` hilang atau jumlah bagian bukan 6.
+
+Peringatan (tidak menggagalkan CI) dikeluarkan untuk item `Punya`/`Belum` yang tidak ditemukan persis di daftar item. Anggap peringatan sebagai pekerjaan rumah, bukan gangguan.
+
+## Review
+
+- Satu approval dari maintainer cukup untuk perubahan dokumen.
+- Perubahan `data/checklist.json` butuh dua hal: validator lulus dan alasan yang jelas.
+- Kalau diskusi panjang, maintainer memutuskan berdasarkan prinsip: satu konsep = satu item, dan status `Punya` butuh bukti.
+
+## Lisensi kontribusi
+
+Dengan mengirim kontribusi, kamu menyetujui kontribusimu dilisensikan di bawah [MIT](LICENSE).

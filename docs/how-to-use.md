@@ -11,7 +11,7 @@ Checklist ini dipakai untuk mengaudit satu produk: apa yang sudah ada, apa yang 
 | 05 | Developer-facing |
 | 06 | Lintas-potong |
 
-Status awal repo ini: **Punya 35, Belum 637**.
+Status awal repo ini: **Punya 35, Belum 943**.
 
 ## Format hasil
 
@@ -62,6 +62,24 @@ Urutan:
 
 Sebut bagian dengan nomornya (01–06), bukan hanya namanya. Sertakan jumlah Punya dan Belum. Simpan laporan di tempat yang disepakati tim — file ini hanya menjelaskan caranya, bukan tempat menyimpan laporan.
 
+## Skor
+
+Skor satu bagian = jumlah **Punya** dibagi jumlah item bagian itu.
+
+Jangan menjumlahkan skor semua bagian menjadi satu angka. Satu bagian kosong tidak boleh tertutup oleh bagian lain yang sudah lengkap.
+
+Contoh: bagian 01 Punya 6 dari 125 item = skor 4,8%. Itu angka yang dipakai untuk memutuskan prioritas, bukan skor total repo.
+
+## Ekspor untuk spreadsheet
+
+```bash
+python3 scripts/export.py --format csv > checklist.csv
+python3 scripts/export.py --format csv --section 03 > onboarding.csv
+python3 scripts/export.py --format json --section 05
+```
+
+Status tiap item di ekspor: `punya`, `belum`, atau `tidak-diketahui` (item yang belum masuk daftar Punya maupun Belum).
+
 ## Untuk AI agent
 
-AI yang membantu audit wajib mengikuti `docs/ai-instructions.md`. Istilah yang dipakai di checklist dijelaskan di `docs/glossary.md`.
+AI yang membantu audit wajib mengikuti `docs/ai-instructions.md`. Istilah yang dipakai di checklist dijelaskan di `docs/glossary.md`. Prompt siap tempel ada di `docs/prompt-templates.md`.

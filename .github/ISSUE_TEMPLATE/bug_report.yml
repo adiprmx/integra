@@ -1,0 +1,58 @@
+name: Bug pada skrip atau CI
+description: Validator gagal, workflow error, atau file konteks tidak bisa dibangun.
+title: "bug: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih sudah melapor. Untuk temuan keamanan, jangan pakai formulir ini — ikuti [SECURITY.md](../blob/main/SECURITY.md).
+
+  - type: textarea
+    id: apa
+    attributes:
+      label: Apa yang terjadi
+      description: Perilaku yang kamu lihat, bukan yang kamu harapkan.
+    validations:
+      required: true
+
+  - type: textarea
+    id: harapan
+    attributes:
+      label: Apa yang seharusnya terjadi
+    validations:
+      required: true
+
+  - type: textarea
+    id: langkah
+    attributes:
+      label: Langkah reproduksi
+      placeholder: |
+        1. git clone ...
+        2. python3 scripts/validate.py
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Output error
+      description: Tempel apa adanya, jangan diringkas.
+      render: shell
+
+  - type: input
+    id: lingkungan
+    attributes:
+      label: Lingkungan
+      placeholder: "Ubuntu 24.04, Python 3.12.3"
+
+  - type: checkboxes
+    id: cek
+    attributes:
+      label: Sebelum mengirim
+      options:
+        - label: Sudah menjalankan `python3 scripts/validate.py` dan menempelkan outputnya
+          required: true
+        - label: Sudah mencari issue serupa
+          required: true
