@@ -11,3 +11,5 @@
 *.jpg  binary
 *.jpeg binary
 *.zip  binary
+
+*.svg  text eol=lf

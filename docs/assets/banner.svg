@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Integra — project context and product completeness checklist">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#ffffff" opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#accent)"/>
+
+  <g transform="translate(72 76)">
+    <text x="0" y="0" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#64748b">BUILT ON CONTEXT, NOT GUESSES</text>
+    <text x="0" y="72" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2.5" fill="#f8fafc">integra</text>
+    <circle cx="292" cy="44" r="7" fill="url(#accent)"/>
+    <text x="0" y="116" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#94a3b8">Project context and a product completeness checklist.</text>
+    <text x="0" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#64748b">1006 items · 6 sections · ordered work · MIT</text>
+  </g>
+
+  <g transform="translate(878 62)">
+    <rect x="0" y="0" width="330" height="196" rx="16" fill="#0f172a" stroke="#1e293b"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">
+      <text x="22" y="34">01  shell global</text>
+      <text x="22" y="62">02  landing</text>
+      <text x="22" y="90">03  onboarding</text>
+      <text x="22" y="118">04  dashboard</text>
+      <text x="22" y="146">05  developer</text>
+      <text x="22" y="174">06  cross-cutting</text>
+    </g>
+    <g fill="#22d3ee" opacity="0.9">
+      <circle cx="300" cy="29" r="4"/>
+      <circle cx="300" cy="57" r="4"/>
+      <circle cx="300" cy="85" r="4"/>
+      <circle cx="300" cy="113" r="4"/>
+      <circle cx="300" cy="141" r="4"/>
+      <circle cx="300" cy="169" r="4"/>
+    </g>
+    <rect x="188" y="22" width="96" height="11" rx="5.5" fill="#1e293b"/>
+    <rect x="188" y="50" width="96" height="11" rx="5.5" fill="#1e293b"/>
+    <rect x="188" y="78" width="96" height="11" rx="5.5" fill="#1e293b"/>
+    <rect x="188" y="106" width="96" height="11" rx="5.5" fill="#1e293b"/>
+    <rect x="188" y="134" width="96" height="11" rx="5.5" fill="#1e293b"/>
+    <rect x="188" y="162" width="96" height="11" rx="5.5" fill="#1e293b"/>
+  </g>
+
+  <rect x="0" y="278" width="1280" height="42" fill="#0b1220" opacity="0.6"/>
+  <text x="72" y="305" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#64748b">github.com/adiprmx/integra</text>
+  <text x="1208" y="305" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#64748b">v1.0.0</text>
+</svg>
