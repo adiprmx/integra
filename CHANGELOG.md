@@ -16,10 +16,11 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/). Versi
 - Workflow CI `.github/workflows/validate.yml`.
 - `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, `ROADMAP.md`, `CITATION.cff`.
 - Issue form: bug, usulan item, koreksi item.
+- `docs/assets/`: banner, diagram alur, dan chart status (SVG lokal, tanpa aset eksternal).
 
 ### Diubah
 
-- `README.md` disusun ulang: posisi repo sebagai konteks proyek untuk AI, bukan sekadar daftar checklist.
+- `README.md` ditulis ulang dalam bahasa Inggris untuk audiens global, disertai visual dan definisi tegas Item / Have / Missing / Order.
 - `CONTRIBUTING.md` diperjelas: alur PR, format commit, hal yang diperiksa CI.
 - `ABOUT.md` diperbarui: deskripsi, topik, dan audiens.
 - `.github/PULL_REQUEST_TEMPLATE.md` memakai checklist verifikasi.
