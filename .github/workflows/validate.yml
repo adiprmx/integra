@@ -26,5 +26,6 @@ jobs:
       - name: Konteks harus mutakhir
         run: python3 scripts/build_context.py --check
 
-      - name: Cek tautan internal dokumen
-        run: python3 scripts/validate.py
+      - name: Test skrip
+        run: python3 -m unittest discover -s tests -v
+
