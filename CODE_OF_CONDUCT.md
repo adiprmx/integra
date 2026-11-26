@@ -1,54 +1,56 @@
-# Kode Etik Kontributor
+# Contributor Code of Conduct
 
-## Janji kami
+Bahasa Indonesia: [`CODE_OF_CONDUCT-ID.md`](CODE_OF_CONDUCT-ID.md)
 
-Kami sebagai anggota, kontributor, dan pemimpin berjanji membuat partisipasi di komunitas ini bebas dari pelecehan untuk semua orang, tanpa memandang usia, ukuran tubuh, disabilitas yang terlihat maupun tidak, etnis, karakteristik seks, identitas dan ekspresi gender, tingkat pengalaman, pendidikan, status sosial ekonomi, kebangsaan, penampilan pribadi, ras, agama, atau identitas dan orientasi seksual.
+## Our pledge
 
-Kami berjanji bertindak dan berinteraksi dengan cara yang mendukung komunitas yang terbuka, ramah, beragam, inklusif, dan sehat.
+We as members, contributors and maintainers pledge to make participation in this community free of harassment for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
-## Standar kami
+We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive and healthy community.
 
-Contoh perilaku yang membangun komunitas sehat:
+## Our standards
 
-- Menunjukkan empati dan kebaikan kepada orang lain.
-- Menghormati opini, sudut pandang, dan pengalaman yang berbeda.
-- Memberi dan menerima umpan balik yang membangun dengan lapang dada.
-- Menerima tanggung jawab, meminta maaf kepada yang terdampak kesalahan kita, dan belajar dari pengalaman.
-- Memprioritaskan yang terbaik untuk komunitas, bukan hanya untuk diri sendiri.
+Behaviour that builds that community:
 
-Contoh perilaku yang tidak dapat diterima:
+- Showing empathy and kindness toward other people.
+- Respecting differing opinions, viewpoints and experiences.
+- Giving and gracefully accepting constructive feedback.
+- Taking responsibility, apologising to those affected by our mistakes, and learning from them.
+- Focusing on what is best for the community, not only for ourselves.
 
-- Menggunakan bahasa atau citra seksual, dan perhatian seksual dalam bentuk apa pun.
-- Komentar merendahkan, menghina, atau menyerang pribadi.
-- Pelecehan publik maupun pribadi.
-- Menerbitkan informasi pribadi orang lain tanpa izin eksplisit.
-- Perilaku lain yang wajar dianggap tidak pantas dalam lingkungan profesional.
+Behaviour that is unacceptable:
 
-## Tanggung jawab penegakan
+- Sexualised language or imagery, and sexual attention of any kind.
+- Insulting, demeaning or personal attacks.
+- Public or private harassment.
+- Publishing someone else's private information without explicit permission.
+- Other conduct that would reasonably be considered inappropriate in a professional setting.
 
-Maintainer bertanggung jawab memperjelas dan menegakkan standar perilaku yang dapat diterima, dan akan mengambil tindakan yang tepat dan adil terhadap perilaku yang dianggap tidak pantas, mengancam, menyinggung, atau membahayakan.
+## Enforcement responsibilities
 
-Maintainer berhak menghapus, mengedit, atau menolak komentar, commit, kode, perubahan wiki, issue, dan kontribusi lain yang tidak sesuai kode etik ini, dan akan menyampaikan alasan moderasi bila perlu.
+Maintainers clarify and enforce these standards and will take fair, appropriate action in response to behaviour that is inappropriate, threatening, offensive or harmful.
 
-## Ruang lingkup
+Maintainers may remove, edit or reject comments, commits, code, wiki edits, issues and other contributions that do not align with this code, and will explain moderation decisions where useful.
 
-Kode etik ini berlaku di semua ruang komunitas repo ini, dan juga berlaku ketika seseorang secara resmi mewakili komunitas di ruang publik — misalnya memakai alamat email resmi, akun media sosial resmi, atau menjadi perwakilan di acara daring maupun luring.
+## Scope
 
-## Penegakan
+This code applies in all community spaces for this repo, and when an individual officially represents the community in public spaces, for example through an official email address, official social account, or as a representative at an online or offline event.
 
-Laporan perilaku kasar, pelecehan, atau perilaku tidak dapat diterima lain dapat disampaikan ke maintainer melalui issue privat atau kontak di profil [@adiprmx](https://github.com/adiprmx). Semua keluhan akan ditinjau dan diselidiki dengan cepat dan adil.
+## Enforcement
 
-Maintainer wajib menghormati privasi dan keamanan pelapor.
+Report abusive, harassing or otherwise unacceptable behaviour to the maintainer through a private issue or the contact on the [@adiprmx](https://github.com/adiprmx) profile. All complaints are reviewed and investigated promptly and fairly.
 
-## Pedoman penegakan
+Maintainers must respect the privacy and security of the reporter.
 
-1. **Koreksi** — komentar atau pesan yang tidak pantas dihapus, disertai penjelasan singkat. Permintaan maaf publik dapat diminta bila perlu.
-2. **Peringatan** — pelanggaran berulang atau satu insiden serius mendapat peringatan tertulis dengan konsekuensi bila berlanjut.
-3. **Larangan sementara** — larangan berinteraksi dengan komunitas untuk periode tertentu.
-4. **Larangan permanen** — larangan permanen berinteraksi dengan komunitas.
+## Enforcement guidelines
 
-Tingkat tindakan disesuaikan dengan dampak dan pola perilaku, bukan sekadar jumlah kejadian.
+1. **Correction** — the inappropriate comment or message is removed, with a short explanation. A public apology may be requested.
+2. **Warning** — a written warning with consequences for continued behaviour, for a repeat or serious incident.
+3. **Temporary ban** — a time-limited ban from interacting with the community.
+4. **Permanent ban** — permanent removal from community interaction.
 
-## Atribusi
+The response scales with impact and pattern, not with the number of incidents alone.
 
-Kode etik ini diadaptasi dari [Contributor Covenant](https://www.contributor-covenant.org), versi 2.1, tersedia di <https://www.contributor-covenant.org/version/2/1/code_of_conduct.html>.
+## Attribution
+
+Adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1, available at <https://www.contributor-covenant.org/version/2/1/code_of_conduct.html>.

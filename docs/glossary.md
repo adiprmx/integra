@@ -1,26 +1,54 @@
-# Glosarium
+# Glossary
 
-Definisi istilah kunci yang dipakai di checklist ini, supaya tidak ambigu. Satu istilah = satu definisi.
+Bahasa Indonesia: [`glossary-ID.md`](glossary-ID.md)
 
-| Istilah | Definisi |
-|---------|----------|
-| Punya | Status item yang sudah ada di produk dan terbukti berfungsi saat diaudit. |
-| Belum | Status item yang tidak ada di produk, atau ada tapi tidak berfungsi saat diaudit. |
-| Urutan | Nomor prioritas pengerjaan untuk item berstatus Belum; 1 dikerjakan paling dulu. Item Punya tidak masuk Urutan. |
-| Sandbox | Lingkungan uji terpisah dari produksi, tempat pengguna mencoba fitur tanpa mengubah data asli. |
-| Webhook | Pemberitahuan otomatis dari server ke URL yang didaftarkan pengguna setiap kali suatu peristiwa terjadi (misalnya pembayaran berhasil). |
-| API key | Kode rahasia yang dipakai aplikasi atau pengguna untuk membuktikan identitasnya saat memanggil API. |
-| Rate limit | Batas jumlah request ke API dalam jangka waktu tertentu; request yang melewati batas ditolak sementara. |
-| SSE | Server-Sent Events — cara server mengirim pembaruan ke browser secara terus-menerus lewat satu koneksi HTTP. |
-| OpenAPI | Spesifikasi standar untuk mendeskripsikan API (endpoint, parameter, respons) dalam format yang bisa dibaca mesin dan manusia. |
-| Playground | Halaman interaktif tempat pengguna mencoba API langsung dari browser, tanpa menulis kode sendiri. |
-| Workspace | Ruang kerja dalam produk yang mengelompokkan anggota, proyek, dan pengaturan dalam satu tim atau organisasi. |
-| Audit log | Catatan kronologis tentang siapa melakukan apa dan kapan di dalam produk, dipakai untuk penelusuran dan keamanan. |
-| Idempotency | Sifat sebuah operasi yang hasilnya sama walau request yang sama dikirim berulang kali; dipakai supaya retry tidak menimbulkan efek ganda (misalnya pembayaran terpotong dua kali). |
-| CORS | Cross-Origin Resource Sharing — aturan browser yang menentukan situs mana saja yang boleh memanggil API dari domain lain. |
-| CSP | Content Security Policy — aturan keamanan yang membatasi sumber daya apa saja (script, gambar, dan lain-lain) yang boleh dimuat halaman web. |
-| SLA | Service Level Agreement — janji tertulis tentang tingkat layanan, misalnya uptime minimum atau waktu respons dukungan. |
-| DPA | Data Processing Agreement — perjanjian tentang bagaimana data pribadi diproses, disimpan, dan dilindungi. |
-| PWA | Progressive Web App — aplikasi web yang bisa diinstal di perangkat dan dipakai seperti aplikasi native, termasuk bekerja offline. |
-| Churn | Persentase pengguna yang berhenti memakai produk dalam periode tertentu. |
-| Retention | Persentase pengguna yang tetap memakai produk dalam periode tertentu; kebalikan dari churn. |
+Terms used across the checklist. Definitions are short on purpose.
+
+## Core ideas
+
+| Term | Meaning |
+|---|---|
+| Item | One feature, written as one line. The unit of the checklist. |
+| Have | Status for an item that exists in the running product and works when used. Requires proof. |
+| Missing | Status for an item that is absent, half-built, or broken. The default status. |
+| Order | A ranked list of Missing items inside one section, number 1 first. |
+| Section | One of six groups of items. Sections are fixed at six. |
+| Score | `Have ÷ items` for one section. Never summed across sections. |
+
+## Product areas
+
+| Term | Meaning |
+|---|---|
+| Shell | The persistent frame around content: header, nav, search, notifications, footer. |
+| Landing | The public marketing surface: hero, proof, pricing, comparison, FAQ. |
+| Onboarding | Everything between signup and the first useful action: wizard, email flow, empty states. |
+| Dashboard | The signed-in product surface: navigation, tables, filters, charts, settings. |
+| Developer-facing | What integrators need: API keys, reference, playground, webhooks, status page, SDKs. |
+| Cross-cutting | Concerns that span every section: accessibility, security, performance, SEO, legal, observability. |
+
+## Technical terms
+
+| Term | Meaning |
+|---|---|
+| Command palette | Keyboard-first search and action launcher, usually ⌘K or Ctrl+K. |
+| Breadcrumb | Path of the current page inside the hierarchy, with clickable ancestors. |
+| Drawer | Panel that slides over content, used for navigation or detail views on mobile. |
+| Empty state | What a surface shows before any data exists, including the action that creates data. |
+| Skeleton | Placeholder shapes shown while content loads, sized like the real content. |
+| Toast | Transient message confirming an action, distinct from an inline error. |
+| Rate limit | A capped number of requests per time window, with headers telling the client when to retry. |
+| Idempotency key | Client-generated value that makes a repeated request safe to retry without duplicate side effects. |
+| Webhook | Server-to-server callback fired when an event happens. |
+| SSE | Server-Sent Events: one long HTTP connection streaming updates from server to browser. |
+| OpenAPI | Machine-readable description of an API: endpoints, parameters, responses. |
+| Playground | Interactive page for calling the API from the browser without writing code. |
+| Workspace | Container that groups members, projects and settings for one team or organisation. |
+| Audit log | Chronological record of who did what and when, used for investigation and compliance. |
+| CORS | Browser rule controlling which origins may call an API from a different domain. |
+| CSP | Content Security Policy: rules limiting which sources a page may load. |
+| SLA | Service Level Agreement: written commitment on uptime or support response time. |
+| DPA | Data Processing Agreement: how personal data is processed, stored and protected. |
+| PWA | Progressive Web App: installable web app that works offline. |
+| WCAG | Web Content Accessibility Guidelines. The checklist targets AA. |
+| Reduced motion | Browser preference that asks for animations to be removed or shortened. |
+| Churn | Share of users who stop using the product in a given period. |

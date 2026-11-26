@@ -1,41 +1,43 @@
-# Keamanan
+# Security
 
-## Permukaan risiko repo ini
+Bahasa Indonesia: [`SECURITY-ID.md`](SECURITY-ID.md)
 
-Integra hanya berisi dokumen dan skrip Python standard library. Tidak ada aplikasi berjalan, tidak ada dependency pihak ketiga, tidak ada kredensial.
+## Risk surface
 
-Yang tetap perlu diperhatikan:
+This repo holds documents and standard-library Python scripts. No running application, no third-party dependencies, no credentials.
 
-- **Skrip validator dan generator konteks** — dieksekusi di mesin kontributor dan di CI.
-- **`.github/workflows/`** — menjalankan perintah shell dengan akses ke repo.
-- **Tautan eksternal** — rujukan ke dokumentasi atau situs lain.
+What still matters:
 
-## Melaporkan masalah
+- **Scripts** — `scripts/validate.py`, `build_context.py`, `export.py` run on contributor machines and in CI.
+- **`.github/workflows/`** — runs shell commands with repo access.
+- **External links** — references in documentation.
 
-Untuk temuan yang berdampak nyata (misalnya workflow yang bisa dieksekusi ulang oleh orang luar, atau skrip yang menulis file di luar repo), laporkan secara privat:
+## Reporting
 
-1. Gunakan [Private vulnerability reporting](https://github.com/adiprmx/integra/security/advisories/new), atau
-2. Hubungi maintainer lewat kontak di profil [@adiprmx](https://github.com/adiprmx).
+For findings with real impact (a workflow someone else can re-trigger, a script writing outside the repo, a supply-chain issue):
 
-Jangan membuka issue publik untuk temuan yang belum diperbaiki.
+1. Use [private vulnerability reporting](https://github.com/adiprmx/integra/security/advisories/new), or
+2. Contact the maintainer through the profile at [@adiprmx](https://github.com/adiprmx).
 
-Sertakan: langkah reproduksi, versi commit, dampak yang terlihat, dan saran perbaikan bila ada.
+Do not open a public issue for an unfixed finding.
 
-## Yang kami janjikan
+Include: reproduction steps, commit hash, observed impact, and a suggested fix if you have one.
 
-| Tahap | Target |
+## What to expect
+
+| Stage | Target |
 |---|---|
-| Konfirmasi laporan diterima | 3 hari kerja |
-| Penilaian awal dan dampak | 7 hari kerja |
-| Perbaikan atau mitigasi | 30 hari untuk temuan berdampak tinggi |
-| Kredit | Atas nama pelapor, kalau diinginkan |
+| Report acknowledged | 3 working days |
+| Initial assessment | 7 working days |
+| Fix or mitigation | 30 days for high impact |
+| Credit | Under your name, on request |
 
-## Di luar ruang lingkup
+## Out of scope
 
-- Kesalahan konten checklist (item kurang tepat, ejaan) — itu issue biasa, bukan temuan keamanan.
-- Masalah pada GitHub itu sendiri.
-- Rekayasa sosial terhadap maintainer.
+- Checklist content errors (wrong item, typo) — that is a normal issue.
+- Bugs in GitHub itself.
+- Social engineering against the maintainer.
 
-## Versi yang didukung
+## Supported versions
 
-Hanya branch `main` yang didukung. Repo ini tidak memelihara branch rilis terpisah.
+Only `main`. This repo does not maintain release branches.

@@ -1,68 +1,68 @@
-# Instruksi untuk AI Agent
+# AI agent instructions
 
-Instruksi ini berlaku untuk setiap AI agent yang membaca, mengaudit, atau mengubah repo ini. Versi ringkasnya ada di [`AGENTS.md`](../AGENTS.md).
+Bahasa Indonesia: [`ai-instructions-ID.md`](ai-instructions-ID.md)
 
-## Sumber kebenaran
+These rules apply to any AI agent that reads, audits or edits this repo. The short version is [`AGENTS.md`](../AGENTS.md).
 
-| Urutan | File | Peran |
+## Source of truth
+
+| Priority | File | Role |
 |---|---|---|
-| 1 | `data/checklist.json` | **Sumber mesin.** Kalau JSON dan Markdown berbeda, JSON yang menang. |
-| 2 | `checklist/*.md` | **Sumber manusia** — versi yang dibaca dan dicentang orang. |
-| 3 | `context/integra-context.md` | Ringkasan gabungan, hasil generate. Jangan diedit manual. |
-| 4 | `docs/how-to-use.md`, `docs/glossary.md` | Cara audit dan arti istilah. |
+| 1 | `data/checklist.json` | Machine source. If JSON and Markdown differ, JSON wins. |
+| 2 | `checklist/*.md` | Human source: the version people read and tick. |
+| 3 | `context/integra-context.md` | Generated combined context. Do not hand-edit. |
+| 4 | `docs/how-to-use.md`, `docs/glossary.md` | How to audit, what terms mean. |
 
-## Aturan yang tidak boleh dilanggar
+## Rules that do not bend
 
-- **Jangan karang item baru.** Item hanya yang tercantum di `data/checklist.json` dan `checklist/*.md`.
-- **Jangan tambah bagian baru.** Repo ini hanya punya 6 bagian, dan tidak boleh ada bagian 7:
+- **Do not invent items.** Only items listed in `data/checklist.json` and `checklist/*.md`.
+- **Do not add a section.** Six exist, and a seventh is never allowed:
   - 01 Shell global
-  - 02 Landing/marketing
+  - 02 Landing / marketing
   - 03 Onboarding
-  - 04 Dashboard aplikasi
+  - 04 Dashboard
   - 05 Developer-facing
-  - 06 Lintas-potong
-- **Jangan klaim item ada kalau tidak terbukti.** Status Punya hanya boleh diberikan kalau item itu terbukti ada dan berfungsi di produk yang diaudit. Kalau tidak terbukti, statusnya Belum.
-- **Jangan ubah angka resmi tanpa bukti.** Angka resmi repo: total 1006 item, Punya 35, Belum 943. Angka ini hanya berubah lewat PR yang disetujui dan lolos validator, bukan dari hasil audit sepihak.
+  - 06 Cross-cutting
+- **Do not claim an item exists without proof.** `Have` only when the item is present and working in the audited product. Otherwise `Missing`.
+- **Do not change the official numbers without evidence.** Current: 1006 items, 35 Have, 943 Missing. They change only through a reviewed pull request that passes the validator.
 
-## Cara melaporkan hasil audit
+## Audit reporting
 
-1. Laporkan hasil dalam format **Punya/Belum/Urutan** yang sama seperti di checklist.
-2. Sebut bagian dengan nomornya (**01–06**), bukan hanya namanya.
-3. Satu item hanya boleh punya satu status: Punya atau Belum.
-4. Item Punya tidak masuk Urutan. Urutan hanya berisi item Belum, diberi nomor 1, 2, 3, dan seterusnya.
-5. Sertakan jumlah Punya dan Belum per bagian yang diaudit.
-
-Contoh format laporan:
+1. Report in the Have / Missing / Order format, same as the checklist.
+2. Cite the section number (01–06), not only the name.
+3. One status per item.
+4. Have items never appear in Order. Order contains Missing items only, numbered from 1.
+5. Include Have and Missing counts for the audited section.
 
 ```text
-Bagian: 01 Shell global
-Punya: <jumlah>
-Belum: <jumlah>
-Urutan:
-1. <nama item>
-2. <nama item>
-3. <nama item>
+Section: 01 Shell global
+Have: <count>
+Missing: <count>
+Order:
+1. <item name>
+2. <item name>
+3. <item name>
 ```
 
-## Cara mengusulkan perubahan
+## Proposing changes
 
-- Item baru diusulkan lewat issue form **Usulan item baru** (`.github/ISSUE_TEMPLATE/new_item.yml`).
-- Koreksi diusulkan lewat issue form **Koreksi item** (`.github/ISSUE_TEMPLATE/correction.yml`).
-- Perubahan isi checklist dikirim lewat pull request dengan template PR yang tersedia.
-- Jangan langsung mengubah `data/checklist.json` atau `checklist/*.md` tanpa persetujuan lewat PR.
+- New items go through the **New item** issue form (`.github/ISSUE_TEMPLATE/new_item.yml`).
+- Corrections go through the **Correction** issue form (`.github/ISSUE_TEMPLATE/correction.yml`).
+- Content changes to the checklist go through a pull request using the repo's PR template.
+- Never edit `data/checklist.json` or `checklist/*.md` directly on the default branch.
 
-## Perintah verifikasi
+## Verification commands
 
 ```bash
-python3 scripts/validate.py                       # struktur, angka README, duplikat, tautan
-python3 scripts/build_context.py                  # regenerasi context/integra-context.md
-python3 scripts/build_context.py --check          # pastikan konteks masih mutakhir
-python3 -m unittest discover -s tests -v          # test skrip
-python3 scripts/export.py --format csv --section 03   # ekspor bagian 03
+python3 scripts/validate.py                       # structure, README numbers, duplicates, links
+python3 scripts/build_context.py                  # regenerate context/integra-context.md
+python3 scripts/build_context.py --check          # confirm the context is current
+python3 -m unittest discover -s tests -v          # script tests
+python3 scripts/export.py --format csv --section 03
 ```
 
-Kalau mengubah `data/checklist.json`, jalankan `build_context.py` dan sertakan hasil regenerasinya di PR yang sama.
+If you change `data/checklist.json`, run `build_context.py` and include the regenerated file in the same pull request. CI fails otherwise.
 
-## Prompt siap tempel
+## Prompt templates
 
-Template prompt per pekerjaan (landing, onboarding, dashboard, developer docs, audit, penilaian kesiapan) ada di [`docs/prompt-templates.md`](prompt-templates.md).
+Per-task prompts (landing, onboarding, dashboard, developer docs, audit, release readiness) live in [`prompt-templates.md`](prompt-templates.md).

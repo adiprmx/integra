@@ -1,96 +1,103 @@
 # Contributing
 
-Terima kasih mau berkontribusi. Repo ini tumbuh dari koreksi kecil: satu item yang lebih jelas, satu duplikat yang dibuang, satu ejaan yang disamakan. Semua itu berarti.
+Bahasa Indonesia: [`CONTRIBUTING-ID.md`](CONTRIBUTING-ID.md)
 
-Baca dulu [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+Thanks for looking. This repo grows from small corrections: one clearer item, one duplicate removed, one spelling aligned between two files. All of it counts.
 
-## Yang bisa dikerjakan
+Read [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) first.
 
-| Jenis | Label | Cocok untuk |
+## What to work on
+
+| Kind of work | Label | Fits |
 |---|---|---|
-| Ejaan, typo, konsistensi istilah | `good first issue` | Kontributor pertama |
-| Duplikat item antar bagian | `good first issue` | Kontributor pertama |
-| Item baru untuk bagian yang sudah ada | `enhancement` | Yang paham produknya |
-| Perbaikan dokumen atau skrip | `documentation`, `tooling` | Developer |
-| Laporan bug pada validator/CI | `bug` | Developer |
+| Typos, spelling, terminology | `good first issue` | First-time contributor |
+| Duplicate items across sections | `good first issue` | First-time contributor |
+| New item in an existing section | `enhancement` | Someone who knows the product area |
+| Docs or script fixes | `documentation`, `tooling` | Developers |
+| Validator or CI bugs | `bug` | Developers |
 
-Tidak ada bagian ke-7. Repo ini selalu 6 bagian.
+There is no seventh section. Ever.
 
-## Aturan item
+## Item rules
 
-1. **Satu baris, satu item.** Satu konsep per item, jangan gabung dua fitur.
-2. **Cek duplikat dua tempat** — `data/checklist.json` dan `checklist/*.md`. Cari ejaan yang sama dan ejaan yang mirip (`user menu` vs `menu pengguna`).
-3. **Jangan tambah kalau sudah ada**, termasuk kalau ada di bagian lain dengan konteks sama.
-4. **Ejaan konsisten** dengan item lain di bagian itu: huruf kecil, istilah teknis dalam bahasa Inggris asli.
-5. **Ejaan di JSON harus identik** dengan di Markdown — karakter per karakter.
+1. **One line, one item.** One concept per item. Do not merge two features.
+2. **Check for duplicates in two places** — `data/checklist.json` and `checklist/*.md`. Search exact spelling and near matches (`user menu` vs `user navigation`).
+3. **Do not add what already exists**, including the same concept in another section with identical context.
+4. **Match the spelling style** of neighbouring items: lowercase, technical terms kept in English.
+5. **JSON and Markdown must be character-for-character identical** for the same item.
 
-Contoh yang baik:
+Good:
 
 ```text
 webhook delivery log
 ```
 
-Contoh yang ditolak:
+Rejected:
 
 ```text
-Webhook log dan retry manual sekaligus di UI
+Webhook log and manual retry UI at once
 ```
 
-Alasannya: dua konsep dalam satu item, huruf besar di awal, dan bercampur bahasa tanpa alasan.
+Reason: two concepts, capitalised start, blurred scope.
 
-## Alur pull request
+## Pull request flow
 
 ```bash
-# 1. fork lalu clone
-git clone https://github.com/<username>/integra && cd integra
+# 1. fork, then clone
+git clone https://github.com/<you>/integra && cd integra
 
-# 2. branch baru dari main
-git checkout -b fix/duplikat-01-shell-global
+# 2. branch from main
+git checkout -b fix/duplicate-breadcrumb-section-01
 
-# 3. ubah dua tempat sekaligus
-#    checklist/*.md  DAN  data/checklist.json
+# 3. edit both places
+#    checklist/*.md  AND  data/checklist.json
 
-# 4. verifikasi sebelum push
+# 4. verify before pushing
 python3 scripts/validate.py
 
-# 5. kalau mengubah data/checklist.json, regenerasi konteks
+# 5. if you touched data/checklist.json, regenerate the context file
 python3 scripts/build_context.py
 
-# 6. commit dan push
-git commit -am "fix: buang duplikat breadcrumb di 01 shell global"
-git push origin fix/duplikat-01-shell-global
+# 6. commit and push
+git commit -am "fix: remove duplicate breadcrumb item in section 01"
+git push origin fix/duplicate-breadcrumb-section-01
 ```
 
-Lalu buka pull request ke `main`. Satu PR untuk satu topik.
+Then open the pull request against `main`. One topic per PR.
 
-## Format commit
+## Commit format
 
-Conventional Commits, pesan dalam bahasa Indonesia:
+Conventional Commits, English or Indonesian either is fine:
 
 ```text
-feat: tambah item webhook bulk retry di 05
-fix: samakan ejaan command palette antara JSON dan Markdown
-docs: perjelas cara hitung skor di how-to-use
-chore: perbarui workflow validate
+feat: add webhook bulk retry item to section 05
+fix: align command palette spelling between JSON and Markdown
+docs: clarify section scoring in how-to-use
+chore: bump validate workflow
 ```
 
-## Yang diperiksa otomatis
+## What CI checks
 
-CI menjalankan `python3 scripts/validate.py` pada setiap pull request. Yang digagalkan:
+`python3 scripts/validate.py` runs on every pull request. These fail the build:
 
-- JSON tidak valid atau struktur bagian berubah.
-- Jumlah item per bagian tidak sama dengan tabel di README.
-- Item duplikat dalam satu bagian.
-- File `checklist/*.md` hilang atau jumlah bagian bukan 6.
+- Invalid JSON, or the section structure changed.
+- Item, Have, or Missing counts differ from the README table.
+- Duplicate items inside one section.
+- A `checklist/*.md` file missing, or the section count is not six.
 
-Peringatan (tidak menggagalkan CI) dikeluarkan untuk item `Punya`/`Belum` yang tidak ditemukan persis di daftar item. Anggap peringatan sebagai pekerjaan rumah, bukan gangguan.
+These only warn, and do not fail:
+
+- A Have or Missing entry that does not match an item's exact text (the data uses shorter labels for some entries).
+- Leftover `**` markers inside Have or Missing entries.
+
+Warnings are work, not noise. Fixing user-visible ones is welcome.
 
 ## Review
 
-- Satu approval dari maintainer cukup untuk perubahan dokumen.
-- Perubahan `data/checklist.json` butuh dua hal: validator lulus dan alasan yang jelas.
-- Kalau diskusi panjang, maintainer memutuskan berdasarkan prinsip: satu konsep = satu item, dan status `Punya` butuh bukti.
+- One maintainer approval is enough for documentation.
+- Data changes need two things: passing validator and a clear reason.
+- When in doubt, the maintainer decides by two rules: one concept is one item, and `Have` needs proof.
 
-## Lisensi kontribusi
+## Licensing your contribution
 
-Dengan mengirim kontribusi, kamu menyetujui kontribusimu dilisensikan di bawah [MIT](LICENSE).
+By submitting a contribution you agree it is licensed under [MIT](LICENSE).

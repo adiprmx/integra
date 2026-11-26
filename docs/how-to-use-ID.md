@@ -1,0 +1,85 @@
+# Cara pakai
+
+English: [`how-to-use.md`](how-to-use.md)
+
+Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang dikerjakan lebih dulu. **1006 item** dalam **enam bagian**:
+
+| No | Bagian |
+|---|---|
+| 01 | Shell global |
+| 02 | Landing / marketing |
+| 03 | Onboarding |
+| 04 | Dashboard |
+| 05 | Developer-facing |
+| 06 | Lintas-potong |
+
+Status repo saat ini: **35 Have, 943 Missing**.
+
+## Format hasil
+
+Setiap audit melaporkan tiga kolom:
+
+- **Have** — item ada dan berfungsi di produk.
+- **Missing** — item tidak ada, setengah jadi, atau rusak.
+- **Order** — prioritas item Missing, nomor 1 paling awal.
+
+Satu item satu status. Jangan menandai Have tanpa memeriksa produknya langsung.
+
+## Audit 10 menit
+
+### Menit 0–2: pilih bagian
+
+1. Ambil satu bagian (01–06). Satu audit mencakup satu bagian.
+2. Buka filenya di `checklist/`, misalnya `checklist/01-shell-global.md`.
+3. Siapkan produknya: buka, login bila perlu.
+
+### Menit 2–7: tandai Have atau Missing
+
+1. Baca item dari atas ke bawah.
+2. Buktikan setiap item di produk: buka halamannya, klik, jalankan alurnya.
+3. Tandai **Have** kalau ada dan berfungsi. Tandai **Missing** kalau tidak ada atau rusak.
+4. Kalau ragu, tandai **Missing** dan catat alasannya. Jangan menebak.
+5. Jangan menambah item saat mengaudit. Catat terpisah, lalu usulkan lewat issue form.
+
+### Menit 7–9: susun Order
+
+1. Kumpulkan semua item Missing di bagian itu.
+2. Urutkan menurut dampak ke pengguna: yang menahan pemakaian inti paling dulu.
+3. Beri nomor 1, 2, 3. Item Have tidak pernah masuk Order.
+4. Kalau dua item sama penting, kerjakan yang lebih cepat.
+
+### Menit 9–10: laporkan
+
+```text
+Bagian: 01 Shell global
+Have: <jumlah>
+Missing: <jumlah>
+Order:
+1. <nama item>
+2. <nama item>
+3. <nama item>
+```
+
+Sebut nomor bagian (01–06), bukan hanya namanya. Sertakan jumlahnya. Tempat menyimpan laporan urusan tim; file ini hanya menetapkan formatnya.
+
+## Skor
+
+Skor bagian = `Have ÷ jumlah item bagian itu`.
+
+Jangan menjumlahkan skor bagian menjadi satu angka. Bagian yang lengkap tidak menutupi bagian yang kosong.
+
+Contoh: bagian 01 punya 6 dari 125 item = 4,8%. Persentase itu yang dipakai untuk memutuskan prioritas. Angka 3,5% seluruh repo adalah konteks, bukan target.
+
+## Ekspor ke spreadsheet
+
+```bash
+python3 scripts/export.py --format csv > checklist.csv
+python3 scripts/export.py --format csv --section 03 > onboarding.csv
+python3 scripts/export.py --format json --section 05
+```
+
+Status item di ekspor: `have`, `missing`, atau `unknown` (item belum masuk daftar mana pun).
+
+## Untuk AI agent
+
+Agent yang membantu audit wajib mengikuti [`ai-instructions-ID.md`](ai-instructions-ID.md). Istilah dijelaskan di [`glossary-ID.md`](glossary-ID.md). Prompt siap tempel ada di [`prompt-templates-ID.md`](prompt-templates-ID.md).

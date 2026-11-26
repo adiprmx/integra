@@ -1,40 +1,43 @@
 # ABOUT.md
 
-Isi file ini dipakai untuk kolom **About** di GitHub. Salin apa adanya.
+Source text for the GitHub **About** panel. Copy as-is.
 
-## Nama repo
+Bahasa Indonesia: lihat bagian bawah file ini.
+
+## Repo
 
 `adiprmx/integra`
 
-## Deskripsi (kolom About)
+## Description
 
-> Konteks proyek + checklist kelengkapan untuk membangun website dan aplikasi: 1006 item dalam 6 bagian, siap dibaca AI agent maupun manusia.
+> Project context and a product completeness checklist for teams building with AI: 1006 items across six sections, readable by agents and humans.
 
-Panjang: 133 karakter. Batas GitHub 350 karakter.
+147 characters. GitHub's limit is 350.
 
-Versi pendek, kalau butuh lebih ringkas:
+Shorter variant:
 
-> Konteks proyek + checklist kelengkapan produk untuk AI agent dan manusia. 1006 item, 6 bagian, urutan prioritas, MIT.
+> Project context plus a 1006-item product completeness checklist. Six sections, ranked order, MIT.
 
-## Arti nama
+## Name
 
-Integra berasal dari bahasa Latin *integrare* — menjadikan utuh, mengembalikan ke keadaan lengkap. Produk yang belum utuh tidak bisa disebut selesai hanya karena tampilannya rapi.
+From Latin *integrare*: to make whole, to restore to a complete state. A product with a polished shell and broken onboarding is not whole.
 
 ## Website
 
 `https://github.com/adiprmx/integra`
 
-Tidak ada situs terpisah. README adalah halaman utama.
+No separate site. The README is the landing page.
 
-## Topik (Topics)
+## Topics
 
-Maksimal 20, urut prioritas:
+Twenty, in priority order:
 
 ```text
 ai-agents
 ai-context
-product-checklist
 project-context
+product-checklist
+prompt-engineering
 product-management
 web-development
 saas
@@ -44,7 +47,6 @@ landing-page
 developer-experience
 api-docs
 indonesian
-prompt-engineering
 checklist
 ux
 frontend
@@ -53,21 +55,41 @@ documentation
 starter-kit
 ```
 
-## Bahasa utama
+## Primary language
 
-Indonesia. Istilah teknis tetap dalam bahasa Inggris asli (`command palette`, `webhook`, `breadcrumb`).
+English for documentation. Indonesian for checklist items and their working notes.
 
-## Lisensi
+## License
 
 MIT.
 
-## Audiens
+## Audience
 
-1. **AI agent** — membaca konteks sebelum membangun, mengikuti urutan prioritas alih-alih menebak fitur.
-2. **Founder dan product manager** — menilai kesiapan produk dengan ukuran yang sama setiap kali.
-3. **Developer dan designer** — tahu bagian mana yang dikerjakan lebih dulu.
-4. **Tim yang memakai AI untuk membangun** — satu sumber konteks untuk semua agent, supaya hasilnya konsisten.
+1. **AI agents** — read the context first, then work the ranked order instead of guessing features.
+2. **Founders and product managers** — judge launch readiness with a number that means the same thing every time.
+3. **Developers and designers** — know which section to build next instead of arguing about it.
+4. **Teams using AI to build** — one context source so every agent produces compatible work.
 
-## Kalimat satu baris untuk bio / sosial
+## One-line bio
 
-> Integra: 1006 item kelengkapan produk dalam 6 bagian — dibuat supaya AI agent paham apa yang dibangun, untuk siapa, dan apa yang masih kurang.
+> Integra: 1006 product completeness items in six sections, built so an AI knows what you are building, for whom, and what is still missing.
+
+---
+
+## Versi Indonesia
+
+Nama repo: `adiprmx/integra`
+
+Deskripsi:
+
+> Konteks proyek dan checklist kelengkapan produk untuk membangun dengan AI: 1006 item dalam enam bagian, bisa dibaca agent maupun manusia.
+
+Arti nama: dari bahasa Latin *integrare* — menjadikan utuh. Produk dengan shell rapi tapi onboarding rusak belum utuh.
+
+Topik: `ai-agents`, `ai-context`, `project-context`, `product-checklist`, `prompt-engineering`, `product-management`, `web-development`, `saas`, `onboarding`, `dashboard`, `landing-page`, `developer-experience`, `api-docs`, `indonesian`, `checklist`, `ux`, `frontend`, `product-design`, `documentation`, `starter-kit`.
+
+Audiens: AI agent, founder dan product manager, developer dan designer, tim yang memakai AI untuk membangun.
+
+Kalimat satu baris:
+
+> Integra: 1006 item kelengkapan produk dalam enam bagian, dibuat supaya AI tahu apa yang dibangun, untuk siapa, dan apa yang masih kurang.

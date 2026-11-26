@@ -1,46 +1,51 @@
-# Bantuan
+# Support
 
-Sebelum membuka issue, cek daftar di bawah. Sebagian besar pertanyaan sudah dijawab dokumen yang ada.
+Bahasa Indonesia: [`SUPPORT-ID.md`](SUPPORT-ID.md)
 
-## Dokumen
+Most questions are answered by the docs. Check here before opening an issue.
 
-| Butuh apa | Baca |
+## Docs
+
+| You need | Read |
 |---|---|
-| Cara memakai checklist | [`docs/how-to-use.md`](docs/how-to-use.md) |
-| Arti istilah | [`docs/glossary.md`](docs/glossary.md) |
-| Aturan untuk AI agent | [`docs/ai-instructions.md`](docs/ai-instructions.md), [`AGENTS.md`](AGENTS.md) |
-| Prompt siap tempel | [`docs/prompt-templates.md`](docs/prompt-templates.md) |
-| Cara kontribusi | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
-| Riwayat perubahan | [`CHANGELOG.md`](CHANGELOG.md) |
-| Rencana ke depan | [`ROADMAP.md`](ROADMAP.md) |
+| How to run an audit | [`docs/how-to-use.md`](docs/how-to-use.md) |
+| What a term means | [`docs/glossary.md`](docs/glossary.md) |
+| Rules for AI agents | [`AGENTS.md`](AGENTS.md), [`docs/ai-instructions.md`](docs/ai-instructions.md) |
+| Ready-to-paste prompts | [`docs/prompt-templates.md`](docs/prompt-templates.md) |
+| How to contribute | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| What changed | [`CHANGELOG.md`](CHANGELOG.md) |
+| What is next | [`ROADMAP.md`](ROADMAP.md) |
 
-## Pertanyaan yang sering muncul
+## FAQ
 
-**Apakah repo ini aplikasi atau library?**
-Tidak. Repo ini kumpulan dokumen dan dua skrip Python. Tidak ada build step, tidak ada dependency.
+**Is this an app or a library?**
+No. Documents and two Python scripts. No build step, no dependencies, nothing to install.
 
-**Boleh dipakai untuk produk komersial?**
-Boleh. Lisensi MIT, tidak ada batasan pemakaian.
+**Can I use it commercially?**
+Yes. MIT, no restrictions.
 
-**Boleh dipakai untuk produk di luar web?**
-Item paling relevan untuk produk web dan SaaS dengan dashboard. Sebagian item lintas-potong (keamanan, legal, aksesibilitas) tetap berlaku untuk aplikasi mobile dan desktop.
+**Does it work for non-web products?**
+The item set targets web products and SaaS dashboards. Cross-cutting items (security, legal, accessibility) apply to mobile and desktop too.
 
-**Boleh mengurangi item yang tidak relevan?**
-Boleh, di produkmu sendiri. Untuk repo ini, item tidak dihapus — kalau ada item yang salah konsep, buka issue dengan alasan.
+**Can I drop items I do not care about?**
+In your own copy, yes. In this repo, items are not deleted. If an item is conceptually wrong, open an issue with the reason.
 
-**Mengapa angka Punya kecil (35 dari 1006)?**
-Karena status `Punya` hanya diberikan kalau terbukti. Angka kecil lebih jujur daripada angka besar tanpa bukti. Status per bagian diisi saat kamu mengaudit produk tertentu.
+**Why is Have only 35 of 1006?**
+Because `Have` requires proof. A small honest number beats a large unverified one. Section status gets filled in when you audit a specific product.
 
-**Bagaimana AI memakai repo ini?**
-Lihat [`docs/prompt-templates.md`](docs/prompt-templates.md). Intinya: kirim `context/integra-context.md` atau tunjuk `AGENTS.md`, lalu beri tugas.
+**How does an AI use this repo?**
+See [`docs/prompt-templates.md`](docs/prompt-templates.md). Short version: give the agent `context/integra-context.md`, or point it at `AGENTS.md`, then give the task.
 
-## Melaporkan masalah
+**Why is the checklist content in Indonesian?**
+That is where the project started. English docs and prompts are available; item translation is on the [roadmap](ROADMAP.md).
 
-- Item kurang tepat, duplikat, atau ejaan salah: pakai issue form **Koreksi item**.
-- Usulan item baru: issue form **Usulan item**.
-- Bug pada skrip atau CI: issue form **Bug**.
-- Temuan keamanan: jangan buka issue publik, ikuti [`SECURITY.md`](SECURITY.md).
+## Reporting problems
 
-## Waktu respons
+- Wrong item, duplicate, or spelling: issue form **Correction**.
+- New item: issue form **New item**.
+- Script or CI bug: issue form **Bug**.
+- Security: do not open a public issue, follow [`SECURITY.md`](SECURITY.md).
 
-Maintainer menjawab issue dalam 3–7 hari kerja. PR yang lolos CI dan hanya mengubah dokumen biasanya lebih cepat.
+## Response time
+
+Issues get an answer in 3–7 working days. PRs that pass CI and only touch docs are usually faster.

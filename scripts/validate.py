@@ -192,6 +192,32 @@ def check_links(report: Report) -> None:
             report.error(f"README merujuk file yang tidak ada: {target}")
 
 
+def check_bilingual(report: Report) -> None:
+    """Setiap dokumen wajib punya pasangan bahasa Inggris dan Indonesia."""
+    root_docs = (
+        "README",
+        "AGENTS",
+        "CONTRIBUTING",
+        "CODE_OF_CONDUCT",
+        "SECURITY",
+        "SUPPORT",
+        "ROADMAP",
+        "CHANGELOG",
+    )
+    docs_docs = ("how-to-use", "glossary", "ai-instructions", "prompt-templates")
+
+    for name in root_docs:
+        for variant in (f"{name}.md", f"{name}-ID.md"):
+            if not (ROOT / variant).is_file():
+                report.error(f"dokumen dua bahasa tidak lengkap: {variant} hilang")
+
+    for name in docs_docs:
+        for variant in (f"{name}.md", f"{name}-ID.md"):
+            path = ROOT / "docs" / variant
+            if not path.is_file():
+                report.error(f"dokumen dua bahasa tidak lengkap: docs/{variant} hilang")
+
+
 def main() -> int:
     report = Report()
     sections = load_sections(report)
@@ -201,6 +227,7 @@ def main() -> int:
         check_counts(sections, readme_counts(report), report)
         check_markdown(sections, report)
     check_links(report)
+    check_bilingual(report)
     report.print()
     return 1 if report.errors else 0
 

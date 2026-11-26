@@ -12,6 +12,8 @@
 [![CI](https://github.com/adiprmx/integra/actions/workflows/validate.yml/badge.svg)](https://github.com/adiprmx/integra/actions/workflows/validate.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-c084fc.svg)](CONTRIBUTING.md)
 
+[English](README.md) · [Bahasa Indonesia](README-ID.md)
+
 [The problem](#the-problem) · [Contents](#contents) · [Quickstart](#quickstart) · [For AI agents](#for-ai-agents) · [Status](#where-it-stands) · [Contributing](#contributing)
 
 </div>
@@ -124,7 +126,14 @@ Read the six section scores, not the total. A polished shell with broken onboard
 
 ```text
 integra/
-├── AGENTS.md                 working rules for AI agents
+├── README.md / README-ID.md                    English and Indonesian
+├── AGENTS.md / AGENTS-ID.md                    working rules for AI agents
+├── CONTRIBUTING.md / CONTRIBUTING-ID.md
+├── CODE_OF_CONDUCT.md / CODE_OF_CONDUCT-ID.md
+├── SECURITY.md / SECURITY-ID.md
+├── SUPPORT.md / SUPPORT-ID.md
+├── ROADMAP.md / ROADMAP-ID.md
+├── CHANGELOG.md / CHANGELOG-ID.md
 ├── context/
 │   └── integra-context.md    one-file context, generated, do not hand-edit
 ├── data/
@@ -133,10 +142,10 @@ integra/
 ├── checklist/                six Markdown files, one per section
 ├── docs/
 │   ├── assets/               banner, flow diagram, status chart (SVG)
-│   ├── how-to-use.md
-│   ├── glossary.md
-│   ├── ai-instructions.md
-│   └── prompt-templates.md
+│   ├── how-to-use.md / how-to-use-ID.md
+│   ├── glossary.md / glossary-ID.md
+│   ├── ai-instructions.md / ai-instructions-ID.md
+│   └── prompt-templates.md / prompt-templates-ID.md
 ├── scripts/
 │   ├── validate.py           structure, README numbers, duplicates, links
 │   ├── build_context.py      regenerates the context file (--check in CI)
@@ -146,7 +155,11 @@ integra/
 └── .github/                  issue forms, PR template, dependabot, CI
 ```
 
-Language note: the docs are written in Indonesian because that is where this started. The README, the schema and the scripts work fine in English. Translation of the docs is on the [roadmap](ROADMAP.md).
+## Languages
+
+English is the default for every doc; each one has an `-ID.md` twin in the same folder (`README-ID.md`, `docs/glossary-ID.md`, and so on). Both versions are maintained together, and CI checks the pair exists.
+
+The 1006 checklist items themselves stay in Indonesian, because that is the language they were written and reviewed in. Translating them is a separate pass, tracked in the [roadmap](ROADMAP.md). Items are short technical labels (`command palette`, `webhook delivery log`, `empty state`), so agents handle them without translation.
 
 ## Contributing
 

@@ -1,76 +1,76 @@
-# Cara Pakai — Integra
+# How to use
 
-Checklist ini dipakai untuk mengaudit satu produk: apa yang sudah ada, apa yang belum, dan apa yang dikerjakan duluan. Total **1006 item** dalam **6 bagian**:
+Bahasa Indonesia: [`how-to-use-ID.md`](how-to-use-ID.md)
 
-| No | Bagian |
-|----|--------|
+This checklist audits one product: what exists, what does not, and what to build first. **1006 items** across **six sections**:
+
+| # | Section |
+|---|---|
 | 01 | Shell global |
-| 02 | Landing/marketing |
+| 02 | Landing / marketing |
 | 03 | Onboarding |
-| 04 | Dashboard aplikasi |
+| 04 | Dashboard |
 | 05 | Developer-facing |
-| 06 | Lintas-potong |
+| 06 | Cross-cutting |
 
-Status awal repo ini: **Punya 35, Belum 943**.
+Current repo status: **35 Have, 943 Missing**.
 
-## Format hasil
+## Result format
 
-Setiap audit dilaporkan dalam tiga kolom yang sama:
+Every audit reports three columns:
 
-- **Punya** — item sudah ada dan terbukti berfungsi di produk.
-- **Belum** — item tidak ada, atau ada tapi tidak berfungsi.
-- **Urutan** — prioritas pengerjaan item yang berstatus Belum (1 = paling dulu).
+- **Have** — the item exists and works in the product.
+- **Missing** — the item is absent, half-built, or broken.
+- **Order** — priority for Missing items, 1 first.
 
-Satu item hanya boleh punya satu status: Punya atau Belum, tidak keduanya. Jangan klaim Punya kalau belum dibuktikan langsung di produk.
+One item carries one status. Never mark Have without checking the product directly.
 
-## Audit 1 produk dalam 10 menit
+## A 10-minute audit
 
-### Menit 0–2: Pilih bagian
+### Minutes 0–2: pick a section
 
-1. Tentukan bagian yang diaudit (01–06). Satu audit = satu bagian, jangan loncat-loncat.
-2. Buka file bagiannya di `checklist/` (misalnya `checklist/01-shell-global.md` untuk bagian 01).
-3. Siapkan produk yang diaudit (buka aplikasinya, login kalau perlu).
+1. Choose one section (01–06). One audit covers one section.
+2. Open its file in `checklist/`, for example `checklist/01-shell-global.md`.
+3. Have the product ready: open it, log in if needed.
 
-### Menit 2–7: Centang Punya/Belum per item
+### Minutes 2–7: mark Have or Missing
 
-1. Baca item satu per satu dari atas ke bawah.
-2. Untuk tiap item, buktikan di produk: buka halamannya, klik, coba alurnya.
-3. Tandai **Punya** kalau terbukti ada dan berfungsi. Tandai **Belum** kalau tidak ada atau tidak berfungsi.
-4. Kalau ragu, tandai **Belum** dan catat alasannya — jangan menebak.
-5. Jangan tambah item baru saat mengaudit. Item yang tidak ada di checklist dicatat terpisah untuk diusulkan lewat issue (lihat `docs/ai-instructions.md` dan template issue).
+1. Read items top to bottom.
+2. Prove each one in the product: open the page, click it, run the flow.
+3. Mark **Have** if it exists and works. Mark **Missing** if it is absent or broken.
+4. If unsure, mark **Missing** and note why. Do not guess.
+5. Do not add items during an audit. Note missing items separately and propose them through an issue form.
 
-### Menit 7–9: Susun Urutan
+### Minutes 7–9: build the order
 
-1. Ambil semua item berstatus Belum di bagian itu.
-2. Urutkan berdasarkan dampak ke pengguna: yang menghalangi pemakaian inti didahulukan.
-3. Beri nomor Urutan 1, 2, 3, dan seterusnya. Item Punya tidak masuk Urutan.
-4. Kalau dua item sama penting, dahulukan yang lebih cepat dikerjakan.
+1. Collect every Missing item in that section.
+2. Rank by user impact: whatever blocks core use comes first.
+3. Number them 1, 2, 3. Have items never appear in Order.
+4. When two items matter equally, do the faster one first.
 
-### Menit 9–10: Laporkan hasil
-
-Tulis hasil dengan format yang sama seperti di checklist:
+### Minutes 9–10: report
 
 ```text
-Bagian: 01 Shell global
-Punya: <jumlah>
-Belum: <jumlah>
-Urutan:
-1. <nama item>
-2. <nama item>
-3. <nama item>
+Section: 01 Shell global
+Have: <count>
+Missing: <count>
+Order:
+1. <item name>
+2. <item name>
+3. <item name>
 ```
 
-Sebut bagian dengan nomornya (01–06), bukan hanya namanya. Sertakan jumlah Punya dan Belum. Simpan laporan di tempat yang disepakati tim — file ini hanya menjelaskan caranya, bukan tempat menyimpan laporan.
+Cite the section number (01–06), not only its name. Include the counts. Where you store the report is up to your team; this file only defines the format.
 
-## Skor
+## Scoring
 
-Skor satu bagian = jumlah **Punya** dibagi jumlah item bagian itu.
+Section score = `Have ÷ items in that section`.
 
-Jangan menjumlahkan skor semua bagian menjadi satu angka. Satu bagian kosong tidak boleh tertutup oleh bagian lain yang sudah lengkap.
+Do not sum section scores into one number. A complete section never compensates for an empty one.
 
-Contoh: bagian 01 Punya 6 dari 125 item = skor 4,8%. Itu angka yang dipakai untuk memutuskan prioritas, bukan skor total repo.
+Example: section 01 has 6 of 125 items = 4.8%. That percentage drives priority decisions. The repo-wide 3.5% is context, not a target.
 
-## Ekspor untuk spreadsheet
+## Export to a spreadsheet
 
 ```bash
 python3 scripts/export.py --format csv > checklist.csv
@@ -78,8 +78,8 @@ python3 scripts/export.py --format csv --section 03 > onboarding.csv
 python3 scripts/export.py --format json --section 05
 ```
 
-Status tiap item di ekspor: `punya`, `belum`, atau `tidak-diketahui` (item yang belum masuk daftar Punya maupun Belum).
+Item status in exports: `have`, `missing`, or `unknown` (the item appears in neither list yet).
 
-## Untuk AI agent
+## For AI agents
 
-AI yang membantu audit wajib mengikuti `docs/ai-instructions.md`. Istilah yang dipakai di checklist dijelaskan di `docs/glossary.md`. Prompt siap tempel ada di `docs/prompt-templates.md`.
+Agents that help with an audit must follow [`ai-instructions.md`](ai-instructions.md). Terms are defined in [`glossary.md`](glossary.md). Paste-ready prompts live in [`prompt-templates.md`](prompt-templates.md).

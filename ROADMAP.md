@@ -1,41 +1,44 @@
 # Roadmap
 
-Arah repo ini: menjadi bahan konteks standar yang dibaca AI sebelum membangun produk web. Checklist sudah ada; yang berikutnya adalah membuatnya makin mudah dipakai mesin dan manusia.
+Direction: become the context file an AI reads before it builds a web product. The checklist exists; the work now is making it easier for both machines and people to use.
 
-## Sekarang — v1.x
+Bahasa Indonesia: [`ROADMAP-ID.md`](ROADMAP-ID.md)
 
-- [x] 1006 item dalam 6 bagian, konsisten antara JSON dan Markdown
-- [x] `AGENTS.md` sebagai aturan kerja untuk AI agent
-- [x] `context/integra-context.md` sebagai satu file konteks siap tempel
-- [x] Validator otomatis di CI
-- [x] Template issue, PR, kode etik, kebijakan keamanan
+## Now — v1.x
 
-## Berikutnya — v1.1
+- [x] 1006 items across six sections, consistent between JSON and Markdown
+- [x] `AGENTS.md` as working rules for AI agents
+- [x] `context/integra-context.md` as one paste-ready context file
+- [x] Automated validator in CI
+- [x] Bilingual docs (English and Indonesian)
+- [x] Issue forms, PR template, code of conduct, security policy
 
-- [ ] Rapikan entri `Punya`/`Belum` yang tidak lagi cocok persis dengan daftar item (peringatan validator)
-- [ ] `data/schema.json` formal untuk `checklist.json`
-- [ ] Ekspor CSV dan Markdown per bagian untuk spreadsheet
-- [ ] Template prompt untuk mobile app dan desktop app
+## Next — v1.1
 
-## Berikutnya — v1.2
+- [ ] Clean up Have and Missing entries that no longer match an item exactly (the current 85 validator warnings)
+- [ ] Formal `data/schema.json` validation inside the CI job, not only as documentation
+- [ ] CSV and Markdown export per section for spreadsheets
+- [ ] Prompt templates for mobile and desktop products
 
-- [ ] Skrip audit interaktif: jawab Punya/Belum per item, hasilkan laporan Markdown
-- [ ] Skor per bagian dihitung otomatis dan dicetak ke `context/integra-context.md`
-- [ ] Terjemahan bahasa Inggris dari dokumen inti (README dan `AGENTS.md`)
-- [ ] Situs statis sederhana dari `data/checklist.json` (tanpa backend)
+## Next — v1.2
 
-## Mungkin — v2
+- [ ] English item text alongside Indonesian (`data/checklist.en.json`), item for item
+- [ ] Interactive audit script: answer Have or Missing per item, generate a Markdown report
+- [ ] Section scores computed and written into `context/integra-context.md`
+- [ ] Static site generated from `data/checklist.json`, no backend
 
-- [ ] Item per peran: founder, PM, engineer, designer
-- [ ] Peta prioritas antar bagian (urutan yang bergantung pada tahap produk)
-- [ ] Paket npm ringan berisi data, untuk dipakai tooling lain
+## Maybe — v2
 
-## Di luar cakupan
+- [ ] Items grouped by role: founder, PM, engineer, designer
+- [ ] Dependency-aware priority across sections, not just inside each one
+- [ ] Small npm package exposing the data for other tooling
 
-- Aplikasi berjalan atau SaaS untuk mengelola checklist
-- Sistem login, database, atau backend apa pun
-- Dependency pihak ketiga di repo ini
+## Out of scope
 
-## Cara mengusulkan perubahan roadmap
+- A running app or SaaS to manage the checklist
+- Auth, database, or any backend
+- Third-party dependencies in this repo
 
-Buka issue dengan label `roadmap`. Sertakan alasan singkat, siapa yang terbantu, dan seberapa kecil perubahan yang dibutuhkan. Usulan yang menambah dependency akan ditolak.
+## Proposing a change
+
+Open an issue labelled `roadmap`. Include the reason, who it helps, and how small the change is. Anything that adds a dependency gets declined.

@@ -1,113 +1,114 @@
-# Template Prompt untuk AI Agent
+# Prompt templates
 
-Template siap tempel. Ganti bagian dalam `<kurung sudut>`. Semua contoh menganggap AI bisa membaca URL.
+Bahasa Indonesia: [`prompt-templates-ID.md`](prompt-templates-ID.md)
 
-## 0. Konteks dasar — tempel di awal setiap sesi
+Paste-ready prompts. Replace whatever sits inside `<angle brackets>`. Every example assumes the model can fetch a URL.
+
+## 0. Base context — paste at the start of every session
 
 ```text
-Kamu sedang membangun <nama produk>: <satu kalimat produk ini>.
-Target pengguna: <siapa>. Tahap sekarang: <prototipe / beta / produksi>.
+You are building <product name>: <one sentence on what it is>.
+Target user: <who>. Stage: <prototype / beta / production>.
 
-Baca konteks proyek ini dulu:
+Read this project context first:
 https://raw.githubusercontent.com/adiprmx/integra/main/context/integra-context.md
 
-Aturan:
-- Kerjakan hanya bagian yang relevan dengan tugas di bawah.
-- Jangan menambah fitur di luar checklist tanpa bertanya.
-- Kalau item yang diminta belum ada di checklist, bilang "tidak ada di checklist"
-  dan usulkan penambahan, jangan diam-diam menambah.
-- Sebut nomor bagian (01–06) setiap kali merujuk item.
+Rules:
+- Work only on the section relevant to the task below.
+- Do not add features outside the checklist without asking.
+- If a requested item is not in the checklist, say "not in checklist" and
+  propose it. Never add it silently.
+- Cite the section number (01-06) whenever you reference an item.
 ```
 
-## 1. Membangun landing page (bagian 02)
+## 1. Build a landing page (section 02)
 
 ```text
-Baca https://raw.githubusercontent.com/adiprmx/integra/main/checklist/02-landing-marketing.md
+Read https://raw.githubusercontent.com/adiprmx/integra/main/checklist/02-landing-marketing.md
 
-Bangun landing page untuk <produk> (<target pengguna>, <nilai utama>).
-Mulai dari item berstatus Belum, urut dari Urutan nomor 1.
-Untuk tiap item yang kamu kerjakan:
-1. sebut nama item dan nomor urutnya,
-2. tulis kode komponennya,
-3. sebut cara membuktikan item itu benar-benar berfungsi.
-Jangan kerjakan item yang sudah berstatus Punya.
+Build the landing page for <product> (<target user>, <main value>).
+Start with Missing items, in the section's Order, beginning at number 1.
+For every item you implement:
+1. name the item and its order number,
+2. write the component code,
+3. state how the item can be proven to work.
+Skip items already marked Have.
 ```
 
-## 2. Membangun onboarding (bagian 03)
+## 2. Build onboarding (section 03)
 
 ```text
-Baca https://raw.githubusercontent.com/adiprmx/integra/main/checklist/03-onboarding.md
+Read https://raw.githubusercontent.com/adiprmx/integra/main/checklist/03-onboarding.md
 
-Rancang alur onboarding <produk> dari signup sampai aksi pertama yang bernilai
-(time-to-value). Sertakan wizard, email flow, dan empty state pertama.
-Setiap langkah harus merujuk ke item di bagian 03. Sebut nomor itemnya.
-Tandai langkah yang butuh backend, dan yang bisa diselesaikan di frontend saja.
+Design onboarding for <product> from signup to first value (time-to-value).
+Include the wizard, the email flow, and the first empty state.
+Every step must cite an item from section 03 by name.
+Mark each step as frontend-only or requiring backend work.
 ```
 
-## 3. Membangun dashboard (bagian 04)
+## 3. Build the dashboard (section 04)
 
 ```text
-Baca https://raw.githubusercontent.com/adiprmx/integra/main/checklist/04-dashboard-aplikasi.md
+Read https://raw.githubusercontent.com/adiprmx/integra/main/checklist/04-dashboard-aplikasi.md
 
-Bangun dashboard untuk <produk>. Ikuti item bagian 04 urut dari Urutan nomor 1.
-Sebutkan untuk tiap layar: data yang dibutuhkan, endpoint yang dipanggil,
-state kosong, state error, dan state loading.
-Jangan mengarang endpoint yang belum ada — tandai "endpoint belum ada" bila perlu.
+Build the dashboard for <product>, following section 04's Order from number 1.
+For each screen, specify: data required, endpoint called, empty state,
+error state, and loading state.
+Do not invent endpoints. If one is missing, write "endpoint does not exist yet".
 ```
 
-## 4. Membangun halaman developer (bagian 05)
+## 4. Build developer-facing pages (section 05)
 
 ```text
-Baca https://raw.githubusercontent.com/adiprmx/integra/main/checklist/05-developer-facing.md
+Read https://raw.githubusercontent.com/adiprmx/integra/main/checklist/05-developer-facing.md
 
-Bangun halaman developer-facing: API key, contoh request per endpoint,
-playground, webhook, dan status halaman. Setiap item harus merujuk ke
-item di bagian 05. Kalau spesifikasi API belum ada, tulis kontrak minimal
-(endpoint, method, parameter, contoh respons) sebelum menulis UI.
+Build the developer surface: API keys, per-endpoint examples, playground,
+webhooks, and status page. Every item must cite an item from section 05.
+If the API contract does not exist, write the minimal contract first
+(endpoint, method, parameters, sample response) before any UI.
 ```
 
-## 5. Audit produk — format wajib
+## 5. Audit a product — required output format
 
 ```text
-Baca https://raw.githubusercontent.com/adiprmx/integra/main/checklist/<nomor>-<nama-bagian>.md
+Read https://raw.githubusercontent.com/adiprmx/integra/main/checklist/<number>-<section>.md
 
-Audit <produk> pada bagian <nomor>. Untuk setiap item, tentukan status:
-- Punya: ada dan terbukti berfungsi.
-- Belum: tidak ada, atau ada tapi tidak berfungsi.
+Audit <product> for section <number>. For each item decide:
+- Have: it exists and works.
+- Missing: it is absent, or present but broken.
 
-Jangan memberi status Punya tanpa bukti (screenshot, kode, atau perilaku yang teramati).
+Never mark Have without proof (screenshot, code, or observed behaviour).
 
-Jawab persis dalam format ini:
-Bagian: <nomor> <nama bagian>
-Punya: <jumlah>
-Belum: <jumlah>
-Urutan:
-1. <nama item>
-2. <nama item>
+Answer exactly in this format:
+Section: <number> <section name>
+Have: <count>
+Missing: <count>
+Order:
+1. <item name>
+2. <item name>
 ```
 
-## 6. Menilai kesiapan sebelum rilis
+## 6. Judge release readiness
 
 ```text
-Baca https://raw.githubusercontent.com/adiprmx/integra/main/context/integra-context.md
+Read https://raw.githubusercontent.com/adiprmx/integra/main/context/integra-context.md
 
-Nilai kesiapan <produk> untuk diluncurkan. Hitung skor tiap bagian
-(Punya dibagi total item). Jangan menjumlahkan skor semua bagian menjadi satu
-angka — laporkan per bagian.
+Assess whether <product> is ready to launch. Score each section
+(Have ÷ items). Do not sum the sections into a single number.
 
-Lalu jawab tiga hal:
-1. Bagian dengan risiko terbesar bila diluncurkan sekarang, beserta alasannya.
-2. Tiga item yang wajib dibereskan lebih dulu, dengan nomor bagian.
-3. Item yang boleh ditunda, dan alasannya.
+Then answer three things:
+1. Which section is the biggest risk if launched today, and why.
+2. The three items that must be fixed first, with section numbers.
+3. Which items can be deferred, and why.
 ```
 
-## 7. Menjaga konsistensi antar agent
+## 7. Keep several agents consistent
 
-Kalau beberapa AI dipakai untuk produk yang sama, tempel ini di setiap sesi supaya jawabannya tidak saling bertentangan:
+When more than one model works on the same product, paste this in every session so their answers do not drift:
 
 ```text
-Sumber kebenaran proyek ini adalah repo integra versi <versi/commit>.
-Jangan mengubah daftar item, jangan menambah bagian.
-Kalau kamu butuh item yang tidak ada, tulis usulannya di akhir jawaban
-dengan label "usulan item baru", jangan langsung dipakai seolah-olah sudah ada.
+The source of truth for this project is the integra repo at <version or commit>.
+Do not change the item list, do not add a section.
+If you need an item that does not exist, list it at the end of your answer
+under "proposed new items". Do not treat it as existing.
 ```
