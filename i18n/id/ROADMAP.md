@@ -1,13 +1,13 @@
 # Roadmap
 
-English: [`ROADMAP.md`](ROADMAP.md)
+English: [`ROADMAP.md`](../../ROADMAP.md)
 
 Arah: menjadi file konteks yang dibaca AI sebelum membangun produk web. Checklist sudah ada; pekerjaan berikutnya adalah membuatnya makin mudah dipakai mesin dan manusia.
 
 ## Sekarang — v1.x
 
 - [x] 1006 item di enam bagian, konsisten antara JSON dan Markdown
-- [x] `AGENTS-ID.md` sebagai aturan kerja AI agent
+- [x] `i18n/id/AGENTS.md` sebagai aturan kerja AI agent
 - [x] `context/integra-context.md` sebagai satu file konteks siap tempel
 - [x] Validator otomatis di CI
 - [x] Dokumentasi dua bahasa (Inggris dan Indonesia)

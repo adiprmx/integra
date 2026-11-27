@@ -1,8 +1,8 @@
 # Instruksi untuk AI agent
 
-English: [`ai-instructions.md`](ai-instructions.md)
+English: [`docs/ai-instructions.md`](../../../docs/ai-instructions.md)
 
-Aturan ini berlaku untuk setiap AI agent yang membaca, mengaudit, atau mengubah repo ini. Versi ringkas ada di [`AGENTS-ID.md`](../AGENTS-ID.md).
+Aturan ini berlaku untuk setiap AI agent yang membaca, mengaudit, atau mengubah repo ini. Versi ringkas ada di [`AGENTS.md`](../../../AGENTS.md).
 
 ## Sumber kebenaran
 
@@ -11,7 +11,7 @@ Aturan ini berlaku untuk setiap AI agent yang membaca, mengaudit, atau mengubah 
 | 1 | `data/checklist.json` | Sumber mesin. Kalau JSON dan Markdown berbeda, JSON menang. |
 | 2 | `checklist/*.md` | Sumber manusia: versi yang dibaca dan dicentang orang. |
 | 3 | `context/integra-context.md` | Konteks gabungan, hasil generate. Jangan diedit manual. |
-| 4 | `docs/how-to-use-ID.md`, `docs/glossary-ID.md` | Cara audit dan arti istilah. |
+| 4 | `i18n/id/docs/how-to-use.md`, `i18n/id/docs/glossary.md` | Cara audit dan arti istilah. |
 
 ## Aturan yang tidak boleh dilanggar
 
@@ -65,4 +65,4 @@ Kalau mengubah `data/checklist.json`, jalankan `build_context.py` dan sertakan h
 
 ## Template prompt
 
-Prompt per pekerjaan (landing, onboarding, dashboard, docs developer, audit, kesiapan rilis) ada di [`prompt-templates-ID.md`](prompt-templates-ID.md).
+Prompt per pekerjaan (landing, onboarding, dashboard, docs developer, audit, kesiapan rilis) ada di [`prompt-templates.md`](prompt-templates.md).

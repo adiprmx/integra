@@ -1,6 +1,6 @@
 # Glossary
 
-Bahasa Indonesia: [`glossary-ID.md`](glossary-ID.md)
+Bahasa Indonesia: [`docs/glossary.md`](../i18n/id/docs/glossary.md)
 
 Terms used across the checklist. Definitions are short on purpose.
 

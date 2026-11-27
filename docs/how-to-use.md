@@ -1,6 +1,6 @@
 # How to use
 
-Bahasa Indonesia: [`how-to-use-ID.md`](how-to-use-ID.md)
+Bahasa Indonesia: [`docs/how-to-use.md`](../i18n/id/docs/how-to-use.md)
 
 This checklist audits one product: what exists, what does not, and what to build first. **1006 items** across **six sections**:
 
@@ -14,6 +14,8 @@ This checklist audits one product: what exists, what does not, and what to build
 | 06 | Cross-cutting |
 
 Current repo status: **35 Have, 943 Missing**.
+
+<img src="assets/alur.svg" alt="Send the context, pick one section, work the order" width="100%">
 
 ## Result format
 

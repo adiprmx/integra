@@ -1,6 +1,6 @@
 # Glosarium
 
-English: [`glossary.md`](glossary.md)
+English: [`docs/glossary.md`](../../../docs/glossary.md)
 
 Istilah yang dipakai di seluruh checklist. Definisi sengaja pendek.
 

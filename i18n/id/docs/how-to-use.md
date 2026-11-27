@@ -1,6 +1,6 @@
 # Cara pakai
 
-English: [`how-to-use.md`](how-to-use.md)
+English: [`docs/how-to-use.md`](../../../docs/how-to-use.md)
 
 Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang dikerjakan lebih dulu. **1006 item** dalam **enam bagian**:
 
@@ -14,6 +14,8 @@ Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang 
 | 06 | Lintas-potong |
 
 Status repo saat ini: **35 Have, 943 Missing**.
+
+<img src="assets/alur.svg" alt="Send the context, pick one section, work the order" width="100%">
 
 ## Format hasil
 
@@ -82,4 +84,4 @@ Status item di ekspor: `have`, `missing`, atau `unknown` (item belum masuk dafta
 
 ## Untuk AI agent
 
-Agent yang membantu audit wajib mengikuti [`ai-instructions-ID.md`](ai-instructions-ID.md). Istilah dijelaskan di [`glossary-ID.md`](glossary-ID.md). Prompt siap tempel ada di [`prompt-templates-ID.md`](prompt-templates-ID.md).
+Agent yang membantu audit wajib mengikuti [`ai-instructions.md`](ai-instructions.md). Istilah dijelaskan di [`glossary.md`](glossary.md). Prompt siap tempel ada di [`prompt-templates.md`](prompt-templates.md).

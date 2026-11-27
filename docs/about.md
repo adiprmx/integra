@@ -1,4 +1,4 @@
-# ABOUT.md
+# docs/about.md
 
 Source text for the GitHub **About** panel. Copy as-is.
 

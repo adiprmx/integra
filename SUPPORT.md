@@ -1,6 +1,6 @@
 # Support
 
-Bahasa Indonesia: [`SUPPORT-ID.md`](SUPPORT-ID.md)
+Bahasa Indonesia: [`SUPPORT.md`](i18n/id/SUPPORT.md)
 
 Most questions are answered by the docs. Check here before opening an issue.
 

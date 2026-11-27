@@ -1,6 +1,6 @@
 # Contributing
 
-Bahasa Indonesia: [`CONTRIBUTING-ID.md`](CONTRIBUTING-ID.md)
+Bahasa Indonesia: [`CONTRIBUTING.md`](i18n/id/CONTRIBUTING.md)
 
 Thanks for looking. This repo grows from small corrections: one clearer item, one duplicate removed, one spelling aligned between two files. All of it counts.
 

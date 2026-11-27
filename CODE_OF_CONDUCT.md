@@ -1,6 +1,6 @@
 # Contributor Code of Conduct
 
-Bahasa Indonesia: [`CODE_OF_CONDUCT-ID.md`](CODE_OF_CONDUCT-ID.md)
+Bahasa Indonesia: [`CODE_OF_CONDUCT.md`](i18n/id/CODE_OF_CONDUCT.md)
 
 ## Our pledge
 

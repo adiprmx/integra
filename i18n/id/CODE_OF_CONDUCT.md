@@ -1,6 +1,6 @@
 # Kode Etik Kontributor
 
-English: [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)
+English: [`CODE_OF_CONDUCT.md`](../../CODE_OF_CONDUCT.md)
 
 ## Janji kami
 

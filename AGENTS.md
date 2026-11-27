@@ -2,7 +2,7 @@
 
 Working rules for any AI agent (Claude Code, Codex, Cursor, Copilot, Gemini, others) that reads or edits this repo. Read this before doing anything.
 
-Bahasa Indonesia: [`AGENTS-ID.md`](AGENTS-ID.md)
+Bahasa Indonesia: [`AGENTS.md`](i18n/id/AGENTS.md)
 
 ## What this repo is
 

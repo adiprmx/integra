@@ -1,10 +1,10 @@
 # Kontribusi
 
-English: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+English: [`CONTRIBUTING.md`](../../CONTRIBUTING.md)
 
 Terima kasih sudah mampir. Repo ini tumbuh dari koreksi kecil: satu item yang lebih jelas, satu duplikat yang dibuang, satu ejaan yang disamakan antara dua file. Semuanya berarti.
 
-Baca [`CODE_OF_CONDUCT-ID.md`](CODE_OF_CONDUCT-ID.md) lebih dulu.
+Baca [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) lebih dulu.
 
 ## Yang bisa dikerjakan
 
@@ -100,4 +100,4 @@ Peringatan itu pekerjaan, bukan gangguan. Perbaikan yang terlihat pengguna sanga
 
 ## Lisensi kontribusi
 
-Dengan mengirim kontribusi, kamu setuju kontribusimu dilisensikan di bawah [MIT](LICENSE).
+Dengan mengirim kontribusi, kamu setuju kontribusimu dilisensikan di bawah [MIT](../../LICENSE).

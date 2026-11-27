@@ -1,6 +1,6 @@
 # Keamanan
 
-English: [`SECURITY.md`](SECURITY.md)
+English: [`SECURITY.md`](../../SECURITY.md)
 
 ## Permukaan risiko
 

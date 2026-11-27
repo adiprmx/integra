@@ -2,7 +2,7 @@
 
 Notable changes to this repo. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org). Checklist items and the data structure are part of the API: adding items is a minor release, removing or renaming items is major.
 
-Bahasa Indonesia: [`CHANGELOG-ID.md`](CHANGELOG-ID.md)
+Bahasa Indonesia: [`CHANGELOG.md`](i18n/id/CHANGELOG.md)
 
 ## [Unreleased]
 
@@ -30,7 +30,7 @@ Bahasa Indonesia: [`CHANGELOG-ID.md`](CHANGELOG-ID.md)
 - `scripts/build_context.py` now emits three files (`context/integra-context.md`, `llms-full.txt`, `llms.txt`).
 - `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`, `ROADMAP.md`, `AGENTS.md` now English, with Indonesian mirrors.
 - `docs/how-to-use.md`, `docs/ai-instructions.md`, `docs/glossary.md` translated to English.
-- `ABOUT.md` updated: description, topics, audience.
+- `docs/about.md` updated: description, topics, audience.
 - `.github/PULL_REQUEST_TEMPLATE.md` now carries a verification checklist.
 
 ### Removed

@@ -182,20 +182,30 @@ def check_markdown(sections: list[dict], report: Report) -> None:
 
 
 def check_links(report: Report) -> None:
-    """Dokumen yang dirujuk README harus ada."""
-    if not README.is_file():
-        return
-    for target in re.findall(r"\]\(([^)#][^)]*)\)", README.read_text(encoding="utf-8")):
-        if target.startswith(("http://", "https://", "mailto:")):
+    """Semua tautan relatif di seluruh dokumen harus menunjuk file yang ada."""
+    import re
+
+    pattern = re.compile(r"\]\(([^)\s]+)\)")
+    for path in ROOT.rglob("*.md"):
+        if ".git" in path.parts or "node_modules" in path.parts:
             continue
-        if not (ROOT / target).exists():
-            report.error(f"README merujuk file yang tidak ada: {target}")
+        for target in pattern.findall(path.read_text(encoding="utf-8")):
+            if target.startswith(("http://", "https://", "mailto:", "#")):
+                continue
+            clean = target.split("#")[0]
+            if not clean:
+                continue
+            if not (path.parent / clean).exists():
+                rel = path.relative_to(ROOT)
+                report.error(f"tautan mati: {rel} menunjuk {clean}")
 
 
 def check_bilingual(report: Report) -> None:
-    """Setiap dokumen wajib punya pasangan bahasa Inggris dan Indonesia."""
-    root_docs = (
-        "README",
+    """Setiap dokumen wajib punya pasangan Inggris dan Indonesia."""
+    if not (ROOT / "README.md").is_file() or not (ROOT / "README-ID.md").is_file():
+        report.error("README dua bahasa tidak lengkap: README.md dan README-ID.md harus ada")
+
+    root_pairs = (
         "AGENTS",
         "CONTRIBUTING",
         "CODE_OF_CONDUCT",
@@ -204,18 +214,17 @@ def check_bilingual(report: Report) -> None:
         "ROADMAP",
         "CHANGELOG",
     )
-    docs_docs = ("how-to-use", "glossary", "ai-instructions", "prompt-templates")
+    for name in root_pairs:
+        if not (ROOT / f"{name}.md").is_file():
+            report.error(f"dokumen hilang: {name}.md")
+        if not (ROOT / "i18n" / "id" / f"{name}.md").is_file():
+            report.error(f"pasangan bahasa hilang: i18n/id/{name}.md")
 
-    for name in root_docs:
-        for variant in (f"{name}.md", f"{name}-ID.md"):
-            if not (ROOT / variant).is_file():
-                report.error(f"dokumen dua bahasa tidak lengkap: {variant} hilang")
-
-    for name in docs_docs:
-        for variant in (f"{name}.md", f"{name}-ID.md"):
-            path = ROOT / "docs" / variant
-            if not path.is_file():
-                report.error(f"dokumen dua bahasa tidak lengkap: docs/{variant} hilang")
+    for name in ("how-to-use", "glossary", "ai-instructions", "prompt-templates"):
+        if not (ROOT / "docs" / f"{name}.md").is_file():
+            report.error(f"dokumen hilang: docs/{name}.md")
+        if not (ROOT / "i18n" / "id" / "docs" / f"{name}.md").is_file():
+            report.error(f"pasangan bahasa hilang: i18n/id/docs/{name}.md")
 
 
 AGENT_ENTRYPOINTS = (

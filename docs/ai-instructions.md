@@ -1,6 +1,6 @@
 # AI agent instructions
 
-Bahasa Indonesia: [`ai-instructions-ID.md`](ai-instructions-ID.md)
+Bahasa Indonesia: [`docs/ai-instructions.md`](../i18n/id/docs/ai-instructions.md)
 
 These rules apply to any AI agent that reads, audits or edits this repo. The short version is [`AGENTS.md`](../AGENTS.md).
 

@@ -2,7 +2,7 @@
 
 Direction: become the context file an AI reads before it builds a web product. The checklist exists; the work now is making it easier for both machines and people to use.
 
-Bahasa Indonesia: [`ROADMAP-ID.md`](ROADMAP-ID.md)
+Bahasa Indonesia: [`ROADMAP.md`](i18n/id/ROADMAP.md)
 
 ## Now — v1.x
 

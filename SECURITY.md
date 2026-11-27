@@ -1,6 +1,6 @@
 # Security
 
-Bahasa Indonesia: [`SECURITY-ID.md`](SECURITY-ID.md)
+Bahasa Indonesia: [`SECURITY.md`](i18n/id/SECURITY.md)
 
 ## Risk surface
 

@@ -1,6 +1,6 @@
 # Prompt templates
 
-Bahasa Indonesia: [`prompt-templates-ID.md`](prompt-templates-ID.md)
+Bahasa Indonesia: [`docs/prompt-templates.md`](../i18n/id/docs/prompt-templates.md)
 
 Paste-ready prompts. Replace whatever sits inside `<angle brackets>`. Every example assumes the model can fetch a URL.
 

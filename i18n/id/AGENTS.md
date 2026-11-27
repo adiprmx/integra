@@ -2,7 +2,7 @@
 
 Aturan kerja untuk AI agent (Claude Code, Codex, Cursor, Copilot, Gemini, dan lainnya) yang membaca atau mengubah repo ini. Baca sebelum melakukan apa pun.
 
-English: [`AGENTS.md`](AGENTS.md)
+English: [`AGENTS.md`](../../AGENTS.md)
 
 ## Apa repo ini
 
@@ -68,4 +68,4 @@ python3 scripts/export.py --format csv --section 03
 - Tanpa dependency pihak ketiga. Hanya Python 3 standard library.
 - Jangan mengubah `LICENSE`.
 - Perubahan `data/checklist.json` wajib disertai perubahan pasangan di `checklist/*.md`.
-- Teks item tetap bahasa Indonesia. Hanya prosa dan prompt yang dua bahasa; penerjemahan item tercatat di [`ROADMAP-ID.md`](ROADMAP-ID.md).
+- Teks item tetap bahasa Indonesia. Hanya prosa dan prompt yang dua bahasa; penerjemahan item tercatat di [`ROADMAP.md`](ROADMAP.md).

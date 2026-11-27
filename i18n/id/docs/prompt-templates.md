@@ -1,6 +1,6 @@
 # Template prompt
 
-English: [`prompt-templates.md`](prompt-templates.md)
+English: [`docs/prompt-templates.md`](../../../docs/prompt-templates.md)
 
 Prompt siap tempel. Ganti isi `<kurung sudut>`. Semua contoh menganggap model bisa membuka URL.
 
