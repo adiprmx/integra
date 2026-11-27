@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Regenerasi context/integra-context.md dari data/checklist.json.
+"""Generate the agent-facing context files from data/checklist.json.
 
-Satu file gabungan untuk ditempel atau di-fetch AI agent. Deterministik:
-jalankan ulang, hasilnya sama selama data tidak berubah.
+Outputs, all deterministic:
+    context/integra-context.md   full context, Indonesian (human + agent)
+    llms-full.txt                full context, English labels
+    llms.txt                     index and usage rules (llmstxt.org convention)
 
-Pakai: python3 scripts/build_context.py [--check]
-       --check   keluar dengan kode 1 kalau file di disk sudah tidak sama
+Usage:
+    python3 scripts/build_context.py            write all files
+    python3 scripts/build_context.py --check    exit 1 if any file is stale
 """
 
 from __future__ import annotations
@@ -16,39 +19,36 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "checklist.json"
-OUT = ROOT / "context" / "integra-context.md"
 REPO = "https://github.com/adiprmx/integra"
 
-HEADER = """# Integra — konteks proyek
+OUTPUTS = {
+    "md": ROOT / "context" / "integra-context.md",
+    "full": ROOT / "llms-full.txt",
+    "index": ROOT / "llms.txt",
+}
 
-File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`.
-Jangan diedit manual. Repo: {repo}
-
-## Apa ini
-
-Konteks proyek dan checklist kelengkapan untuk membangun website dan aplikasi.
-Dibuat supaya AI agent dan manusia memakai pemahaman yang sama tentang apa yang
-dibangun, untuk siapa, dan apa yang masih kurang.
-
-## Aturan pemakaian
+RULES_ID = """## Aturan pemakaian
 
 1. Kerjakan hanya bagian yang relevan dengan tugas. Jangan mulai dari semua item.
 2. Jangan menambah item di luar daftar ini tanpa bertanya. Kalau butuh, tulis sebagai usulan.
-3. Status `Punya` hanya untuk item yang terbukti ada dan berfungsi. Ragu = `Belum`.
-4. Satu item, satu status. Item `Punya` tidak masuk urutan.
-5. Selalu sebut nomor bagian (01–06) saat merujuk item.
-6. Skor dihitung per bagian: jumlah `Punya` dibagi jumlah item bagian itu.
+3. Status `Punya` (Have) hanya untuk item yang terbukti ada dan berfungsi. Ragu berarti Belum.
+4. Satu item, satu status. Item Punya tidak masuk urutan.
+5. Selalu sebut nomor bagian (01-06) saat merujuk item.
+6. Skor dihitung per bagian: jumlah Punya dibagi jumlah item bagian itu.
    Jangan menggabungkan skor semua bagian menjadi satu angka.
-
-## Ringkasan
-
-{summary}
-
-## Isi
-
 """
 
-FOOTER = """
+RULES_EN = """## Usage rules
+
+1. Work only on the section that matters for the task. Never start with all items.
+2. Do not add items outside this list without asking. If you need one, mark it as a proposal.
+3. Status `Have` only for items proven to exist and work. When unsure, treat it as Missing.
+4. One status per item. Have items never appear in an order list.
+5. Always cite the section number (01-06) when referencing an item.
+6. Score a section as Have divided by its item count. Never sum section scores into one number.
+"""
+
+FOOTER_ID = """
 ## Format laporan audit
 
 ```text
@@ -59,74 +59,170 @@ Urutan:
 1. <nama item>
 2. <nama item>
 ```
+"""
 
-## Berkas terkait
+FOOTER_EN = """
+## Audit report format
 
-- `AGENTS.md` — aturan kerja agent
-- `data/checklist.json` — data mentah
-- `checklist/*.md` — versi manusia per bagian
-- `docs/prompt-templates.md` — prompt siap tempel
+```text
+Section: <number> <section name>
+Have: <count>
+Missing: <count>
+Order:
+1. <item name>
+2. <item name>
+```
 """
 
 
-def build() -> str:
-    data = json.loads(DATA.read_text(encoding="utf-8"))
-    sections = data["sections"]
+def load() -> dict:
+    return json.loads(DATA.read_text(encoding="utf-8"))
 
+
+def summary_table(sections: list[dict], labels: tuple[str, str, str], heading: str) -> str:
     total_items = sum(len(s["items"]) for s in sections)
     total_have = sum(len(s["have"]) for s in sections)
     total_missing = sum(len(s["missing"]) for s in sections)
-
-    summary = [
-        f"Total: **{total_items} item** — {total_have} Punya, {total_missing} Belum.",
+    lines = [
+        heading,
         "",
-        "| Bagian | Item | Punya | Belum |",
+        f"| Section | {labels[0]} | {labels[1]} | {labels[2]} |",
         "|---|--:|--:|--:|",
     ]
     for section in sections:
-        summary.append(
+        lines.append(
             f"| {section['id']} | {len(section['items'])} | "
             f"{len(section['have'])} | {len(section['missing'])} |"
         )
-    summary.append(f"| **Total** | **{total_items}** | **{total_have}** | **{total_missing}** |")
+    lines.append(
+        f"| **Total** | **{total_items}** | **{total_have}** | **{total_missing}** |"
+    )
+    return "\n".join(lines)
 
-    parts = [HEADER.format(repo=REPO, summary="\n".join(summary))]
+
+def render(lang: str) -> str:
+    data = load()
+    sections = data["sections"]
+    if lang == "id":
+        head = f"""# Integra — konteks proyek
+
+File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`.
+Jangan diedit manual. Repo: {REPO}
+
+## Apa ini
+
+Konteks proyek dan checklist kelengkapan untuk membangun website dan aplikasi.
+Dibuat supaya AI agent dan manusia memakai pemahaman yang sama tentang apa yang
+dibangun, untuk siapa, dan apa yang masih kurang.
+"""
+        rules, footer = RULES_ID, FOOTER_ID
+        summary = summary_table(sections, ("Item", "Punya", "Belum"), "## Ringkasan")
+        have_label, missing_label = "Punya", "Belum"
+        item_word, order_title = "Item", "Urutan pengerjaan"
+    else:
+        head = f"""# Integra — project context
+
+Generated by `scripts/build_context.py` from `data/checklist.json`.
+Do not edit by hand. Repo: {REPO}
+
+## What this is
+
+Project context and a product completeness checklist for building websites and apps.
+It exists so that AI agents and humans share one understanding of what is being
+built, for whom, and what is still missing.
+"""
+        rules, footer = RULES_EN, FOOTER_EN
+        summary = summary_table(sections, ("Items", "Have", "Missing"), "## Summary")
+        have_label, missing_label = "Have", "Missing"
+        item_word, order_title = "Item", "Order"
+
+    parts = [head, rules, summary, "\n## Contents\n"]
 
     for section in sections:
         parts.append(f"## {section['id']}\n\n{section['title']}\n")
         parts.append(
-            f"Item: {len(section['items'])} — Punya {len(section['have'])}, "
-            f"Belum {len(section['missing'])}.\n"
+            f"{item_word}: {len(section['items'])} — {have_label} "
+            f"{len(section['have'])}, {missing_label} {len(section['missing'])}.\n"
         )
-        parts.append("### Item\n")
+        parts.append(f"### {item_word}\n")
         parts.append("\n".join(f"- {item}" for item in section["items"]))
         parts.append("")
-
         if section.get("order"):
-            parts.append("### Urutan pengerjaan\n")
+            parts.append(f"### {order_title}\n")
             parts.append("\n".join(f"{i}. {step}" for i, step in enumerate(section["order"], 1)))
             parts.append("")
 
-    parts.append(FOOTER)
+    parts.append(footer)
     text = "\n".join(parts)
     return text if text.endswith("\n") else text + "\n"
 
 
+def render_index() -> str:
+    data = load()
+    sections = data["sections"]
+    total = sum(len(s["items"]) for s in sections)
+    have = sum(len(s["have"]) for s in sections)
+    lines = [
+        "# Integra",
+        "",
+        "> Project context and a product completeness checklist for teams building with AI.",
+        f"> {total} items across six sections. {have} proven, the rest missing. MIT.",
+        "",
+        "Integra gives an AI agent the project before it writes code: what is being",
+        "built, for whom, and which parts are still unfinished. Items are one feature",
+        "per line, each marked Have (proven working) or Missing (absent, partial, broken).",
+        "",
+        "## Files",
+        "",
+        f"- [Full context, English]({REPO}/raw/main/llms-full.txt): every section, every item, the order to build in.",
+        f"- [Full context, Indonesian]({REPO}/raw/main/context/integra-context.md): same content, Indonesian prose.",
+        f"- [Working rules]({REPO}/raw/main/AGENTS.md): what an agent may and may not do.",
+        f"- [Data]({REPO}/raw/main/data/checklist.json): machine source, six sections.",
+        f"- [Prompt templates]({REPO}/raw/main/docs/prompt-templates.md): per-task prompts.",
+        f"- [How to use]({REPO}/raw/main/docs/how-to-use.md): audit format and evidence rules.",
+        "",
+        "## Usage rules",
+        "",
+        "1. Work only on the section relevant to the task.",
+        "2. Do not invent items. Propose them instead.",
+        "3. `Have` requires proof; otherwise the item is `Missing`.",
+        "4. One status per item; Have items never appear in an order.",
+        "5. Cite the section number (01-06).",
+        "6. Never sum section scores into one number.",
+        "",
+        "## Optional",
+        "",
+        f"- [{REPO}]({REPO}): repository, issues, roadmap.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
 def main(argv: list[str]) -> int:
-    text = build()
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    old = OUT.read_text(encoding="utf-8") if OUT.is_file() else ""
+    texts = {
+        "md": render("id"),
+        "full": render("en"),
+        "index": render_index(),
+    }
 
     if "--check" in argv:
-        if old != text:
-            print(f"KEDALUWARSA: {OUT.relative_to(ROOT)} berbeda dari data/checklist.json")
+        stale = []
+        for key, path in OUTPUTS.items():
+            current = path.read_text(encoding="utf-8") if path.is_file() else ""
+            if current != texts[key]:
+                stale.append(path.relative_to(ROOT))
+        if stale:
+            for path in stale:
+                print(f"STALE: {path}")
             print("Jalankan: python3 scripts/build_context.py")
             return 1
-        print(f"OK: {OUT.relative_to(ROOT)} mutakhir ({len(text)} karakter)")
+        print("OK: semua file konteks mutakhir")
         return 0
 
-    OUT.write_text(text, encoding="utf-8")
-    print(f"ditulis: {OUT.relative_to(ROOT)} ({len(text)} karakter)")
+    for key, path in OUTPUTS.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(texts[key], encoding="utf-8")
+        print(f"ditulis: {path.relative_to(ROOT)} ({len(texts[key])} karakter)")
     return 0
 
 

@@ -1,59 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-label="How it works: send the context, pick one section, work the order">
-  <defs>
-    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#111a2e"/>
-      <stop offset="1" stop-color="#0d1526"/>
-    </linearGradient>
-    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
-    <marker id="head" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
-      <path d="M0 0 L9 4.5 L0 9 z" fill="#a78bfa"/>
-    </marker>
-  </defs>
+  <rect width="1120" height="300" fill="#0a0a0b"/>
+  <rect x="0" y="0" width="1120" height="1" fill="#ffffff" fill-opacity="0.08"/>
 
-  <rect width="1120" height="300" rx="12" fill="#0b1220"/>
-  <rect x="0.5" y="0.5" width="1119" height="299" rx="12" fill="none" stroke="#1e293b"/>
+  <text x="64" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="3.4" fill="#8b8b93">HOW IT WORKS</text>
 
-  <text x="40" y="46" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#64748b">HOW IT WORKS</text>
+  <!-- kolom 1 -->
+  <text x="64" y="118" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="40" fill="#e5c07b">01</text>
+  <text x="64" y="158" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="22" fill="#f4f4f2">Send the context</text>
+  <text x="64" y="188" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">One file before the first prompt.</text>
+  <text x="64" y="210" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">Every agent starts on the</text>
+  <text x="64" y="232" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">same page.</text>
 
-  <g transform="translate(40 76)">
-    <rect width="300" height="170" rx="12" fill="url(#card)" stroke="#1e293b"/>
-    <circle cx="34" cy="34" r="15" fill="#0e7490" opacity="0.25"/>
-    <text x="34" y="39" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#67e8f9">1</text>
-    <text x="62" y="39" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="600" fill="#f1f5f9">Send the context</text>
-    <text x="24" y="84" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">One file, pasted before the</text>
-    <text x="24" y="108" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">first prompt. Every agent</text>
-    <text x="24" y="132" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">starts from the same page.</text>
-    <rect x="24" y="146" width="120" height="6" rx="3" fill="#164e63"/>
-  </g>
+  <line x1="420" y1="96" x2="420" y2="252" stroke="#ffffff" stroke-opacity="0.1"/>
 
-  <path d="M356 160 H414" stroke="url(#flow)" stroke-width="2.5" marker-end="url(#head)"/>
+  <!-- kolom 2 -->
+  <text x="468" y="118" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="40" fill="#e5c07b">02</text>
+  <text x="468" y="158" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="22" fill="#f4f4f2">Pick one section</text>
+  <text x="468" y="188" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">Not 1006 at once. One product,</text>
+  <text x="468" y="210" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">one section, mark what is</text>
+  <text x="468" y="232" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">actually missing.</text>
 
-  <g transform="translate(430 76)">
-    <rect width="300" height="170" rx="12" fill="url(#card)" stroke="#1e293b"/>
-    <circle cx="34" cy="34" r="15" fill="#6d28d9" opacity="0.25"/>
-    <text x="34" y="39" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#c4b5fd">2</text>
-    <text x="62" y="39" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="600" fill="#f1f5f9">Pick one section</text>
-    <text x="24" y="84" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Not all 1006 at once. One</text>
-    <text x="24" y="108" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">product, one section, mark</text>
-    <text x="24" y="132" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">what is actually missing.</text>
-    <rect x="24" y="146" width="72" height="6" rx="3" fill="#4c1d95"/>
-  </g>
+  <line x1="824" y1="96" x2="824" y2="252" stroke="#ffffff" stroke-opacity="0.1"/>
 
-  <path d="M746 160 H804" stroke="url(#flow)" stroke-width="2.5" marker-end="url(#head)"/>
+  <!-- kolom 3 -->
+  <text x="872" y="118" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="40" fill="#e5c07b">03</text>
+  <text x="872" y="158" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="22" fill="#f4f4f2">Work the order</text>
+  <text x="872" y="188" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">Priority ships with the repo.</text>
+  <text x="872" y="210" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">Start at number one, not at</text>
+  <text x="872" y="232" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#a1a1aa">whatever feels fun today.</text>
 
-  <g transform="translate(820 76)">
-    <rect width="260" height="170" rx="12" fill="url(#card)" stroke="#1e293b"/>
-    <circle cx="34" cy="34" r="15" fill="#0f766e" opacity="0.25"/>
-    <text x="34" y="39" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#5eead4">3</text>
-    <text x="62" y="39" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="600" fill="#f1f5f9">Work the order</text>
-    <text x="24" y="84" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Priority ships with the repo.</text>
-    <text x="24" y="108" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Start at number one, not at</text>
-    <text x="24" y="132" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">whatever feels fun today.</text>
-    <rect x="24" y="146" width="168" height="6" rx="3" fill="#115e59"/>
-  </g>
-
-  <text x="40" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#475569">same context for humans and agents · nothing invented · status needs proof</text>
+  <line x1="64" y1="272" x2="1056" y2="272" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="64" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#5a5a62">SAME CONTEXT FOR HUMANS AND AGENTS · NOTHING INVENTED · STATUS NEEDS PROOF</text>
 </svg>

@@ -1,0 +1,30 @@
+# Integra
+
+> Project context and a product completeness checklist for teams building with AI.
+> 1006 items across six sections. 35 proven, the rest missing. MIT.
+
+Integra gives an AI agent the project before it writes code: what is being
+built, for whom, and which parts are still unfinished. Items are one feature
+per line, each marked Have (proven working) or Missing (absent, partial, broken).
+
+## Files
+
+- [Full context, English](https://github.com/adiprmx/integra/raw/main/llms-full.txt): every section, every item, the order to build in.
+- [Full context, Indonesian](https://github.com/adiprmx/integra/raw/main/context/integra-context.md): same content, Indonesian prose.
+- [Working rules](https://github.com/adiprmx/integra/raw/main/AGENTS.md): what an agent may and may not do.
+- [Data](https://github.com/adiprmx/integra/raw/main/data/checklist.json): machine source, six sections.
+- [Prompt templates](https://github.com/adiprmx/integra/raw/main/docs/prompt-templates.md): per-task prompts.
+- [How to use](https://github.com/adiprmx/integra/raw/main/docs/how-to-use.md): audit format and evidence rules.
+
+## Usage rules
+
+1. Work only on the section relevant to the task.
+2. Do not invent items. Propose them instead.
+3. `Have` requires proof; otherwise the item is `Missing`.
+4. One status per item; Have items never appear in an order.
+5. Cite the section number (01-06).
+6. Never sum section scores into one number.
+
+## Optional
+
+- [https://github.com/adiprmx/integra](https://github.com/adiprmx/integra): repository, issues, roadmap.

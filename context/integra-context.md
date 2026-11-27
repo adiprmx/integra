@@ -13,17 +13,15 @@ dibangun, untuk siapa, dan apa yang masih kurang.
 
 1. Kerjakan hanya bagian yang relevan dengan tugas. Jangan mulai dari semua item.
 2. Jangan menambah item di luar daftar ini tanpa bertanya. Kalau butuh, tulis sebagai usulan.
-3. Status `Punya` hanya untuk item yang terbukti ada dan berfungsi. Ragu = `Belum`.
-4. Satu item, satu status. Item `Punya` tidak masuk urutan.
-5. Selalu sebut nomor bagian (01–06) saat merujuk item.
-6. Skor dihitung per bagian: jumlah `Punya` dibagi jumlah item bagian itu.
+3. Status `Punya` (Have) hanya untuk item yang terbukti ada dan berfungsi. Ragu berarti Belum.
+4. Satu item, satu status. Item Punya tidak masuk urutan.
+5. Selalu sebut nomor bagian (01-06) saat merujuk item.
+6. Skor dihitung per bagian: jumlah Punya dibagi jumlah item bagian itu.
    Jangan menggabungkan skor semua bagian menjadi satu angka.
 
 ## Ringkasan
 
-Total: **1006 item** — 35 Punya, 943 Belum.
-
-| Bagian | Item | Punya | Belum |
+| Section | Item | Punya | Belum |
 |---|--:|--:|--:|
 | 01-shell-global | 125 | 6 | 111 |
 | 02-landing-marketing | 160 | 13 | 147 |
@@ -33,8 +31,7 @@ Total: **1006 item** — 35 Punya, 943 Belum.
 | 06-lintas-potong | 190 | 5 | 184 |
 | **Total** | **1006** | **35** | **943** |
 
-## Isi
-
+## Contents
 
 ## 01-shell-global
 
@@ -1157,10 +1154,3 @@ Urutan:
 1. <nama item>
 2. <nama item>
 ```
-
-## Berkas terkait
-
-- `AGENTS.md` — aturan kerja agent
-- `data/checklist.json` — data mentah
-- `checklist/*.md` — versi manusia per bagian
-- `docs/prompt-templates.md` — prompt siap tempel

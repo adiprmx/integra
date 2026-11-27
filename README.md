@@ -101,6 +101,26 @@ The reply names section numbers and item text from the file. When the agent cann
 
 </details>
 
+## Works with any AI
+
+No install, no account, no plugin. Every tool gets a pointer file it already looks for, and all of them end up in the same rules.
+
+| Tool | Reads automatically | If it does not |
+|---|---|---|
+| Claude Code | `CLAUDE.md` → [`AGENTS.md`](AGENTS.md) | nothing to do |
+| Codex / OpenAI CLI | [`AGENTS.md`](AGENTS.md) | nothing to do |
+| Cursor | `.cursorrules` | keep the repo open, it reads the root check-in file |
+| Windsurf | `.windsurfrules` | same |
+| Copilot Chat | `.github/copilot-instructions.md` | same |
+| Gemini CLI | `GEMINI.md` | same |
+| Aider | `.aider.conf.yml` (`AGENTS.md`, `llms.txt`) | same |
+| ChatGPT / Claude / Gemini web | nothing, no repo access | paste the prompt above, or attach [`llms-full.txt`](llms-full.txt) |
+| Any agent that can fetch a URL | [`llms.txt`](llms.txt) index, then [`llms-full.txt`](llms-full.txt) | one fetch, 29 KB, done |
+
+[`llms.txt`](llms.txt) follows the [llmstxt.org](https://llmstxt.org) convention: a short index any model can read, with links to the full context. That is the surface that works when you cannot clone the repo and have no tool integration.
+
+Nothing is enforced by a plugin. The entry files are checked in CI, so they cannot silently drift from `AGENTS.md`.
+
 ## How it works
 
 <img src="docs/assets/alur.svg" alt="Send the context, pick one section, work the order" width="100%">
@@ -141,6 +161,9 @@ Not a SaaS, not a template pack, not a linter for your UI. There is nothing to i
 integra/
 ├── README.md / README-ID.md                    English and Indonesian
 ├── AGENTS.md / AGENTS-ID.md                    working rules for AI agents
+├── CLAUDE.md · GEMINI.md · .cursorrules        per-tool entry points
+├── .windsurfrules · .aider.conf.yml
+├── llms.txt · llms-full.txt                    llmstxt.org index and full context
 ├── CONTRIBUTING.md / CONTRIBUTING-ID.md
 ├── CODE_OF_CONDUCT.md / CODE_OF_CONDUCT-ID.md
 ├── SECURITY.md / SECURITY-ID.md
@@ -160,11 +183,11 @@ integra/
 │   ├── ai-instructions.md / ai-instructions-ID.md
 │   └── prompt-templates.md / prompt-templates-ID.md
 ├── scripts/
-│   ├── validate.py           structure, README numbers, duplicates, links, language pairs
-│   ├── build_context.py      regenerates the context file (--check in CI)
+│   ├── validate.py           structure, README numbers, duplicates, links, language pairs, agent entry points
+│   ├── build_context.py      regenerates context file plus llms.txt / llms-full.txt
 │   └── export.py             CSV / JSON / Markdown, per section
 ├── tests/
-│   └── test_validate.py      stdlib unittest, 10 tests
+│   └── test_validate.py      stdlib unittest, 12 tests
 └── .github/                  issue forms, PR template, dependabot, CI
 ```
 

@@ -218,6 +218,33 @@ def check_bilingual(report: Report) -> None:
                 report.error(f"dokumen dua bahasa tidak lengkap: docs/{variant} hilang")
 
 
+AGENT_ENTRYPOINTS = (
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    ".cursorrules",
+    ".windsurfrules",
+    ".aider.conf.yml",
+    ".github/copilot-instructions.md",
+)
+
+
+def check_agent_entrypoints(report: Report) -> None:
+    """Setiap tool AI butuh pintu masuk yang menunjuk aturan kerja yang sama."""
+    for relative in AGENT_ENTRYPOINTS:
+        path = ROOT / relative
+        if not path.is_file():
+            report.error(f"pintu masuk agent hilang: {relative}")
+            continue
+        text = path.read_text(encoding="utf-8")
+        if "AGENTS.md" not in text:
+            report.error(f"{relative} tidak merujuk AGENTS.md")
+
+    for generated in ("llms.txt", "llms-full.txt", "context/integra-context.md"):
+        if not (ROOT / generated).is_file():
+            report.error(f"file konteks hilang: {generated} (jalankan scripts/build_context.py)")
+
+
 def main() -> int:
     report = Report()
     sections = load_sections(report)
@@ -228,6 +255,7 @@ def main() -> int:
         check_markdown(sections, report)
     check_links(report)
     check_bilingual(report)
+    check_agent_entrypoints(report)
     report.print()
     return 1 if report.errors else 0
 

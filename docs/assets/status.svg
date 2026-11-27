@@ -1,72 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-label="Have per section: 01 4.8 percent, 02 8.1 percent, 03 0.6 percent, 04 2.4 percent, 05 3.0 percent, 06 2.6 percent, overall 3.5 percent">
-  <defs>
-    <linearGradient id="bar1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#38bdf8"/>
-    </linearGradient>
-    <linearGradient id="bar2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#60a5fa"/>
-    </linearGradient>
-    <linearGradient id="bar3" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400" role="img" aria-label="Have per section: 01 4.8 percent, 02 8.1 percent, 03 0.6 percent, 04 2.4 percent, 05 3.0 percent, 06 2.6 percent, overall 3.5 percent">
+  <rect width="1120" height="400" fill="#0a0a0b"/>
+  <rect x="0" y="0" width="1120" height="1" fill="#ffffff" fill-opacity="0.08"/>
 
-  <rect width="1120" height="430" rx="14" fill="#0b1322"/>
-  <rect x="0.5" y="0.5" width="1119" height="429" rx="14" fill="none" stroke="#1e293b"/>
+  <text x="64" y="64" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="26" fill="#f4f4f2">Have, by section</text>
+  <text x="64" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6f6f78">35 of 1006 items. The rest is still missing.</text>
 
-  <text x="40" y="48" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="600" fill="#f8fafc">Have, by section</text>
-  <text x="40" y="76" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#7c8ba1">35 of 1006 items. The rest is still missing, and that is the real number.</text>
-
-  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94a3b8">
-    <text x="40" y="118">01  Shell global</text>
-    <text x="40" y="162">02  Landing / marketing</text>
-    <text x="40" y="206">03  Onboarding</text>
-    <text x="40" y="250">04  Dashboard</text>
-    <text x="40" y="294">05  Developer-facing</text>
-    <text x="40" y="338">06  Cross-cutting</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b4b4bb">
+    <text x="64" y="140">01  Shell global</text>
+    <text x="64" y="184">02  Landing / marketing</text>
+    <text x="64" y="228">03  Onboarding</text>
+    <text x="64" y="272">04  Dashboard</text>
+    <text x="64" y="316">05  Developer-facing</text>
   </g>
 
-  <g fill="#131c2e">
-    <rect x="200" y="106" width="640" height="14" rx="7"/>
-    <rect x="200" y="150" width="640" height="14" rx="7"/>
-    <rect x="200" y="194" width="640" height="14" rx="7"/>
-    <rect x="200" y="238" width="640" height="14" rx="7"/>
-    <rect x="200" y="282" width="640" height="14" rx="7"/>
-    <rect x="200" y="326" width="640" height="14" rx="7"/>
+  <g fill="#ffffff" fill-opacity="0.06">
+    <rect x="260" y="132" width="620" height="2"/>
+    <rect x="260" y="176" width="620" height="2"/>
+    <rect x="260" y="220" width="620" height="2"/>
+    <rect x="260" y="264" width="620" height="2"/>
+    <rect x="260" y="308" width="620" height="2"/>
   </g>
 
-  <!-- 640px track: 1% = 6.4px -->
-  <g>
-    <rect x="200" y="106" width="31" height="14" rx="7" fill="url(#bar1)"/>
-    <rect x="200" y="150" width="52" height="14" rx="7" fill="url(#bar2)"/>
-    <rect x="200" y="194" width="7" height="14" rx="3.5" fill="#60a5fa"/>
-    <rect x="200" y="238" width="15" height="14" rx="7" fill="#818cf8"/>
-    <rect x="200" y="282" width="19" height="14" rx="7" fill="url(#bar3)"/>
-    <rect x="200" y="326" width="17" height="14" rx="7" fill="#a78bfa"/>
+  <!-- skala 1% = 6.2px -->
+  <g fill="#e5c07b">
+    <rect x="260" y="129" width="30" height="8"/>
+    <rect x="260" y="173" width="50" height="8"/>
+    <rect x="260" y="217" width="4" height="8"/>
+    <rect x="260" y="261" width="15" height="8"/>
+    <rect x="260" y="305" width="19" height="8"/>
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7c8ba1" text-anchor="end">
-    <text x="940" y="118">6 / 125</text>
-    <text x="940" y="162">13 / 160</text>
-    <text x="940" y="206">1 / 156</text>
-    <text x="940" y="250">5 / 211</text>
-    <text x="940" y="294">5 / 164</text>
-    <text x="940" y="338">5 / 190</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6f6f78" text-anchor="end">
+    <text x="940" y="140">6 / 125</text>
+    <text x="940" y="184">13 / 160</text>
+    <text x="940" y="228">1 / 156</text>
+    <text x="940" y="272">5 / 211</text>
+    <text x="940" y="316">5 / 164</text>
   </g>
 
-  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="end">
-    <text x="1040" y="118">4.8%</text>
-    <text x="1040" y="162">8.1%</text>
-    <text x="1040" y="206">0.6%</text>
-    <text x="1040" y="250">2.4%</text>
-    <text x="1040" y="294">3.0%</text>
-    <text x="1040" y="338">2.6%</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f4f4f2" text-anchor="end">
+    <text x="1056" y="140">4.8%</text>
+    <text x="1056" y="184">8.1%</text>
+    <text x="1056" y="228">0.6%</text>
+    <text x="1056" y="272">2.4%</text>
+    <text x="1056" y="316">3.0%</text>
   </g>
 
-  <line x1="40" y1="366" x2="1080" y2="366" stroke="#1e293b"/>
-  <text x="40" y="392" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748b">"Have" only for items proven to exist and work · source: data/checklist.json</text>
-  <text x="1080" y="392" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94a3b8">overall 3.5%</text>
+  <line x1="64" y1="344" x2="1056" y2="344" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <text x="64" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#b4b4bb">06  Cross-cutting</text>
+  <text x="940" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6f6f78" text-anchor="end">5 / 190</text>
+  <text x="1056" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f4f4f2" text-anchor="end">2.6%</text>
+
+  <text x="64" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#5a5a62">"HAVE" ONLY FOR ITEMS PROVEN TO EXIST AND WORK</text>
+  <text x="1056" y="396" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#5a5a62">OVERALL 3.5%</text>
 </svg>

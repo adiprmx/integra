@@ -101,6 +101,26 @@ Jawaban yang datang menyebut nomor bagian dan teks item dari file itu. Kalau age
 
 </details>
 
+## Bisa dipakai semua AI
+
+Tanpa instalasi, tanpa akun, tanpa plugin. Tiap tool punya file pintu masuk yang memang ia cari, dan semuanya berakhir di aturan yang sama.
+
+| Tool | Dibaca otomatis | Kalau tidak |
+|---|---|---|
+| Claude Code | `CLAUDE.md` → [`AGENTS-ID.md`](AGENTS-ID.md) | tidak perlu apa-apa |
+| Codex / OpenAI CLI | [`AGENTS-ID.md`](AGENTS-ID.md) | tidak perlu apa-apa |
+| Cursor | `.cursorrules` | biarkan repo terbuka, file root terbaca |
+| Windsurf | `.windsurfrules` | sama |
+| Copilot Chat | `.github/copilot-instructions.md` | sama |
+| Gemini CLI | `GEMINI.md` | sama |
+| Aider | `.aider.conf.yml` (`AGENTS.md`, `llms.txt`) | sama |
+| ChatGPT / Claude / Gemini web | tidak ada, tanpa akses repo | tempel prompt di atas, atau lampirkan [`llms-full.txt`](llms-full.txt) |
+| Agent apa pun yang bisa fetch URL | indeks [`llms.txt`](llms.txt), lalu [`llms-full.txt`](llms-full.txt) | satu fetch, 29 KB, selesai |
+
+[`llms.txt`](llms.txt) mengikuti konvensi [llmstxt.org](https://llmstxt.org): indeks pendek yang bisa dibaca model apa pun, dengan tautan ke konteks lengkap. Itu permukaan yang bekerja saat repo tidak bisa di-clone dan tool tidak punya integrasi.
+
+Tidak ada yang dijaga plugin. File pintu masuknya diperiksa CI, jadi tidak bisa diam-diam menyimpang dari `AGENTS-ID.md`.
+
 ## Cara kerjanya
 
 <img src="docs/assets/alur.svg" alt="Kirim konteks, pilih satu bagian, kerjakan urutan" width="100%">
@@ -141,6 +161,9 @@ Bukan SaaS, bukan paket template, bukan linter untuk UI-mu. Tidak ada yang perlu
 integra/
 ├── README.md / README-ID.md                    Inggris dan Indonesia
 ├── AGENTS.md / AGENTS-ID.md                    aturan kerja AI agent
+├── CLAUDE.md · GEMINI.md · .cursorrules        pintu masuk per tool
+├── .windsurfrules · .aider.conf.yml
+├── llms.txt · llms-full.txt                    indeks llmstxt.org dan konteks penuh
 ├── CONTRIBUTING.md / CONTRIBUTING-ID.md
 ├── CODE_OF_CONDUCT.md / CODE_OF_CONDUCT-ID.md
 ├── SECURITY.md / SECURITY-ID.md
@@ -152,7 +175,7 @@ integra/
 ├── data/schema.json              JSON Schema
 ├── checklist/                    enam file Markdown
 ├── docs/                         how-to-use, glossary, ai-instructions, prompt-templates
-├── scripts/                      validate.py, build_context.py, export.py
+├── scripts/                      validate.py, build_context.py (md + llms), export.py
 ├── tests/test_validate.py
 └── .github/                      issue form, PR template, dependabot, CI
 ```

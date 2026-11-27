@@ -1,0 +1,9 @@
+Read AGENTS.md before changing anything in this repo.
+
+Source of truth: data/checklist.json, then checklist/*.md.
+Six sections, 1006 items, fixed. No seventh section.
+Have requires proof. Unproven is Missing.
+Never invent items; propose them in an issue.
+Change the JSON and the matching Markdown in the same pull request.
+
+Single-file context: https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt

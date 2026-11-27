@@ -90,11 +90,21 @@ class TestBuildContext(unittest.TestCase):
         self.assertEqual(build_context.main(["--check"]), 0)
 
     def test_isi_konteks_memuat_semua_bagian(self):
-        text = build_context.build()
+        text = build_context.render("id")
         data = json.loads((ROOT / "data" / "checklist.json").read_text(encoding="utf-8"))
         for section in data["sections"]:
             self.assertIn(section["id"], text)
-        self.assertIn("1006 item", text.replace("**", ""))
+        self.assertIn("| **Total** | **1006** |", text)
+
+    def test_llms_txt_ada_dan_menunjuk_file_lengkap(self):
+        index = (ROOT / "llms.txt").read_text(encoding="utf-8")
+        self.assertIn("llms-full.txt", index)
+        self.assertIn("AGENTS.md", index)
+
+    def test_llms_full_versi_inggris(self):
+        text = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
+        self.assertIn("Usage rules", text)
+        self.assertIn("1006", text)
 
 
 if __name__ == "__main__":

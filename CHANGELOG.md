@@ -20,10 +20,14 @@ Bahasa Indonesia: [`CHANGELOG-ID.md`](CHANGELOG-ID.md)
 - `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, `ROADMAP.md`, `CITATION.cff`.
 - Issue forms: bug, new item, correction.
 - Bilingual docs: every English doc has an `-ID.md` counterpart.
+- Agent entry points: `CLAUDE.md`, `GEMINI.md`, `.cursorrules`, `.windsurfrules`, `.github/copilot-instructions.md`, `.aider.conf.yml`.
+- `llms.txt` (llmstxt.org index) and `llms-full.txt` (full context, English), both generated.
 
 ### Changed
 
 - `README.md` rewritten in English for a global audience, with visual sections and explicit Item / Have / Missing / Order definitions.
+- Banner, flow diagram and status chart redesigned in a typographic style: no gradients, hairlines only, one accent.
+- `scripts/build_context.py` now emits three files (`context/integra-context.md`, `llms-full.txt`, `llms.txt`).
 - `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`, `ROADMAP.md`, `AGENTS.md` now English, with Indonesian mirrors.
 - `docs/how-to-use.md`, `docs/ai-instructions.md`, `docs/glossary.md` translated to English.
 - `ABOUT.md` updated: description, topics, audience.
