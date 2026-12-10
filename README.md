@@ -64,6 +64,20 @@ something is missing. Mark an item Have only with proof, otherwise Missing.
 Report per section: Have, Missing, Order.
 ```
 
+### Use it for your own product — 2 minutes
+
+The status in this repo belongs to one product. Make it yours:
+
+```bash
+git clone https://github.com/adiprmx/integra && cd integra
+python3 scripts/audit.py --reset        # blank status: 0 Have, 594 Missing
+python3 scripts/audit.py --section 03   # answer y/n per item, one section
+```
+
+`audit.py` writes the JSON, regenerates every generated file, and updates
+the README tables. Ragu means Missing — answer `y` only for what you have
+proven in your running product.
+
 <details>
 <summary><strong>Entry file per tool</strong> — every agent lands on the same rules</summary>
 
@@ -141,8 +155,8 @@ checklist/   the six sections as checkbox lists, generated from the JSON
 context/     integra-context.md — the whole checklist as one paste-ready file
 llms.txt     index for anything that fetches URLs; llms-full.txt is the full context
 docs/        how to audit, glossary, agent rules, prompt templates, assets/
-scripts/     validate.py, build_context.py, export.py — standard library only
-tests/       14 unittest cases
+scripts/     audit.py, validate.py, build_context.py, export.py — standard library only
+tests/       16 unittest cases
 i18n/id/     Indonesian mirror of every document
 AGENTS.md    working rules every AI agent reads first
 README-ID.md Indonesian README; CHANGELOG / ROADMAP / CONTRIBUTING /
@@ -160,7 +174,7 @@ README-ID.md Indonesian README; CHANGELOG / ROADMAP / CONTRIBUTING /
 ```bash
 python3 scripts/validate.py                 # data, README numbers, links, language pairs
 python3 scripts/build_context.py --check    # generated files match the JSON
-python3 -m unittest discover -s tests -v    # 14 tests
+python3 -m unittest discover -s tests -v    # 16 tests
 ```
 
 No dependencies, no build step. Python 3 standard library.

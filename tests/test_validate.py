@@ -130,3 +130,30 @@ class TestBuildContext(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestAudit(unittest.TestCase):
+    def _section(self):
+        return {"id": "03-onboarding", "title": "Onboarding",
+                "items": [f"item {i}" for i in range(1, 16)],
+                "have": ["item 1"], "missing": [f"item {i}" for i in range(2, 16)],
+                "order": ["item 5", "item 3"]}
+
+    def test_reset_empties_status(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import audit
+        section = self._section()
+        audit.reset_section(section)
+        self.assertEqual(section["have"], [])
+        self.assertEqual(len(section["missing"]), 15)
+        self.assertEqual(section["order"], section["items"][:10])
+
+    def test_apply_answers_keeps_ranked_order(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import audit
+        section = self._section()
+        audit.apply_answers(section, ["item 5", "item 2"])
+        self.assertEqual(section["have"], ["item 2", "item 5"])
+        self.assertEqual(section["order"][0], "item 3")
+        self.assertEqual(len(section["order"]), 10)
+        self.assertTrue(set(section["order"]) <= set(section["missing"]))

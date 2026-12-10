@@ -8,7 +8,7 @@ This repo holds documents and standard-library Python scripts. No running applic
 
 What still matters:
 
-- **Scripts** — `scripts/validate.py`, `build_context.py`, `export.py` run on contributor machines and in CI.
+- **Scripts** — `scripts/audit.py`, `validate.py`, `build_context.py`, `export.py` run on contributor machines and in CI.
 - **`.github/workflows/`** — runs shell commands with repo access.
 - **External links** — references in documentation.
 

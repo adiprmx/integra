@@ -66,6 +66,20 @@ kalau ada yang kurang. Tandai item Have hanya dengan bukti, selain itu
 Missing. Laporkan per bagian: Have, Missing, Order.
 ```
 
+### Pakai untuk produkmu sendiri — 2 menit
+
+Status di repo ini milik satu produk. Jadikan milikmu:
+
+```bash
+git clone https://github.com/adiprmx/integra && cd integra
+python3 scripts/audit.py --reset        # status kosong: 0 Have, 594 Missing
+python3 scripts/audit.py --section 03   # jawab y/n per item, satu bagian
+```
+
+`audit.py` menulis JSON-nya, men-generate ulang semua file hasil generate,
+dan memperbarui tabel README. Ragu berarti Missing — jawab `y` hanya untuk
+yang sudah terbukti di produkmu yang berjalan.
+
 <details>
 <summary><strong>File pintu masuk per tool</strong> — semua agent mendarat di aturan yang sama</summary>
 
@@ -143,8 +157,8 @@ checklist/   enam bagian sebagai daftar centang, hasil generate dari JSON
 context/     integra-context.md — seluruh checklist dalam satu file siap tempel
 llms.txt     indeks untuk apa pun yang fetch URL; llms-full.txt konteks lengkapnya
 docs/        cara audit, glosarium, aturan agent, template prompt, assets/
-scripts/     validate.py, build_context.py, export.py — standard library saja
-tests/       14 test unittest
+scripts/     audit.py, validate.py, build_context.py, export.py — standard library saja
+tests/       16 test unittest
 i18n/id/     cermin bahasa Indonesia setiap dokumen
 AGENTS.md    aturan kerja yang dibaca AI agent pertama kali
 README.md    README bahasa Inggris; CHANGELOG / ROADMAP / CONTRIBUTING /
@@ -163,7 +177,7 @@ README.md    README bahasa Inggris; CHANGELOG / ROADMAP / CONTRIBUTING /
 ```bash
 python3 scripts/validate.py                 # data, angka README, tautan, pasangan bahasa
 python3 scripts/build_context.py --check    # file hasil generate cocok dengan JSON
-python3 -m unittest discover -s tests -v    # 14 test
+python3 -m unittest discover -s tests -v    # 16 test
 ```
 
 Tanpa dependency, tanpa build step. Python 3 standard library.

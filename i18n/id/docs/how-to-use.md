@@ -27,6 +27,20 @@ Setiap audit melaporkan tiga kolom:
 
 Satu item satu status. Jangan menandai Have tanpa memeriksa produknya langsung.
 
+## Pakai untuk produkmu sendiri
+
+Status di repo ini milik satu produk. Reset, lalu audit produkmu per bagian:
+
+```bash
+python3 scripts/audit.py --reset        # 0 Have, 594 Missing
+python3 scripts/audit.py --section 03   # y/n per item; ragu berarti Missing
+python3 scripts/validate.py             # semuanya tetap konsisten
+```
+
+Skrip menulis `data/checklist.json`, men-generate ulang file checklist dan
+konteks, dan memperbarui tabel README. Sesudahnya susun ulang Order tiap
+bagian menurut dampak ke pengguna.
+
 ## Audit 10 menit
 
 ### Menit 0–2: pilih bagian

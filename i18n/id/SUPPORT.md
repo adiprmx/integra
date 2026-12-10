@@ -19,7 +19,7 @@ Sebagian besar pertanyaan sudah dijawab dokumen. Cek di sini sebelum membuka iss
 ## Tanya jawab
 
 **Ini aplikasi atau library?**
-Bukan keduanya. Dokumen dan tiga skrip Python. Tanpa build step, tanpa dependency, tanpa instalasi.
+Bukan keduanya. Dokumen dan empat skrip Python. Tanpa build step, tanpa dependency, tanpa instalasi.
 
 **Boleh dipakai komersial?**
 Boleh. MIT, tanpa batasan.

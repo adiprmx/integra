@@ -6,7 +6,7 @@ Bahasa Indonesia: [`AGENTS.md`](i18n/id/AGENTS.md)
 
 ## What this repo is
 
-Integra is a **project context file plus a product completeness checklist** for building websites and apps. There is no application here, no build step, no runtime, and no dependencies. The repo is documents and three Python scripts.
+Integra is a **project context file plus a product completeness checklist** for building websites and apps. There is no application here, no build step, no runtime, and no dependencies. The repo is documents and four Python scripts.
 
 Its purpose: give an AI the same understanding a human has of what is being built, for whom, and what is still missing.
 

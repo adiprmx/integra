@@ -27,6 +27,21 @@ Every audit reports three columns:
 
 One item carries one status. Never mark Have without checking the product directly.
 
+## Use it for your own product
+
+The status in this repo belongs to one product. Reset it, then audit yours
+section by section:
+
+```bash
+python3 scripts/audit.py --reset        # 0 Have, 594 Missing
+python3 scripts/audit.py --section 03   # y/n per item; unsure means Missing
+python3 scripts/validate.py             # everything still consistent
+```
+
+The script writes `data/checklist.json`, regenerates the checklist and
+context files, and updates the README tables. Reorder each section's Order
+afterwards by user impact.
+
 ## A 10-minute audit
 
 ### Minutes 0–2: pick a section

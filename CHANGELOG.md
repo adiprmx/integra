@@ -4,6 +4,12 @@ Notable changes to this repo. Format follows [Keep a Changelog](https://keepacha
 
 Bahasa Indonesia: [`CHANGELOG.md`](i18n/id/CHANGELOG.md)
 
+## [Unreleased]
+
+### Added
+
+- `scripts/audit.py` — use Integra for your own product: `--reset` blanks the status (0 Have, 594 Missing), `--section NN` runs an interactive y/n audit of one section. It writes the JSON, regenerates the generated files, and updates the README tables.
+
 ## [2.0.0] — 2026-12-10
 
 ### Changed

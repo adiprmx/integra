@@ -8,7 +8,7 @@ Repo ini berisi dokumen dan skrip Python standard library. Tidak ada aplikasi be
 
 Yang tetap perlu diperhatikan:
 
-- **Skrip** — `scripts/validate.py`, `build_context.py`, `export.py` dieksekusi di mesin kontributor dan di CI.
+- **Skrip** — `scripts/audit.py`, `validate.py`, `build_context.py`, `export.py` dieksekusi di mesin kontributor dan di CI.
 - **`.github/workflows/`** — menjalankan perintah shell dengan akses repo.
 - **Tautan eksternal** — rujukan di dokumentasi.
 

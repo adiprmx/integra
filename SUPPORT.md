@@ -19,7 +19,7 @@ Most questions are answered by the docs. Check here before opening an issue.
 ## FAQ
 
 **Is this an app or a library?**
-No. Documents and three Python scripts. No build step, no dependencies, nothing to install.
+No. Documents and four Python scripts. No build step, no dependencies, nothing to install.
 
 **Can I use it commercially?**
 Yes. MIT, no restrictions.

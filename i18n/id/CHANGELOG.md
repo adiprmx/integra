@@ -4,6 +4,12 @@ Perubahan penting di repo ini. Format mengikuti [Keep a Changelog](https://keepa
 
 English: [`CHANGELOG.md`](../../CHANGELOG.md)
 
+## [Unreleased]
+
+### Ditambah
+
+- `scripts/audit.py` — pakai Integra untuk produkmu sendiri: `--reset` mengosongkan status (0 Have, 594 Missing), `--section NN` audit interaktif y/n satu bagian. Skrip menulis JSON, men-generate ulang file hasil generate, dan memperbarui tabel README.
+
 ## [2.0.0] — 2026-12-10
 
 ### Diubah
