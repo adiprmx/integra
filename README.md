@@ -37,6 +37,37 @@ sections are, and 594 items with a status an agent can act on.
 No install. No clone. Two prompts — pick yours, fill the blanks, paste into
 ChatGPT, Claude, Gemini, any AI that can fetch a URL, and send.
 
+### ⚡ One sentence, whole product — the fast lane
+
+Say it like you would say it to a person. The prompt does the rest:
+
+```text
+Build me a modern full-stack website for a school.
+
+Read this project context first and follow it as your build contract:
+https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
+
+Rules, no exceptions:
+1. Decide the stack yourself — modern, free-tier friendly, one repo.
+   State your choices in a short table, then build. Ask me only when a
+   decision truly blocks you.
+2. Build from the checklist, section by section, Order number 1 first:
+   shell, landing, onboarding, dashboard, developer-facing, cross-cutting.
+3. ANTI-GIMMICK GUARANTEE: everything real or it does not ship. Real
+   database, real auth, real data flowing end to end. No fake stats, no
+   dead buttons, no placeholder pages dressed as features. If something
+   is not built yet, say "Missing" — never fake a Have.
+4. Every item you claim Have must be proven: run it, click it, test it.
+   Report per section: Have with proof, Missing, next Order.
+5. Ship quality from the start: responsive, accessible, fast, secure
+   headers, error and empty states, tests for the critical flows.
+6. Work in waves and report after each section. Do not stop at a mockup.
+```
+
+Swap one noun and it is another product: *a school*, *an online shop*,
+*a wedding invitation platform*, *a clinic*, *a SaaS for invoices*.
+More ready-made sentences: [`docs/prompt-templates.md`](docs/prompt-templates.md).
+
 ### 🌱 Starting a new project
 
 ```text

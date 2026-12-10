@@ -39,6 +39,39 @@ enam bagiannya, dan 594 item berstatus yang bisa langsung dikerjakan agent.
 Tanpa install. Tanpa clone. Dua prompt — pilih punyamu, isi kosongannya,
 tempel ke ChatGPT, Claude, Gemini, AI apa pun yang bisa fetch URL, kirim.
 
+### ⚡ Satu kalimat, jadi produk — jalur cepat
+
+Bilang saja seperti bilang ke manusia. Prompt-nya yang mengerjakan sisanya:
+
+```text
+Buatkan gua website full-stack modern untuk sekolah.
+
+Baca konteks proyek ini dulu dan jadikan kontrak pembangunannya:
+https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
+
+Aturan, tanpa pengecualian:
+1. Tentukan stack sendiri — modern, ramah free-tier, satu repo. Sebutkan
+   pilihanmu dalam tabel singkat, lalu bangun. Tanya aku hanya kalau ada
+   keputusan yang benar-benar menghalangi.
+2. Bangun dari checklist, per bagian, Order nomor 1 dulu: shell, landing,
+   onboarding, dashboard, developer-facing, lintas-potong.
+3. JAMINAN ANTI-GIMMICK: semuanya nyata atau tidak dirilis. Database
+   nyata, auth nyata, data nyata mengalir ujung ke ujung. Tanpa statistik
+   palsu, tanpa tombol mati, tanpa halaman placeholder yang didandani
+   jadi fitur. Kalau belum dibangun, bilang "Missing" — jangan pernah
+   memalsukan Have.
+4. Setiap item yang kamu klaim Have wajib terbukti: jalankan, klik, uji.
+   Laporkan per bagian: Have dengan bukti, Missing, Order berikutnya.
+5. Kualitas rilis sejak awal: responsif, aksesibel, cepat, header
+   keamanan, keadaan error dan kosong, test untuk alur kritis.
+6. Kerjakan bergelombang dan laporkan sesudah tiap bagian. Jangan
+   berhenti di mockup.
+```
+
+Ganti satu kata benda, jadi produk lain: *sekolah*, *toko online*,
+*platform undangan digital*, *klinik*, *SaaS invoice*.
+Kalimat siap pakai lainnya: [`docs/prompt-templates.md`](i18n/id/docs/prompt-templates.md).
+
 ### 🌱 Baru memulai proyek
 
 ```text

@@ -112,3 +112,45 @@ Jangan mengubah daftar item, jangan menambah bagian.
 Kalau kamu butuh item yang tidak ada, tulis di akhir jawaban
 dengan label "usulan item baru". Jangan diperlakukan seolah sudah ada.
 ```
+
+## 8. Satu kalimat, jadi produk — full-stack, anti-gimmick
+
+Jalur cepat. Satu kalimat dari pengguna, kontrak pembangunan untuk agent.
+Ganti baris pertama dengan produk apa pun; aturannya jangan diubah.
+
+```text
+Buatkan gua website full-stack modern untuk <sekolah / toko online /
+klinik / platform undangan digital / SaaS invoice>.
+
+Baca konteks proyek ini dulu dan jadikan kontrak pembangunannya:
+https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
+
+Aturan, tanpa pengecualian:
+1. Tentukan stack sendiri — modern, ramah free-tier, satu repo. Sebutkan
+   pilihanmu dalam tabel singkat, lalu bangun. Tanya aku hanya kalau ada
+   keputusan yang benar-benar menghalangi.
+2. Bangun dari checklist, per bagian, Order nomor 1 dulu: shell, landing,
+   onboarding, dashboard, developer-facing, lintas-potong.
+3. JAMINAN ANTI-GIMMICK: semuanya nyata atau tidak dirilis. Database
+   nyata, auth nyata, data nyata mengalir ujung ke ujung. Tanpa statistik
+   palsu, tanpa tombol mati, tanpa halaman placeholder yang didandani
+   jadi fitur. Kalau belum dibangun, bilang "Missing" — jangan pernah
+   memalsukan Have.
+4. Setiap item yang kamu klaim Have wajib terbukti: jalankan, klik, uji.
+   Laporkan per bagian: Have dengan bukti, Missing, Order berikutnya.
+5. Kualitas rilis sejak awal: responsif, aksesibel, cepat, header
+   keamanan, keadaan error dan kosong, test untuk alur kritis.
+6. Kerjakan bergelombang dan laporkan sesudah tiap bagian. Jangan
+   berhenti di mockup.
+```
+
+Baris pertama siap pakai, aturan yang sama sesudahnya:
+
+| Produk | Baris pertama |
+|---|---|
+| Sekolah | Buatkan gua website full-stack modern untuk sekolah: PPDB, kelas, jadwal, nilai, pengumuman. |
+| Toko online | Buatkan gua toko online full-stack modern dengan katalog, keranjang, checkout, dan pembayaran QRIS. |
+| Undangan digital | Buatkan gua platform undangan digital modern dengan template, RSVP, dan buku tamu. |
+| Klinik | Buatkan gua website klinik full-stack modern dengan jadwal dokter, booking, dan rekam pasien. |
+| SaaS | Buatkan gua SaaS full-stack modern untuk invoice dengan paket, billing, dan dashboard pelanggan. |
+| Portofolio | Buatkan gua website portofolio modern dengan proyek, tulisan, dan kontak yang benar-benar terkirim. |
