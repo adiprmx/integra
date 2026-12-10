@@ -9,7 +9,7 @@
   <rect x="64" y="208" width="56" height="2" fill="#e5c07b"/>
 
   <text x="64" y="248" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" fill="#a1a1aa">Give the agent the project before it writes the code.</text>
-  <text x="64" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6f6f78">1006 items · six sections · MIT · English and Indonesian</text>
+  <text x="64" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6f6f78">594 items · six sections · MIT · English and Indonesian</text>
 
   <!-- pemisah vertikal -->
   <line x1="880" y1="64" x2="880" y2="288" stroke="#ffffff" stroke-opacity="0.1"/>
@@ -25,12 +25,12 @@
   </g>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f4f4f2" text-anchor="end">
-    <text x="1216" y="88">6 / 125</text>
-    <text x="1216" y="124">13 / 160</text>
-    <text x="1216" y="160">1 / 156</text>
-    <text x="1216" y="196">5 / 211</text>
-    <text x="1216" y="232">5 / 164</text>
-    <text x="1216" y="268">5 / 190</text>
+    <text x="1216" y="88">6 / 87</text>
+    <text x="1216" y="124">14 / 89</text>
+    <text x="1216" y="160">2 / 91</text>
+    <text x="1216" y="196">6 / 116</text>
+    <text x="1216" y="232">5 / 102</text>
+    <text x="1216" y="268">5 / 109</text>
   </g>
 
   <g stroke="#ffffff" stroke-opacity="0.07">

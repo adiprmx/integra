@@ -10,13 +10,13 @@ Bahasa Indonesia: lihat bagian bawah file ini.
 
 ## Description
 
-> Project context and a product completeness checklist for teams building with AI: 1006 items across six sections, readable by agents and humans.
+> Project context and a product completeness checklist for teams building with AI: 594 items across six sections, readable by agents and humans.
 
 147 characters. GitHub's limit is 350.
 
 Shorter variant:
 
-> Project context plus a 1006-item product completeness checklist. Six sections, ranked order, MIT.
+> Project context plus a 594-item product completeness checklist. Six sections, ranked order, MIT.
 
 ## Name
 
@@ -72,7 +72,7 @@ MIT.
 
 ## One-line bio
 
-> Integra: 1006 product completeness items in six sections, built so an AI knows what you are building, for whom, and what is still missing.
+> Integra: 594 product completeness items in six sections, built so an AI knows what you are building, for whom, and what is still missing.
 
 ---
 
@@ -82,7 +82,7 @@ Nama repo: `adiprmx/integra`
 
 Deskripsi:
 
-> Konteks proyek dan checklist kelengkapan produk untuk membangun dengan AI: 1006 item dalam enam bagian, bisa dibaca agent maupun manusia.
+> Konteks proyek dan checklist kelengkapan produk untuk membangun dengan AI: 594 item dalam enam bagian, bisa dibaca agent maupun manusia.
 
 Arti nama: dari bahasa Latin *integrare* — menjadikan utuh. Produk dengan shell rapi tapi onboarding rusak belum utuh.
 
@@ -92,4 +92,4 @@ Audiens: AI agent, founder dan product manager, developer dan designer, tim yang
 
 Kalimat satu baris:
 
-> Integra: 1006 item kelengkapan produk dalam enam bagian, dibuat supaya AI tahu apa yang dibangun, untuk siapa, dan apa yang masih kurang.
+> Integra: 594 item kelengkapan produk dalam enam bagian, dibuat supaya AI tahu apa yang dibangun, untuk siapa, dan apa yang masih kurang.

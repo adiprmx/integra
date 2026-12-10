@@ -1,12 +1,12 @@
 # Integra
 
-Checklist 1006 item produk dalam enam bagian, plus konteks yang dibutuhkan AI untuk tahu mana yang masih kurang.
+Checklist 594 item produk dalam enam bagian, plus konteks yang dibutuhkan AI untuk tahu mana yang masih kurang.
 
-<img src="docs/assets/status.svg" alt="Have per bagian: 4,8%, 8,1%, 0,6%, 2,4%, 3,0%, 2,6%, total 3,5%" width="100%">
+<img src="docs/assets/status.svg" alt="Have per bagian: 6,9%, 8,1%, 0,6%, 2,4%, 3,0%, 2,6%, total 6,4%" width="100%">
 
 Setiap sesi coding dengan model dimulai dari celah yang sama. Model bisa menulis komponen; ia tidak tahu produk apa ini, siapa pemakainya, atau apa yang sudah berfungsi. Celah itu diisi tebakan berbentuk dashboard: halaman billing yang tidak diminta, empat jenis huruf dalam satu empty state, toggle yang tidak tersambung ke apa pun.
 
-Repo ini adalah masukan yang hilang itu. Satu file konteks yang menyebut enam bagian, dan 1006 item dengan status supaya "selesai" berhenti jadi opini.
+Repo ini adalah masukan yang hilang itu. Satu file konteks yang menyebut enam bagian, dan 594 item dengan status supaya "selesai" berhenti jadi opini.
 
 ## Cara pakai
 
@@ -38,7 +38,7 @@ Laporkan per bagian: Have, Missing, Order.
 ## Isinya
 
 ```text
-checklist/   enam bagian, 1006 item, Markdown
+checklist/   enam bagian, 594 item, Markdown
 data/        checklist.json (sumber kebenaran), schema.json
 context/     integra-context.md, hasil generate dari JSON
 docs/        panduan audit, glosarium, aturan agent, template prompt
@@ -49,13 +49,13 @@ tests/       12 test unittest
 
 | No | Bagian | Item | Have | Missing |
 |:--:|---|--:|--:|--:|
-| 01 | [Shell global](checklist/01-shell-global.md) | 125 | 6 | 111 |
-| 02 | [Landing / marketing](checklist/02-landing-marketing.md) | 160 | 13 | 147 |
-| 03 | [Onboarding](checklist/03-onboarding.md) | 156 | 1 | 146 |
-| 04 | [Dashboard](checklist/04-dashboard-aplikasi.md) | 211 | 5 | 200 |
-| 05 | [Developer-facing](checklist/05-developer-facing.md) | 164 | 5 | 155 |
-| 06 | [Lintas-potong](checklist/06-lintas-potong.md) | 190 | 5 | 184 |
-| | **Total** | **1006** | **35** | **943** |
+| 01 | [Shell global](checklist/01-shell-global.md) | 87 | 6 | 81 |
+| 02 | [Landing / marketing](checklist/02-landing-marketing.md) | 89 | 14 | 75 |
+| 03 | [Onboarding](checklist/03-onboarding.md) | 91 | 2 | 89 |
+| 04 | [Dashboard](checklist/04-dashboard-aplikasi.md) | 116 | 6 | 110 |
+| 05 | [Developer-facing](checklist/05-developer-facing.md) | 102 | 5 | 97 |
+| 06 | [Lintas-potong](checklist/06-lintas-potong.md) | 109 | 5 | 104 |
+| | **Total** | **594** | **38** | **556** |
 
 Angka dibaca dari `data/checklist.json` dan diperiksa CI. Ubah JSON tanpa memperbarui tabel ini, build gagal.
 
@@ -96,7 +96,7 @@ Review butuh beberapa hari; repo dirawat satu orang.
 
 Inggris jadi bawaan. Setiap dokumen punya versi Indonesia di [`i18n/id/`](i18n/id), dan CI gagal kalau ada yang hilang. [README.md](README.md) versi Inggris.
 
-1006 item sendiri berbahasa Indonesia, bahasa tempat item ditulis dan direview. Isinya label teknis pendek, jadi agent bekerja tanpanya terjemahan.
+594 item sendiri berbahasa Indonesia, bahasa tempat item ditulis dan direview. Isinya label teknis pendek, jadi agent bekerja tanpanya terjemahan.
 
 ## Lisensi
 

@@ -24,7 +24,7 @@ Aturan ini berlaku untuk setiap AI agent yang membaca, mengaudit, atau mengubah 
   - 05 Developer-facing
   - 06 Lintas-potong
 - **Jangan klaim item ada tanpa bukti.** `Have` hanya kalau item terbukti ada dan berfungsi di produk yang diaudit. Sisanya `Missing`.
-- **Jangan ubah angka resmi tanpa bukti.** Sekarang: 1006 item, 35 Have, 943 Missing. Angka berubah hanya lewat pull request yang lolos validator.
+- **Jangan ubah angka resmi tanpa bukti.** Sekarang: 594 item, 38 Have, 556 Missing. Angka berubah hanya lewat pull request yang lolos validator.
 
 ## Pelaporan audit
 

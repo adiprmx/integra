@@ -19,7 +19,7 @@ Most questions are answered by the docs. Check here before opening an issue.
 ## FAQ
 
 **Is this an app or a library?**
-No. Documents and two Python scripts. No build step, no dependencies, nothing to install.
+No. Documents and three Python scripts. No build step, no dependencies, nothing to install.
 
 **Can I use it commercially?**
 Yes. MIT, no restrictions.
@@ -30,7 +30,7 @@ The item set targets web products and SaaS dashboards. Cross-cutting items (secu
 **Can I drop items I do not care about?**
 In your own copy, yes. In this repo, items are not deleted. If an item is conceptually wrong, open an issue with the reason.
 
-**Why is Have only 35 of 1006?**
+**Why is Have only 38 of 594?**
 Because `Have` requires proof. A small honest number beats a large unverified one. Section status gets filled in when you audit a specific product.
 
 **How does an AI use this repo?**

@@ -4,30 +4,30 @@ Direction: become the context file an AI reads before it builds a web product. T
 
 Bahasa Indonesia: [`ROADMAP.md`](i18n/id/ROADMAP.md)
 
-## Now — v1.x
+## Now — v2
 
-- [x] 1006 items across six sections, consistent between JSON and Markdown
+- [x] 594 items across six sections, consistent between JSON and Markdown
+- [x] v2 overhaul: 1006 items deduplicated to 594 unique capabilities, one item one section, Have/Missing mapped exactly per item (validator errors on any mismatch), AI/LLM and Indonesian-context items added
 - [x] `AGENTS.md` as working rules for AI agents
 - [x] `context/integra-context.md` as one paste-ready context file
 - [x] Automated validator in CI
 - [x] Bilingual docs (English and Indonesian)
 - [x] Issue forms, PR template, code of conduct, security policy
 
-## Next — v1.1
+## Next — v2.1
 
-- [ ] Clean up Have and Missing entries that no longer match an item exactly (the current 85 validator warnings)
 - [ ] Formal `data/schema.json` validation inside the CI job, not only as documentation
-- [ ] CSV and Markdown export per section for spreadsheets
+- [x] CSV and Markdown export per section for spreadsheets
 - [ ] Prompt templates for mobile and desktop products
 
-## Next — v1.2
+## Next — v2.2
 
 - [ ] English item text alongside Indonesian (`data/checklist.en.json`), item for item
 - [ ] Interactive audit script: answer Have or Missing per item, generate a Markdown report
 - [ ] Section scores computed and written into `context/integra-context.md`
 - [ ] Static site generated from `data/checklist.json`, no backend
 
-## Maybe — v2
+## Maybe — v3
 
 - [ ] Items grouped by role: founder, PM, engineer, designer
 - [ ] Dependency-aware priority across sections, not just inside each one

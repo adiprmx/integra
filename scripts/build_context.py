@@ -2,6 +2,7 @@
 """Generate the agent-facing context files from data/checklist.json.
 
 Outputs, all deterministic:
+    checklist/<section>.md       human checklist, checkbox per item
     context/integra-context.md   full context, Indonesian (human + agent)
     llms-full.txt                full context, English labels
     llms.txt                     index and usage rules (llmstxt.org convention)
@@ -198,16 +199,47 @@ def render_index() -> str:
     return "\n".join(lines)
 
 
+def render_checklist(section: dict) -> str:
+    have = set(section["have"])
+    number = section["id"][:2]
+    lines = [
+        f"# {number}. {section['title']}",
+        "",
+        f"{len(section['items'])} item — {len(section['have'])} Punya, "
+        f"{len(section['missing'])} Belum.",
+        "",
+        "File ini dihasilkan otomatis oleh `scripts/build_context.py` dari "
+        "`data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu "
+        "jalankan generatornya.",
+        "",
+        "## Item",
+        "",
+    ]
+    for item in section["items"]:
+        mark = "x" if item in have else " "
+        lines.append(f"- [{mark}] {item}")
+    if section.get("order"):
+        lines += ["", "## Urutan pengerjaan", ""]
+        lines += [f"{i}. {step}" for i, step in enumerate(section["order"], 1)]
+    return "\n".join(lines) + "\n"
+
+
 def main(argv: list[str]) -> int:
+    data = load()
     texts = {
         "md": render("id"),
         "full": render("en"),
         "index": render_index(),
     }
+    outputs = dict(OUTPUTS)
+    for section in data["sections"]:
+        key = f"checklist-{section['id']}"
+        outputs[key] = ROOT / "checklist" / f"{section['id']}.md"
+        texts[key] = render_checklist(section)
 
     if "--check" in argv:
         stale = []
-        for key, path in OUTPUTS.items():
+        for key, path in outputs.items():
             current = path.read_text(encoding="utf-8") if path.is_file() else ""
             if current != texts[key]:
                 stale.append(path.relative_to(ROOT))
@@ -219,7 +251,7 @@ def main(argv: list[str]) -> int:
         print("OK: semua file konteks mutakhir")
         return 0
 
-    for key, path in OUTPUTS.items():
+    for key, path in outputs.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(texts[key], encoding="utf-8")
         print(f"ditulis: {path.relative_to(ROOT)} ({len(texts[key])} karakter)")

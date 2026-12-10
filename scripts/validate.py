@@ -56,10 +56,10 @@ def load_sections(report: Report) -> list[dict]:
         if key not in data:
             report.error(f"kunci wajib '{key}' tidak ada di data/checklist.json")
 
-    if str(data.get("version", "")) != "1.0.0":
-        report.warn(
-            f"version {data.get('version')!r} di luar kebiasaan (1.0.0). "
-            "Naikkan versi kalau item bertambah atau dihapus."
+    if not re.fullmatch(r"\d+\.\d+\.\d+", str(data.get("version", ""))):
+        report.error(
+            f"version {data.get('version')!r} bukan semver (x.y.z). "
+            "Menghapus atau mengganti nama item berarti naik major."
         )
 
     sections = data.get("sections")
@@ -104,20 +104,49 @@ def check_section(index: int, section: dict, report: Report) -> int:
             reported.add(item)
         seen.add(item)
 
-    titles = [item.strip().lower() for item in items]
-    for field in ("have", "missing"):
-        for entry in section.get(field, []) or []:
-            text = entry.strip()
-            if text.startswith("**"):
-                report.warn(
-                    f"{label}: entri di '{field}' berawalan '**' (penanda tertinggal): {text[:60]!r}"
-                )
-            elif text.lower() not in titles:
-                report.warn(
-                    f"{label}: entri di '{field}' tidak ada persis di daftar items: {text[:60]!r}"
+    item_set = set(items)
+    for field in ("have", "missing", "order"):
+        entries = section.get(field, []) or []
+        if len(entries) != len(set(entries)):
+            report.error(f"{label}: entri duplikat di '{field}'")
+        for entry in entries:
+            if entry not in item_set:
+                report.error(
+                    f"{label}: entri di '{field}' bukan nama item persis: {entry[:60]!r}"
                 )
 
+    have = set(section.get("have", []) or [])
+    missing = set(section.get("missing", []) or [])
+    order = set(section.get("order", []) or [])
+    if have & missing:
+        report.error(f"{label}: item berstatus ganda di have dan missing: {sorted(have & missing)}")
+    if have | missing != item_set:
+        unclassified = sorted(item_set - have - missing)
+        report.error(
+            f"{label}: have + missing harus sama persis dengan items; "
+            f"belum terklasifikasi: {unclassified}"
+        )
+    if not order <= missing:
+        report.error(
+            f"{label}: order hanya boleh berisi item missing; "
+            f"pelanggar: {sorted(order - missing)}"
+        )
+
     return len(items)
+
+
+def check_global(sections: list[dict], report: Report) -> None:
+    """Satu kemampuan, satu rumah: item tidak boleh muncul di dua bagian."""
+    seen: dict[str, str] = {}
+    for section in sections:
+        sid = str(section.get("id", ""))
+        for item in section.get("items", []) or []:
+            key = item.strip().lower()
+            if key in seen and seen[key] != sid:
+                report.error(
+                    f"item muncul di dua bagian ({seen[key]} dan {sid}): {item!r}"
+                )
+            seen.setdefault(key, sid)
 
 
 def readme_counts(report: Report) -> dict[str, list[int]]:
@@ -179,6 +208,14 @@ def check_markdown(sections: list[dict], report: Report) -> None:
         text = path.read_text(encoding="utf-8")
         if section.get("title") and section["title"].split(" / ")[0].lower() not in text.lower():
             report.warn(f"checklist/{sid}.md: judul bagian tidak muncul di isi file")
+        have = set(section.get("have", []) or [])
+        for item in section.get("items", []) or []:
+            mark = "x" if item in have else " "
+            if f"- [{mark}] {item}" not in text:
+                report.error(
+                    f"checklist/{sid}.md: baris centang tidak cocok untuk item {item!r} "
+                    "(jalankan scripts/build_context.py)"
+                )
 
 
 def check_links(report: Report) -> None:
@@ -260,6 +297,7 @@ def main() -> int:
     if sections:
         for index, section in enumerate(sections):
             check_section(index, section, report)
+        check_global(sections, report)
         check_counts(sections, readme_counts(report), report)
         check_markdown(sections, report)
     check_links(report)

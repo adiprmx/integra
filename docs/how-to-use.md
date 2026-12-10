@@ -2,7 +2,7 @@
 
 Bahasa Indonesia: [`docs/how-to-use.md`](../i18n/id/docs/how-to-use.md)
 
-This checklist audits one product: what exists, what does not, and what to build first. **1006 items** across **six sections**:
+This checklist audits one product: what exists, what does not, and what to build first. **594 items** across **six sections**:
 
 | # | Section |
 |---|---|
@@ -13,7 +13,7 @@ This checklist audits one product: what exists, what does not, and what to build
 | 05 | Developer-facing |
 | 06 | Cross-cutting |
 
-Current repo status: **35 Have, 943 Missing**.
+Current repo status: **38 Have, 556 Missing**.
 
 <img src="assets/alur.svg" alt="Send the context, pick one section, work the order" width="100%">
 
@@ -70,7 +70,7 @@ Section score = `Have ÷ items in that section`.
 
 Do not sum section scores into one number. A complete section never compensates for an empty one.
 
-Example: section 01 has 6 of 125 items = 4.8%. That percentage drives priority decisions. The repo-wide 3.5% is context, not a target.
+Example: section 01 has 6 of 87 items = 6.9%. That percentage drives priority decisions. The repo-wide 6.4% is context, not a target.
 
 ## Export to a spreadsheet
 

@@ -2,7 +2,7 @@
 
 English: [`docs/how-to-use.md`](../../../docs/how-to-use.md)
 
-Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang dikerjakan lebih dulu. **1006 item** dalam **enam bagian**:
+Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang dikerjakan lebih dulu. **594 item** dalam **enam bagian**:
 
 | No | Bagian |
 |---|---|
@@ -13,7 +13,7 @@ Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang 
 | 05 | Developer-facing |
 | 06 | Lintas-potong |
 
-Status repo saat ini: **35 Have, 943 Missing**.
+Status repo saat ini: **38 Have, 556 Missing**.
 
 <img src="assets/alur.svg" alt="Send the context, pick one section, work the order" width="100%">
 
@@ -70,7 +70,7 @@ Skor bagian = `Have ÷ jumlah item bagian itu`.
 
 Jangan menjumlahkan skor bagian menjadi satu angka. Bagian yang lengkap tidak menutupi bagian yang kosong.
 
-Contoh: bagian 01 punya 6 dari 125 item = 4,8%. Persentase itu yang dipakai untuk memutuskan prioritas. Angka 3,5% seluruh repo adalah konteks, bukan target.
+Contoh: bagian 01 punya 6 dari 87 item = 6,9%. Persentase itu yang dipakai untuk memutuskan prioritas. Angka 6,4% seluruh repo adalah konteks, bukan target.
 
 ## Ekspor ke spreadsheet
 

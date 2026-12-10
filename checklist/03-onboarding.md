@@ -1,9 +1,112 @@
 # 03. Onboarding
 
-Signup/login (email, OAuth, magic link, passkey) · SSO/SAML · signup email validation live · terms checkbox · captcha/Turnstile · honeypot · login remember me · login device trust · suspicious login alert · verifikasi email · resend verifikasi · verifikasi expiry · verifikasi change email · reset password · forgot password · reset token expiry · password strength · breached password check · MFA · MFA TOTP · MFA SMS · authenticator app · backup codes · recovery codes · MFA setup wizard QR code · backup codes download/print · setup profil · avatar upload · nama/display name · company · role · use case · bio · timezone · bahasa preferensi · buat workspace/org · rename workspace · workspace slug · workspace logo · delete workspace · transfer workspace · undang anggota · invite link · invite expiry · invite bulk · pending invites · resend invite · revoke invite · pilih role · role custom · permissions matrix · pilih plan/trial · plan comparison in onboarding · trial countdown · trial expiry · trial end reminders · trial convert · upgrade/downgrade trial · buat API key pertama · key scopes (onboarding) · key naming · key copy/download/show once · key expiry (onboarding) · key test call · wizard quickstart · wizard steps progress bar · wizard validation back/next save draft · tab bahasa (curl/js/python) · tab bahasa (go/php/ruby) · tab bahasa (Java/.NET) · sandbox interaktif · sandbox prefilled examples run share history · progress checklist · progress checklist persistent · progress checklist dismiss celebrate reward · coach mark/tooltip · tour interaktif · spotlight · skip tour · restart tour · empty state (onboarding) · seeded demo workspace · demo key · sample data · demo data reset · activation event (first API call sukses) · activation webhook test · dashboard tour · celebration · "skip for now" · skip resume later reminder · email drip · welcome email · onboarding checklist email · email drip day 0/1/3/7/14 · email unsubscribe · in-app guide · help widget · delete account · export data (akun) · data deletion request · account deactivation · session management · device list · logout all devices · signup Apple (OAuth Apple) · OTP phone signup · email verification 6-digit code · username/handle unique · import data / existing API keys · onboarding survey after activation · biometric login setup (Face ID / fingerprint) · connect calendar / Slack during onboarding · team onboarding checklist per role · data import wizard (CSV / JSON / from competitor) · activation milestone rewards / badges · onboarding video tutorial · onboarding live demo booking (1:1) · onboarding concierge for enterprise · onboarding email in local language · account merge (link multiple OAuth accounts) · signup form password show/hide · signup form email domain check · signup form company size select · signup form referral source select · login with SSO button list · login with magic link resend timer · login captcha after 3 failed attempts · password reset via email code · password reset via SMS code · MFA backup via email code · MFA remember this device 30 days · profile avatar crop tool · profile display name uniqueness check · profile pronouns field · profile job title field · profile company website field · workspace invite via email CSV upload · workspace invite via Slack import · workspace role viewer / editor / admin descriptions · workspace billing owner transfer · plan trial 14 days no card · plan trial extension request · plan usage limit warning in onboarding · API key first call test result display · API key copy button with feedback · API key QR code for mobile · wizard step skip with reason · wizard progress saved across devices · wizard help video per step · sandbox example in Python · sandbox example in JavaScript · sandbox example in cURL · sandbox run history export · sandbox share via link with expiry · onboarding completion certificate / badge
+91 item — 2 Punya, 89 Belum.
 
-**Punya:** `/start` 3 langkah + copyable commands + sandbox (playground)
+File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
-**Belum:** akun/auth, workspace, invite, wizard berprogress, email flow, OAuth Google/GitHub, magic link, passkey, SSO/SAML, signup email validation live, terms checkbox, captcha/Turnstile, honeypot, login remember me, login device trust, suspicious login alert, resend verifikasi, verifikasi expiry, verifikasi change email, forgot password, reset token expiry, password strength, breached password check, MFA TOTP, MFA SMS, authenticator app, backup codes, recovery codes, MFA setup wizard QR code, backup codes download/print, avatar upload, nama/display name, company, role, use case, bio, timezone, bahasa preferensi, rename workspace, workspace slug, workspace logo, delete workspace, transfer workspace, invite link, invite expiry, invite bulk, pending invites, resend invite, revoke invite, role custom, permissions matrix, plan comparison in onboarding, trial countdown, trial expiry, trial end reminders, trial convert, upgrade/downgrade trial, key scopes (onboarding), key naming, key copy/download/show once, key expiry (onboarding), key test call, wizard steps progress bar, wizard validation back/next save draft, tab bahasa go/php/ruby, tab bahasa Java/.NET, sandbox prefilled examples run share history, progress checklist persistent, progress checklist dismiss celebrate reward, tour interaktif, spotlight, skip tour, restart tour, seeded demo workspace, demo key, sample data, demo data reset, activation event, activation webhook test, dashboard tour, celebration, skip resume later reminder, welcome email, onboarding checklist email, email drip day 0/1/3/7/14, email unsubscribe, in-app guide, help widget, delete account, export data (akun), data deletion request, account deactivation, session management, device list, logout all devices · signup Apple (OAuth Apple) · oTP phone signup · email verification 6-digit code · username/handle unique · import data / existing API keys · onboarding survey after activation · biometric login setup (Face ID / fingerprint) · connect calendar / Slack during onboarding · team onboarding checklist per role · data import wizard (CSV / JSON / from competitor) · activation milestone rewards / badges · onboarding video tutorial · onboarding live demo booking (1:1) · onboarding concierge for enterprise · onboarding email in local language · account merge (link multiple OAuth accounts) · signup form password show/hide · signup form email domain check · signup form company size select · signup form referral source select · login with SSO button list · login with magic link resend timer · login captcha after 3 failed attempts · password reset via email code · password reset via SMS code · mFA backup via email code · mFA remember this device 30 days · profile avatar crop tool · profile display name uniqueness check · profile pronouns field · profile job title field · profile company website field · workspace invite via email CSV upload · workspace invite via Slack import · workspace role viewer / editor / admin descriptions · workspace billing owner transfer · plan trial 14 days no card · plan trial extension request · plan usage limit warning in onboarding · aPI key first call test result display · aPI key copy button with feedback · aPI key QR code for mobile · wizard step skip with reason · wizard progress saved across devices · wizard help video per step · sandbox example in Python · sandbox example in JavaScript · sandbox example in cURL · sandbox run history export · sandbox share via link with expiry · onboarding completion certificate / badge
+## Item
 
-**Urutan:** 1. akun/auth + verifikasi + reset + MFA · 2. workspace + invite + role · 3. plan/trial + API key pertama · 4. wizard berprogress + seeded demo + activation · 5. email flow + delete/export + session/device
+- [ ] daftar dengan email dan kata sandi
+- [ ] masuk dengan email dan kata sandi
+- [ ] masuk dengan Google
+- [ ] masuk dengan GitHub
+- [ ] masuk dengan Microsoft
+- [ ] masuk dengan Apple
+- [ ] tautan masuk sekali pakai lewat email
+- [ ] kode OTP masuk lewat WhatsApp
+- [ ] kode OTP masuk lewat SMS
+- [ ] masuk dengan passkey
+- [ ] SSO SAML untuk workspace perusahaan
+- [ ] SSO OIDC untuk workspace perusahaan
+- [ ] daftar hanya dengan undangan
+- [ ] daftar masuk daftar tunggu sebelum akses dibuka
+- [ ] ingat sesi masuk di perangkat tepercaya
+- [ ] biometrik perangkat untuk masuk kembali
+- [ ] tautkan beberapa akun login ke satu akun
+- [ ] layar persetujuan akses aplikasi pihak ketiga
+- [ ] validasi format email langsung saat mengetik
+- [ ] penolakan email sekali pakai saat daftar
+- [ ] penolakan domain email yang diblokir workspace
+- [ ] captcha pada formulir daftar dan masuk
+- [ ] batas percobaan masuk gagal sebelum penguncian sementara
+- [ ] peringatan masuk dari perangkat atau lokasi baru
+- [ ] persetujuan syarat layanan tercatat dengan versi dan waktu
+- [ ] verifikasi alamat email setelah daftar
+- [ ] kirim ulang email verifikasi
+- [ ] tautan verifikasi email yang kedaluwarsa dengan aman
+- [ ] verifikasi kepemilikan saat mengganti email
+- [ ] verifikasi nomor telepon akun
+- [ ] lupa kata sandi lewat tautan email
+- [ ] atur ulang kata sandi lewat kode WhatsApp
+- [ ] tautan atur ulang kata sandi yang kedaluwarsa dengan aman
+- [ ] indikator kekuatan kata sandi saat membuat kata sandi
+- [ ] penolakan kata sandi yang pernah bocor
+- [ ] ganti kata sandi saat sudah masuk
+- [ ] pemulihan akun saat akses email hilang
+- [ ] pemulihan MFA saat authenticator hilang
+- [ ] aktifkan MFA dengan aplikasi authenticator
+- [ ] aktifkan MFA lewat SMS
+- [ ] kode cadangan MFA yang bisa diunduh
+- [ ] buat ulang kode cadangan MFA
+- [ ] daftarkan passkey baru
+- [ ] lihat daftar passkey terdaftar
+- [ ] hapus passkey terdaftar
+- [ ] ingat perangkat tepercaya agar MFA tidak diminta berulang
+- [ ] lengkapi nama tampilan saat mulai
+- [ ] unggah foto profil saat mulai
+- [ ] pilih zona waktu saat mulai
+- [ ] buat workspace pertama setelah daftar
+- [ ] nama workspace yang bisa diubah saat pembuatan
+- [ ] alamat slug workspace yang unik
+- [ ] logo workspace saat pembuatan
+- [ ] verifikasi domain perusahaan untuk workspace
+- [ ] gabung otomatis ke workspace berdasarkan domain email terverifikasi
+- [ ] undang anggota lewat email saat mulai
+- [ ] tautan undangan yang bisa dibagikan
+- [ ] masa berlaku undangan anggota
+- [ ] undang banyak anggota sekaligus dari daftar email
+- [ ] lihat undangan yang masih menunggu
+- [ ] kirim ulang undangan anggota
+- [ ] cabut undangan anggota yang belum diterima
+- [ ] undang kolaborator tamu dari luar workspace
+- [ ] impor undangan anggota dari berkas CSV
+- [ ] bandingkan paket saat memilih paket awal
+- [ ] mulai trial tanpa kartu pembayaran
+- [ ] pengingat trial akan berakhir
+- [ ] peringatan batas pemakaian selama trial
+- [ ] pilih paket berbayar setelah trial berakhir
+- [x] panduan mulai cepat bertahap sampai aktivasi pertama
+- [x] perintah siap salin di panduan mulai cepat
+- [ ] indikator kemajuan langkah panduan mulai cepat
+- [ ] simpan draf langkah panduan dan lanjutkan nanti
+- [ ] lewati langkah panduan dan kembali lagi nanti
+- [ ] pengingat melanjutkan panduan yang belum selesai
+- [ ] daftar periksa aktivasi dengan status tiap langkah
+- [ ] tur interaktif fitur utama produk
+- [ ] lewati tur interaktif
+- [ ] data contoh agar produk tidak kosong saat pertama dibuka
+- [ ] workspace demo dengan data contoh
+- [ ] atur ulang data contoh ke keadaan awal
+- [ ] peristiwa aktivasi pertama tercatat untuk diukur
+- [ ] video tutorial memulai
+- [ ] jadwalkan demo langsung dengan tim produk
+- [ ] keadaan kosong yang mengarahkan pengguna ke langkah pertama
+- [ ] email selamat datang setelah daftar
+- [ ] rangkaian email panduan selama masa awal
+- [ ] email panduan dalam bahasa pilihan pengguna
+- [ ] berhenti berlangganan email panduan
+- [ ] widget bantuan di dalam produk selama masa awal
+- [ ] panduan di dalam produk sesuai konteks halaman
+
+## Urutan pengerjaan
+
+1. daftar dengan email dan kata sandi
+2. masuk dengan Google
+3. verifikasi alamat email setelah daftar
+4. lupa kata sandi lewat tautan email
+5. aktifkan MFA dengan aplikasi authenticator
+6. masuk dengan passkey
+7. buat workspace pertama setelah daftar
+8. undang anggota lewat email saat mulai
+9. mulai trial tanpa kartu pembayaran
+10. daftar periksa aktivasi dengan status tiap langkah

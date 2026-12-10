@@ -1,9 +1,137 @@
 # 04. Dashboard aplikasi
 
-App shell (sidebar, collapse, active marker, mobile trigger) · mobile bottom nav · sidebar favorites/pinned · sidebar recent · sidebar search · sidebar sections collapsible groups · workspace switcher (dashboard) · workspace create/search/recent/logo · overview (KPI cards, chart, sparkline, activity feed, health) · chart types line/bar/area · date compare · export chart · drill down · usage per-endpoint · usage per-key · usage per-user · usage per-workspace · usage per-region · usage per-status code · usage per-error · usage per-hari/minggu/bulan · alert kuota 80%/100% · alert error spike · alert latency spike · alert downtime · alert webhook failure · alert billing · alert security login · alert channels email/in-app/webhook/Slack/Telegram/SMS · cost projection · overage warning · data table toolkit (sort, filter, paginate, bulk select, column config, export CSV) · export JSON · search · sort multi · filter advanced · paginate cursor/offset · bulk actions delete/export · column config save · row expand · inline edit · detail drawer · detail drawer tabs history related actions · form create/edit (validasi inline, autosave, dirty guard) · form draft · autosave conflict · settings (profil, keamanan, billing, API key, webhook, anggota, role, audit log, danger zone) · settings notifications preferences · settings appearance · settings language · settings timezone · settings data export · key scopes (dashboard) · last used + last IP · rotate key · revoke key · grace period delete · key expiry (dashboard) · key IP allowlist per key · key usage · key restore grace · billing (invoice, ganti kartu, ubah plan, meter pemakaian, warning kuota) · invoice PDF · tax/VAT · payment history · payment methods list/add/remove/default · card expiry warning · refund · cancel plan · cancel survey · prorate · credits · coupons · tax ID · billing address · billing email · usage-based billing · overage billing · dunning failed payment retry grace · usage & analytics (rate-limit, spend, p95 chart) · p99 chart · latency by region (dashboard analytics) · error rate · success rate · error breakdown · top endpoints/keys/IPs · geographic · time range picker + timezone · time range presets custom · compare previous · UTC/local · date format · log/request inspector + replay · redact secret otomatis · PII masking · timing waterfall · share log link · search filter logs · filter by status/method/endpoint/key/IP · saved filters · log retention · export logs · status & incident · incident history · incident detail · subscribe status (dashboard) · changelog · changelog in-app filter mark read · support/tiket · support tickets list priority attachments status reply close reopen · support SLA (dashboard) · response time · satisfaction rating · knowledge base search · feedback widget · feedback screenshot vote roadmap link · feature request · keyboard shortcuts · keyboard shortcuts custom · saved views · saved views share default · onboarding checklist · onboarding checklist in dashboard · toast · toast action button history · modal konfirmasi · modal type-to-confirm destructive · undo · undo delete key/workspace/member toast undo 10s · skeleton · skeleton per card · skeleton per table · skeleton per chart · error boundary · error boundary per widget · error retry · report error · error ID (dashboard) · state offline · offline queue actions retry sync · optimistic UI · optimistic rollback on error · empty state per section · loading state · error state · partial state · mobile responsive tables to cards · notifications in-app · activity log · audit export · team invite · remove member · transfer ownership · SSO enforcement · IP allowlist (dashboard) · session revoke · 2FA enforcement · API key usage chart · webhook delivery log (dashboard) · dashboard widgets drag-drop / rearrange · scheduled reports weekly (email/PDF) · bulk import members/keys via CSV · usage anomaly detection · in-app product updates feed · real-time collaboration (presence, comments, mentions) · version history / restore for settings & keys · custom branding / white label (logo, colors, custom domain) · SCIM user provisioning · AI usage insights (recommendations, cost optimization) · scheduled export to Google Drive / S3 / email · dashboard share link (public / private, expiry) · dashboard export PDF · dashboard time zone per user · dashboard dark mode per user · support ticket SLA by plan · support in multiple languages · KPI card click to drill down · KPI card date range selector · KPI card export CSV per card · chart zoom / pan · chart tooltip detailed · chart legend toggle · chart download PNG · usage table filter by date preset · usage table search by key ID · usage table export selected rows · alert rule create custom threshold · alert rule edit / delete · alert history log · alert mute for 1 hour / 1 day · billing invoice download per month · billing invoice email to finance · billing payment method expiry reminder · billing plan change preview (prorate preview) · log inspector filter by response time · log inspector filter by user agent · log inspector copy as cURL · log inspector download raw JSON · webhook delivery retry with new payload · webhook delivery filter by event · webhook delivery export CSV · support ticket attach screenshot · support ticket priority change · support ticket assign to agent · support ticket internal notes · saved view rename / delete · saved view set as default for team · settings audit log filter by user · settings danger zone confirm with password · team member last active date · team member role change history
+116 item — 6 Punya, 110 Belum.
 
-**Punya:** `/live` (feed SSE + p50/p95 + busiest), `/status` (health + cooldown), `/dashboard` (key vault), tabel dengan filter+Deep link, empty/loading state
+File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
-**Belum:** sidebar shell, KPI+chart, billing, usage, log inspector, webhook, audit log (dashboard), anggota/role, saved views, export, toast, error boundary, mobile bottom nav, sidebar favorites/pinned, sidebar recent, sidebar search, sidebar sections collapsible groups, workspace create/search/recent/logo, chart types line/bar/area, date compare, export chart, drill down, usage per-endpoint, usage per-key, usage per-user, usage per-workspace, usage per-region, usage per-status code, usage per-error, usage per-hari/minggu/bulan, alert kuota, alert error spike, alert latency spike, alert downtime, alert webhook failure, alert billing, alert security login, alert channels email/in-app/webhook/Slack/Telegram/SMS, cost projection, overage warning, export JSON, search, sort multi, filter advanced, paginate cursor/offset, bulk actions delete/export, column config save, row expand, inline edit, detail drawer tabs history related actions, form draft, autosave conflict, settings notifications preferences, settings appearance, settings language, settings timezone, settings data export, key scopes (dashboard), last used + last IP, rotate key, revoke key, grace period delete, key expiry (dashboard), key IP allowlist per key, key usage, key restore grace, invoice PDF, tax/VAT, payment history, payment methods list/add/remove/default, card expiry warning, refund, cancel plan, cancel survey, prorate, credits, coupons, tax ID, billing address, billing email, usage-based billing, overage billing, dunning failed payment retry grace, p99 chart, latency by region (dashboard analytics), error rate, success rate, error breakdown, top endpoints/keys/IPs, geographic, time range picker + timezone, time range presets custom, compare previous, UTC/local, date format, redact secret otomatis, PII masking, timing waterfall, share log link, search filter logs, filter by status/method/endpoint/key/IP, saved filters, log retention, export logs, incident history, incident detail, subscribe status (dashboard), changelog in-app filter mark read, support tickets list priority attachments status reply close reopen, support SLA (dashboard), response time, satisfaction rating, knowledge base search, feedback screenshot vote roadmap link, feature request, keyboard shortcuts custom, saved views share default, onboarding checklist in dashboard, toast action button history, modal type-to-confirm destructive, undo delete key/workspace/member toast undo 10s, skeleton per card, skeleton per table, skeleton per chart, error boundary per widget, error retry, report error, error ID (dashboard), state offline, offline queue actions retry sync, optimistic UI, optimistic rollback on error, empty state per section, error state, partial state, mobile responsive tables to cards, notifications in-app, activity log, audit export, team invite, remove member, transfer ownership, SSO enforcement, IP allowlist (dashboard), session revoke, 2FA enforcement, API key usage chart, webhook delivery log (dashboard) · dashboard widgets drag-drop / rearrange · scheduled reports weekly (email/PDF) · bulk import members/keys via CSV · usage anomaly detection · in-app product updates feed · real-time collaboration (presence, comments, mentions) · version history / restore for settings & keys · custom branding / white label (logo, colors, custom domain) · sCIM user provisioning · aI usage insights (recommendations, cost optimization) · scheduled export to Google Drive / S3 / email · dashboard share link (public / private, expiry) · dashboard export PDF · dashboard time zone per user · dashboard dark mode per user · support ticket SLA by plan · support in multiple languages · kPI card click to drill down · kPI card date range selector · kPI card export CSV per card · chart zoom / pan · chart tooltip detailed · chart legend toggle · chart download PNG · usage table filter by date preset · usage table search by key ID · usage table export selected rows · alert rule create custom threshold · alert rule edit / delete · alert history log · alert mute for 1 hour / 1 day · billing invoice download per month · billing invoice email to finance · billing payment method expiry reminder · billing plan change preview (prorate preview) · log inspector filter by response time · log inspector filter by user agent · log inspector copy as cURL · log inspector download raw JSON · webhook delivery retry with new payload · webhook delivery filter by event · webhook delivery export CSV · support ticket attach screenshot · support ticket priority change · support ticket assign to agent · support ticket internal notes · saved view rename / delete · saved view set as default for team · settings audit log filter by user · settings danger zone confirm with password · team member last active date · team member role change history
+## Item
 
-**Urutan:** 1. sidebar shell + KPI/chart + usage · 2. billing + invoice + alert kuota + dunning · 3. log inspector + webhook delivery + redact · 4. audit + anggota/role + saved views/export · 5. toast + error boundary + offline/undo/optimistic
+- [ ] ringkasan KPI utama di halaman awal dashboard
+- [ ] grafik tren metrik utama
+- [ ] pilihan rentang tanggal untuk analitik
+- [ ] bandingkan metrik dengan periode sebelumnya
+- [ ] pemakaian kuota terhadap batas paket
+- [ ] peringatan pemakaian mendekati batas kuota
+- [ ] proyeksi biaya dari pemakaian berjalan
+- [x] metrik latensi persentil
+- [ ] tingkat galat layanan
+- [x] daftar sumber daya tersibuk
+- [x] umpan aktivitas langsung secara real-time
+- [x] status kesehatan layanan
+- [ ] riwayat insiden layanan
+- [ ] pengguna aktif harian dan bulanan
+- [ ] skor kesehatan akun pelanggan
+- [ ] aturan peringatan dengan ambang kustom
+- [ ] riwayat peringatan yang pernah terpicu
+- [ ] kanal peringatan yang bisa dipilih pengguna
+- [ ] buat sumber daya inti produk
+- [ ] ubah sumber daya inti produk
+- [ ] hapus sumber daya inti produk
+- [ ] tempat sampah dengan pemulihan data terhapus
+- [ ] ubah banyak baris sekaligus
+- [ ] hapus banyak baris sekaligus
+- [ ] tabel data dengan pengurutan kolom
+- [x] tabel data dengan filter
+- [ ] pencarian di dalam tabel data
+- [ ] penomoran halaman tabel data
+- [ ] pilih kolom tabel yang ditampilkan
+- [ ] ekspor tabel data ke CSV
+- [x] tautan langsung ke tampilan tabel yang sudah terfilter
+- [ ] simpan tampilan tabel untuk dipakai lagi
+- [ ] bagikan tampilan tabel ke tim
+- [ ] rincian baris data dalam panel samping
+- [ ] formulir buat dan ubah dengan validasi sebaris
+- [ ] simpan draf formulir otomatis
+- [ ] impor data massal dari berkas CSV
+- [ ] pemetaan kolom saat impor data
+- [ ] laporan galat baris saat impor data
+- [ ] riwayat perubahan tiap objek data
+- [ ] alur persetujuan sebelum perubahan penting berlaku
+- [ ] lampiran berkas pada objek data
+- [ ] daftar anggota workspace
+- [ ] hapus anggota dari workspace
+- [ ] ubah peran anggota
+- [ ] peran kustom dengan izin yang bisa diatur
+- [ ] matriks izin per peran
+- [ ] pindahkan kepemilikan workspace
+- [ ] pindahkan kepemilikan konten anggota yang keluar
+- [ ] cabut akses anggota yang keluar dari perusahaan
+- [ ] peninjauan akses berkala untuk semua anggota
+- [ ] wajibkan SSO untuk semua anggota workspace
+- [ ] wajibkan MFA untuk semua anggota workspace
+- [ ] daftar sesi aktif akun
+- [ ] cabut sesi aktif tertentu
+- [ ] keluar dari semua perangkat
+- [ ] daftar aplikasi pihak ketiga yang terhubung
+- [ ] cabut akses aplikasi pihak ketiga
+- [ ] daftar IP yang diizinkan mengakses workspace
+- [ ] halaman checkout untuk berlangganan
+- [ ] paywall saat fitur berbayar diakses paket gratis
+- [ ] bayar dengan QRIS
+- [ ] bayar dengan virtual account bank
+- [ ] bayar dengan e-wallet
+- [ ] bayar dengan transfer bank
+- [ ] bayar dengan kartu kredit atau debit
+- [ ] kelola metode pembayaran tersimpan
+- [ ] peringatan metode pembayaran akan kedaluwarsa
+- [ ] ubah paket langganan naik atau turun
+- [ ] pratinjau selisih biaya sebelum ubah paket
+- [ ] perhitungan prorata saat ubah paket
+- [ ] tagihan berdasarkan jumlah kursi pengguna
+- [ ] tagihan berdasarkan pemakaian
+- [ ] batas belanja maksimum yang bisa diatur
+- [ ] jeda langganan sementara
+- [ ] batalkan langganan
+- [ ] masa tenggang data setelah langganan berakhir
+- [ ] daftar invoice langganan
+- [ ] unduh invoice dalam format PDF
+- [ ] riwayat pembayaran langganan
+- [ ] PPN tercantum pada invoice
+- [ ] NPWP perusahaan pada invoice
+- [ ] e-Faktur untuk transaksi yang memenuhi syarat
+- [ ] alamat penagihan perusahaan
+- [ ] harga dan tagihan dalam rupiah
+- [ ] pengingat pembayaran gagal
+- [ ] percobaan ulang pembayaran gagal otomatis
+- [ ] sengketa pembayaran dan chargeback tercatat
+- [ ] kredit saldo akun yang bisa dipakai membayar
+- [ ] pengembalian dana yang statusnya terlihat
+- [ ] pengaturan profil akun
+- [ ] pengaturan keamanan akun
+- [ ] pengaturan zona waktu dashboard
+- [ ] ekspor data akun pribadi
+- [ ] permintaan penghapusan data pribadi
+- [ ] hapus akun permanen dengan konfirmasi kata sandi
+- [ ] ubah nama workspace
+- [ ] hapus workspace dengan konfirmasi kata sandi
+- [ ] ekspor data workspace
+- [ ] catatan audit tindakan penting di workspace
+- [ ] filter catatan audit menurut pengguna
+- [ ] ekspor catatan audit
+- [ ] riwayat versi pengaturan workspace
+- [ ] buat tiket dukungan dari dashboard
+- [ ] daftar tiket dukungan beserta statusnya
+- [ ] balas tiket dukungan
+- [ ] lampiran tangkapan layar pada tiket dukungan
+- [ ] target waktu respons dukungan menurut paket
+- [ ] kirim umpan balik produk dari dashboard
+- [ ] usulkan fitur dan beri suara pada usulan
+- [ ] catatan perubahan produk di dalam dashboard
+- [ ] laporan terjadwal lewat email
+- [ ] tautan berbagi dashboard dengan masa berlaku
+- [ ] atur ulang susunan widget dashboard
+- [ ] tambah dan hapus widget dashboard
+- [ ] pintasan keyboard di dashboard
+
+## Urutan pengerjaan
+
+1. ringkasan KPI utama di halaman awal dashboard
+2. pemakaian kuota terhadap batas paket
+3. halaman checkout untuk berlangganan
+4. bayar dengan QRIS
+5. daftar invoice langganan
+6. daftar anggota workspace
+7. peran kustom dengan izin yang bisa diatur
+8. catatan audit tindakan penting di workspace
+9. buat sumber daya inti produk
+10. tempat sampah dengan pemulihan data terhapus

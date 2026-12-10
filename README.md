@@ -1,12 +1,12 @@
 # Integra
 
-A checklist of 1006 product items in six sections, plus the context an AI needs to know which ones are still missing.
+A checklist of 594 product items in six sections, plus the context an AI needs to know which ones are still missing.
 
-<img src="docs/assets/status.svg" alt="Have per section: 4.8%, 8.1%, 0.6%, 2.4%, 3.0%, 2.6%, overall 3.5%" width="100%">
+<img src="docs/assets/status.svg" alt="Have per section: 6.9%, 15.7%, 2.2%, 5.2%, 4.9%, 4.6%, overall 6.4%" width="100%">
 
 Every coding session with a model starts with the same gap. It can write the component; it does not know what the product is, who uses it, or what already works. So it fills the gap with a plausible dashboard: a billing page nobody asked for, four fonts in one empty state, toggles wired to nothing.
 
-This repo is the missing input. A context file that says what the six sections are, and 1006 items with a status so "finished" stops being an opinion.
+This repo is the missing input. A context file that says what the six sections are, and 594 items with a status so "finished" stops being an opinion.
 
 ## Using it
 
@@ -38,24 +38,24 @@ Report per section: Have, Missing, Order.
 ## What is inside
 
 ```text
-checklist/   six sections, 1006 items, Markdown
+checklist/   six sections, 594 items, Markdown
 data/        checklist.json (source of truth), schema.json
 context/     integra-context.md, generated from the JSON
 docs/        audit guide, glossary, agent rules, prompt templates
 i18n/id/     Indonesian version of every document
 scripts/     validate.py, build_context.py, export.py — standard library only
-tests/       12 unittest cases
+tests/       14 unittest cases
 ```
 
 | # | Section | Items | Have | Missing |
 |:--:|---|--:|--:|--:|
-| 01 | [Shell global](checklist/01-shell-global.md) | 125 | 6 | 111 |
-| 02 | [Landing / marketing](checklist/02-landing-marketing.md) | 160 | 13 | 147 |
-| 03 | [Onboarding](checklist/03-onboarding.md) | 156 | 1 | 146 |
-| 04 | [Dashboard](checklist/04-dashboard-aplikasi.md) | 211 | 5 | 200 |
-| 05 | [Developer-facing](checklist/05-developer-facing.md) | 164 | 5 | 155 |
-| 06 | [Cross-cutting](checklist/06-lintas-potong.md) | 190 | 5 | 184 |
-| | **Total** | **1006** | **35** | **943** |
+| 01 | [Shell global](checklist/01-shell-global.md) | 87 | 6 | 81 |
+| 02 | [Landing / marketing](checklist/02-landing-marketing.md) | 89 | 14 | 75 |
+| 03 | [Onboarding](checklist/03-onboarding.md) | 91 | 2 | 89 |
+| 04 | [Dashboard](checklist/04-dashboard-aplikasi.md) | 116 | 6 | 110 |
+| 05 | [Developer-facing](checklist/05-developer-facing.md) | 102 | 5 | 97 |
+| 06 | [Cross-cutting](checklist/06-lintas-potong.md) | 109 | 5 | 104 |
+| | **Total** | **594** | **38** | **556** |
 
 The numbers come from `data/checklist.json` and are checked in CI. Edit the JSON without updating this table and the build fails.
 
@@ -74,7 +74,7 @@ Score a section as Have divided by its items. Read the six scores, not the total
 ```bash
 python3 scripts/validate.py                 # data, README numbers, links, language pairs, entry files
 python3 scripts/build_context.py --check    # context files match the JSON
-python3 -m unittest discover -s tests -v    # 12 tests
+python3 -m unittest discover -s tests -v    # 14 tests
 ```
 
 No dependencies, no build step. Python 3 standard library.
@@ -96,7 +96,7 @@ Review takes a few days; the repo is maintained by one person.
 
 English is the default. Every document has an Indonesian counterpart under [`i18n/id/`](i18n/id), and CI fails if one goes missing. [README-ID.md](README-ID.md) is the Indonesian README.
 
-The 1006 items themselves are in Indonesian, the language they were written and reviewed in. They are short technical labels, so agents handle them without translation.
+The 594 items themselves are in Indonesian, the language they were written and reviewed in. They are short technical labels, so agents handle them without translation.
 
 ## License
 

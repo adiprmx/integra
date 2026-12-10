@@ -1,9 +1,110 @@
 # 02. Landing / marketing
 
-Hero (split · centered · product-shot · video) · hero personalization · demo interaktif tanpa daftar · eyebrow · eyebrow badge New/v2.0 · subhead · subhead dynamic live numbers · CTA primer+sekunder · CTA demo booking · CTA tertiary text link · CTA email capture · sticky CTA mobile · social proof (logo klien, testimoni, rating) · G2/Capterra rating · Product Hunt badge · testimoni teks · testimoni video · testimoni carousel/grid · verified badge · case study · customer story · feature grid (bento · tabbed · alternating) · feature icons/illustrations/interactive · screenshot produk · screenshot light/dark annotated zoom · video demo · product tour · sampel kode · code copy button · code live run · integrasi/logo rail · halaman integrasi detail · integrasi search/filter/category · integrasi setup steps · OAuth connect · halaman per-endpoint · halaman per-use-case · halaman per-persona · halaman per-industri · stat band · stat animated counters source · comparison table · comparison vs kompetitor · comparison vs build sendiri · comparison migration effort · pricing (tiered, toggle bulanan/tahunan, feature matrix, FAQ) · FAQ pricing · pricing free limits detailed · enterprise custom pricing · contact sales · discount annual · student/nonprofit · currency selector · tax inclusive · trial · money-back guarantee · kalkulator limit/kuota/biaya · ROI calculator · kalkulator usage slider endpoint mix overage · use-case cards · use-case by industry/role/company size · how-it-works 3 langkah · how-it-works video/code · timeline/roadmap · timeline product history milestones · roadmap publik + voting · roadmap status planned/in progress/done comments · changelog teaser · changelog RSS · changelog filter by type · changelog email subscribe · blog cards · blog search/filter/tag · blog authors · related posts · newsletter · newsletter archive · team · team photos roles social hiring · careers · careers open positions benefits culture application · press kit · brand assets · media kit · brand guidelines colors fonts · FAQ accordion · FAQ search categories · FAQ schema SEO · FAQ contact support · CTA band penutup · CTA no credit card note · security/compliance · trust center · SLA promise · uptime badge live · security encryption data residency · open source · community Discord/GitHub · forum · webinar/event · guide/ebook download · migration guide (landing) · docs teaser · API status embed · awards · press logos · partner logos · social share · OG per landing · localized landing · programmatic SEO landing · App Store / Google Play badges · free tool / lead magnet · pricing auto-detect local currency · integration marketplace · AI features section (copilot demo) · customer logos by use-case with quotes · savings vs competitor calculator · public beta / early access signup · press / media coverage logos + quotes · landing page A/B test variants · landing personalization by referrer / campaign · Zapier / Make / n8n integration logos · Slack app / Discord bot / Telegram bot listings · ambassador program page · hero video autoplay muted · hero video captions / transcript · hero CTA scroll to pricing · hero trust logos row · hero free trial badge · feature grid icons custom · feature grid video per feature · feature comparison mini table · screenshot carousel · screenshot before/after slider · demo video chapters · demo video transcript · pricing toggle monthly/yearly save % · pricing per-seat calculator · pricing enterprise quote form · pricing FAQ per tier · FAQ category icons · FAQ last updated date · blog featured post · blog reading time · blog share buttons · changelog version numbers · changelog breaking change labels · roadmap public comments voting per item · roadmap ETA dates · testimonial company logo + role + photo · testimonial star rating per review · case study metrics (numbers) · case study PDF download · integration logo search by name · integration category API / auth / storage · integration setup video · use-case template gallery · use-case starter code · social proof live signup counter
+89 item — 14 Punya, 75 Belum.
 
-**Punya:** hero split, eyebrow, subhead, 2 CTA, feature grid 6, category grid, stat band, live strip, tabel katalog, lifecycle 4 langkah, tabel runtime, CTA band, sampel kode
+File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
-**Belum:** social proof, testimoni, pricing, comparison table, FAQ, blog/changelog, use-case cards, screenshot produk, demo interaktif tanpa daftar, halaman per-endpoint, case study, kalkulator limit/kuota, roadmap publik + voting, komunitas/GitHub, changelog RSS, security/compliance, hero personalization, eyebrow badge New/v2.0, subhead dynamic live numbers, CTA demo booking, CTA tertiary text link, CTA email capture, sticky CTA mobile, G2/Capterra rating, Product Hunt badge, testimoni teks, testimoni video, testimoni carousel/grid, verified badge, customer story, feature icons/illustrations/interactive, screenshot light/dark annotated zoom, video demo, product tour, code copy button, code live run, halaman integrasi detail, integrasi search/filter/category, integrasi setup steps, OAuth connect, halaman per-use-case, halaman per-persona, halaman per-industri, stat animated counters source, comparison vs kompetitor, comparison vs build sendiri, comparison migration effort, FAQ pricing, pricing free limits detailed, enterprise custom, contact sales, discount annual, student/nonprofit, currency selector, tax inclusive, trial, money-back guarantee, ROI calculator, kalkulator usage slider endpoint mix overage, use-case by industry/role/company size, how-it-works video/code, timeline product history milestones, roadmap status planned/in progress/done comments, changelog filter by type, changelog email subscribe, blog search/filter/tag, blog authors, related posts, newsletter, newsletter archive, team photos roles social hiring, careers open positions benefits culture application, press kit, brand assets, media kit, brand guidelines colors fonts, FAQ search categories, FAQ schema SEO, FAQ contact support, CTA no credit card note, trust center, SLA promise, uptime badge live, security encryption data residency, open source, forum, webinar/event, guide/ebook download, migration guide (landing), docs teaser, API status embed, awards, press logos, partner logos, social share, OG per landing, localized landing, programmatic SEO landing · app Store / Google Play badges · free tool / lead magnet · pricing auto-detect local currency · integration marketplace · aI features section (copilot demo) · customer logos by use-case with quotes · savings vs competitor calculator · public beta / early access signup · press / media coverage logos + quotes · landing page A/B test variants · landing personalization by referrer / campaign · zapier / Make / n8n integration logos · slack app / Discord bot / Telegram bot listings · ambassador program page · hero video autoplay muted · hero video captions / transcript · hero CTA scroll to pricing · hero trust logos row · hero free trial badge · feature grid icons custom · feature grid video per feature · feature comparison mini table · screenshot carousel · screenshot before/after slider · demo video chapters · demo video transcript · pricing toggle monthly/yearly save % · pricing per-seat calculator · pricing enterprise quote form · pricing FAQ per tier · fAQ category icons · fAQ last updated date · blog featured post · blog reading time · blog share buttons · changelog version numbers · changelog breaking change labels · roadmap public comments voting per item · roadmap ETA dates · testimonial company logo + role + photo · testimonial star rating per review · case study metrics (numbers) · case study PDF download · integration logo search by name · integration category API / auth / storage · integration setup video · use-case template gallery · use-case starter code · social proof live signup counter
+## Item
 
-**Urutan:** 1. pricing + comparison + FAQ · 2. demo interaktif + screenshot produk · 3. social proof + testimoni + case study · 4. halaman per-endpoint + kalkulator · 5. use-case + blog/changelog + roadmap voting · 6. security/compliance + trust center + komunitas
+- [ ] headline menyatakan proposisi nilai produk
+- [x] label kategori produk di atas headline
+- [x] subheadline menjelaskan manfaat utama produk
+- [x] visual produk di samping teks hero
+- [x] CTA primer di hero
+- [x] CTA sekunder di hero
+- [ ] keterangan syarat mulai di dekat CTA hero
+- [ ] tangkapan layar produk asli di halaman landing
+- [x] grid fitur utama produk
+- [ ] ikon pendamping tiap fitur utama
+- [x] grid kategori produk
+- [x] tabel katalog produk
+- [x] tabel cakupan runtime yang didukung
+- [x] penjelasan cara kerja produk bertahap
+- [ ] demo interaktif tanpa perlu mendaftar
+- [ ] video demo produk dengan takarir
+- [ ] tur produk terpandu
+- [x] sampel kode penggunaan produk
+- [ ] tombol salin pada sampel kode
+- [ ] seksi demo fitur AI produk
+- [ ] deretan logo pelanggan
+- [ ] testimoni pelanggan dengan nama dan peran
+- [ ] studi kasus pelanggan dengan hasil terukur
+- [x] band statistik produk
+- [x] strip aktivitas langsung produk
+- [ ] logo mitra dan liputan media
+- [ ] ulasan pihak ketiga yang dapat diverifikasi
+- [ ] direktori integrasi yang dapat dicari
+- [ ] halaman detail tiap integrasi
+- [ ] panduan pemasangan tiap integrasi
+- [ ] kartu kasus penggunaan
+- [ ] halaman kasus penggunaan
+- [ ] halaman produk per segmen pengguna
+- [ ] galeri templat kasus penggunaan
+- [ ] kode awal untuk kasus penggunaan
+- [ ] halaman harga produk
+- [ ] tabel perbandingan fitur antar paket
+- [ ] batas paket gratis dinyatakan terperinci
+- [ ] pengalih harga bulanan dan tahunan
+- [ ] penanda paket terpopuler
+- [ ] harga tampil dalam mata uang lokal pengunjung
+- [ ] keterangan pajak pada harga
+- [ ] paket enterprise dengan jalur hubungi penjualan
+- [ ] diskon pembayaran tahunan dinyatakan jelas
+- [ ] program harga khusus dinyatakan jelas
+- [ ] keterangan dapat berhenti berlangganan kapan saja
+- [ ] jaminan uang kembali dinyatakan jelas
+- [ ] tabel perbandingan dengan kompetitor
+- [ ] halaman alternatif kompetitor
+- [ ] perbandingan membangun sendiri melawan memakai produk
+- [ ] kalkulator perkiraan biaya penggunaan
+- [ ] panduan migrasi dari produk lain
+- [ ] seksi tanya jawab yang dapat dibuka tutup
+- [ ] pencarian di dalam tanya jawab
+- [ ] tautan menghubungi dukungan dari tanya jawab
+- [ ] formulir permintaan demo
+- [ ] validasi isian formulir lead
+- [ ] halaman terima kasih setelah formulir terkirim
+- [ ] formulir daftar tunggu
+- [ ] konfirmasi ganda langganan email
+- [ ] CTA lengket di layar kecil
+- [ ] tombol menghubungi melalui WhatsApp
+- [ ] penjadwalan demo dengan tim penjualan
+- [ ] alat gratis sebagai pintu masuk produk
+- [ ] pendaftaran akses awal produk
+- [ ] pelacakan konversi halaman landing
+- [ ] atribusi kunjungan dari parameter UTM
+- [ ] eksperimen A/B halaman landing
+- [ ] halaman landing menyesuaikan kampanye pengunjung
+- [ ] daftar artikel blog
+- [ ] pencarian artikel blog
+- [ ] artikel terkait di akhir artikel
+- [ ] changelog publik produk
+- [ ] langganan kabar changelog melalui email
+- [ ] roadmap publik produk
+- [ ] pengunjung dapat memberi suara pada roadmap
+- [ ] status pengerjaan tiap butir roadmap
+- [ ] halaman tentang tim produk
+- [ ] halaman karier dan lowongan terbuka
+- [ ] kit media dan aset merek untuk diunduh
+- [ ] halaman keamanan dan kepatuhan produk
+- [ ] halaman komunitas produk
+- [ ] forum komunitas pengguna
+- [ ] halaman webinar dan acara produk
+- [ ] panduan produk yang dapat diunduh
+- [ ] halaman landing dalam bahasa lain
+- [ ] tautan mengunduh aplikasi mobile
+- [ ] tombol bagikan halaman landing
+- [x] band CTA penutup halaman
+
+## Urutan pengerjaan
+
+1. headline menyatakan proposisi nilai produk
+2. halaman harga produk
+3. demo interaktif tanpa perlu mendaftar
+4. formulir permintaan demo
+5. deretan logo pelanggan
+6. testimoni pelanggan dengan nama dan peran
+7. tabel perbandingan dengan kompetitor
+8. seksi tanya jawab yang dapat dibuka tutup
+9. kalkulator perkiraan biaya penggunaan
+10. halaman kasus penggunaan

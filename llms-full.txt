@@ -22,13 +22,13 @@ built, for whom, and what is still missing.
 
 | Section | Items | Have | Missing |
 |---|--:|--:|--:|
-| 01-shell-global | 125 | 6 | 111 |
-| 02-landing-marketing | 160 | 13 | 147 |
-| 03-onboarding | 156 | 1 | 146 |
-| 04-dashboard-aplikasi | 211 | 5 | 200 |
-| 05-developer-facing | 164 | 5 | 155 |
-| 06-lintas-potong | 190 | 5 | 184 |
-| **Total** | **1006** | **35** | **943** |
+| 01-shell-global | 87 | 6 | 81 |
+| 02-landing-marketing | 89 | 14 | 75 |
+| 03-onboarding | 91 | 2 | 89 |
+| 04-dashboard-aplikasi | 116 | 6 | 110 |
+| 05-developer-facing | 102 | 5 | 97 |
+| 06-lintas-potong | 109 | 5 | 104 |
+| **Total** | **594** | **38** | **556** |
 
 ## Contents
 
@@ -36,1111 +36,727 @@ built, for whom, and what is still missing.
 
 Shell global
 
-Item: 125 — Have 6, Missing 111.
+Item: 87 — Have 6, Missing 81.
 
 ### Item
 
-- Header sticky
-- logo/mark
-- nav utama
-- mega-menu
-- mobile drawer
-- breadcrumb
-- breadcrumb dropdown
-- command palette (⌘K)
-- command palette actions
-- global search
-- search results page
-- search filters
-- recent searches
-- theme toggle
-- theme system/light/dark
-- locale switcher
-- locale persistence
-- notification bell
-- notification center
-- notification filters
-- mark all read
-- notification email digest
-- notification push
-- notification webhook
-- user menu
-- avatar
-- workspace switcher (header)
-- switch account
-- status pill
-- status pill klik ke detail
-- environment badge sandbox/live
-- announcement bar
-- announcement archive
-- announcement dismiss
-- announcement multiple/priority
-- cookie/consent banner
-- cookie preferences center
-- footer (sitemap, newsletter, sosial, legal)
-- footer status link
-- footer changelog link
-- footer docs link
-- footer language selector
-- footer link to Accessibility Statement
-- footer cookie policy
-- footer security
-- footer DPA
-- footer careers
-- footer press
-- footer blog
-- footer community
-- footer GitHub/X/Discord/YouTube/LinkedIn
-- skip-link
-- skip-link to main/search/footer
-- back-to-top
-- help / shortcut keyboard
-- docs version switcher
-- footer help center link
-- changelog link
-- GitHub link
-- community link
-- global loading bar
-- toast container
-- offline banner
-- maintenance banner
-- browser tab title dynamic
-- favicon status dot
-- 404 & 500 page
-- 404 search + suggested links + report broken link
-- 500 retry + status link + error ID/request ID
-- 403, 429 & maintenance page
-- 429 retry-after countdown
-- maintenance ETA
-- offline page + retry
-- print styles
-- focus trap drawer/palette/modal
-- keyboard navigation
-- screen reader live region
-- reduced motion (shell)
-- PWA install prompt
-- favicon/manifest
-- recently visited pages (command palette)
-- quick actions create key/webhook (command palette)
-- admin impersonation / view as user
-- AI assistant button in header (copilot)
-- mobile app deep link banner (open in app)
-- workspace recent list in switcher (header)
-- command palette recent commands history
-- shell keyboard shortcuts cheat sheet page
-- notification snooze / mute per event type
-- notification digest frequency settings (daily/weekly)
-- header search input in header
-- header breadcrumbs mobile collapse
-- header workspace avatar
-- header environment switcher dropdown
-- header status history tooltip
-- command palette fuzzy search
-- command palette recent files
-- command palette keyboard hint footer
-- command palette theme quick switch
-- command palette create workspace action
-- global search autocomplete suggestions
-- global search search by ID
-- global search filters by date
-- global search saved searches
-- notification bell unread count badge
-- notification center mark as unread
-- notification center delete notification
-- notification center filter by workspace
-- notification settings per workspace
-- user menu profile link
-- user menu settings link
-- user menu billing link
-- user menu logout all sessions link
-- avatar upload in header menu
-- avatar initials fallback
-- theme toggle system auto by OS
-- theme toggle per workspace
-- locale switcher flag icons
-- locale switcher auto-detect
-- announcement bar CTA button
-- announcement bar close per user
-- cookie banner accept all / reject all / customize
-- cookie banner re-open from footer
-- footer newsletter subscribe inline
-- footer social share buttons
+- header produk tampil di semua halaman
+- logo produk di header
+- logo dapat diklik untuk kembali ke beranda
+- navigasi utama di header
+- penanda halaman aktif pada navigasi
+- mega-menu untuk navigasi bercabang
+- tombol hamburger di layar kecil
+- drawer navigasi di layar kecil
+- breadcrumb untuk halaman bertingkat
+- breadcrumb dapat dibuka untuk naik ke tingkat atas
+- tautan lompat ke konten utama
+- tombol kembali ke atas halaman
+- pencarian global dari header
+- saran hasil saat mengetik pencarian global
+- halaman hasil pencarian global
+- penyaringan hasil pencarian global
+- riwayat pencarian terakhir
+- command palette dapat dibuka dengan pintasan keyboard
+- command palette mencari halaman dan perintah
+- command palette menampilkan halaman terakhir dikunjungi
+- command palette menjalankan aksi cepat produk
+- bantuan daftar pintasan keyboard
+- lonceng notifikasi di header
+- lencana jumlah notifikasi belum dibaca
+- pusat notifikasi
+- penyaringan notifikasi
+- tandai semua notifikasi telah dibaca
+- pengaturan notifikasi per jenis kejadian
+- ringkasan notifikasi berkala melalui email
+- notifikasi push ke perangkat
+- menu pengguna di header
+- avatar pengguna dengan cadangan inisial
+- pengalih workspace di header
+- pengalih akun di header
+- indikator status layanan di header
+- indikator status dapat diklik menuju detail status
+- tombol asisten AI di header
+- banner mode impersonasi admin
+- peringatan sesi akan berakhir
+- prompt memuat versi baru aplikasi
+- sinkronisasi keadaan antar tab browser
+- modal kabar fitur baru setelah rilis
+- banner pengumuman produk
+- pengumuman dapat ditutup pengguna
+- arsip pengumuman produk
+- prioritas tampilan pengumuman bersamaan
+- pengalih tema terang dan gelap
+- tema mengikuti pengaturan sistem operasi
+- tema tersimpan untuk kunjungan berikutnya
+- pemilih bahasa antarmuka
+- bahasa terdeteksi otomatis dari browser
+- bahasa pilihan tersimpan untuk kunjungan berikutnya
+- format tanggal dan angka mengikuti bahasa terpilih
+- banner persetujuan cookie
+- pusat preferensi cookie
+- preferensi cookie dapat dibuka lagi dari footer
+- footer tampil di semua halaman
+- footer memuat tautan produk dan perusahaan
+- footer memuat tautan legal dan kebijakan
+- footer memuat tautan komunitas dan media sosial
+- formulir langganan buletin di footer
+- wadah toast untuk pesan umpan balik
+- indikator pemuatan global
+- banner keadaan offline
+- banner masa pemeliharaan
+- judul tab browser berubah mengikuti halaman
+- favicon menunjukkan status layanan
+- posisi gulir dipulihkan saat kembali ke halaman
+- tombol salin tautan halaman
+- halaman 404 kustom dengan pencarian
+- halaman 500 kustom dengan tombol coba lagi
+- halaman 403 kustom
+- halaman 429 kustom dengan hitung mundur coba lagi
+- halaman pemeliharaan kustom dengan perkiraan selesai
+- halaman offline kustom dengan tombol coba lagi
+- fokus terperangkap di dalam drawer dan modal terbuka
+- seluruh shell dapat dioperasikan dengan keyboard
+- tombol menu mengumumkan keadaan terbuka ke teknologi bantu
+- landmark halaman untuk teknologi bantu
+- wilayah live screen reader untuk perubahan penting
+- animasi shell menghormati preferensi gerak dikurangi
+- target sentuh shell cukup besar untuk jari
+- prompt memasang aplikasi web
+- ikon aplikasi dan manifest web terpasang
+- warna tema browser mengikuti tema produk
+- tampilan menghormati safe-area perangkat
+- banner membuka produk di aplikasi mobile
 
 ### Order
 
-1. ** 1. breadcrumb + drawer + mega-menu
-2. notification center + user menu
-3. 404/500/403/429/maintenance/offline kustom
-4. locale + consent + cookie preferences
-5. status pill klik + announcement archive
-6. search results + help/shortcut + docs version switcher
+1. breadcrumb untuk halaman bertingkat
+2. drawer navigasi di layar kecil
+3. mega-menu untuk navigasi bercabang
+4. pusat notifikasi
+5. menu pengguna di header
+6. halaman 404 kustom dengan pencarian
+7. pemilih bahasa antarmuka
+8. banner persetujuan cookie
+9. halaman hasil pencarian global
+10. indikator status dapat diklik menuju detail status
 
 ## 02-landing-marketing
 
 Landing / marketing
 
-Item: 160 — Have 13, Missing 147.
+Item: 89 — Have 14, Missing 75.
 
 ### Item
 
-- Hero (split · centered · product-shot · video)
-- hero personalization
-- demo interaktif tanpa daftar
-- eyebrow
-- eyebrow badge New/v2.0
-- subhead
-- subhead dynamic live numbers
-- CTA primer+sekunder
-- CTA demo booking
-- CTA tertiary text link
-- CTA email capture
-- sticky CTA mobile
-- social proof (logo klien, testimoni, rating)
-- G2/Capterra rating
-- Product Hunt badge
-- testimoni teks
-- testimoni video
-- testimoni carousel/grid
-- verified badge
-- case study
-- customer story
-- feature grid (bento · tabbed · alternating)
-- feature icons/illustrations/interactive
-- screenshot produk
-- screenshot light/dark annotated zoom
-- video demo
-- product tour
-- sampel kode
-- code copy button
-- code live run
-- integrasi/logo rail
-- halaman integrasi detail
-- integrasi search/filter/category
-- integrasi setup steps
-- OAuth connect
-- halaman per-endpoint
-- halaman per-use-case
-- halaman per-persona
-- halaman per-industri
-- stat band
-- stat animated counters source
-- comparison table
-- comparison vs kompetitor
-- comparison vs build sendiri
-- comparison migration effort
-- pricing (tiered, toggle bulanan/tahunan, feature matrix, FAQ)
-- FAQ pricing
-- pricing free limits detailed
-- enterprise custom pricing
-- contact sales
-- discount annual
-- student/nonprofit
-- currency selector
-- tax inclusive
-- trial
-- money-back guarantee
-- kalkulator limit/kuota/biaya
-- ROI calculator
-- kalkulator usage slider endpoint mix overage
-- use-case cards
-- use-case by industry/role/company size
-- how-it-works 3 langkah
-- how-it-works video/code
-- timeline/roadmap
-- timeline product history milestones
-- roadmap publik + voting
-- roadmap status planned/in progress/done comments
-- changelog teaser
-- changelog RSS
-- changelog filter by type
-- changelog email subscribe
-- blog cards
-- blog search/filter/tag
-- blog authors
-- related posts
-- newsletter
-- newsletter archive
-- team
-- team photos roles social hiring
-- careers
-- careers open positions benefits culture application
-- press kit
-- brand assets
-- media kit
-- brand guidelines colors fonts
-- FAQ accordion
-- FAQ search categories
-- FAQ schema SEO
-- FAQ contact support
-- CTA band penutup
-- CTA no credit card note
-- security/compliance
-- trust center
-- SLA promise
-- uptime badge live
-- security encryption data residency
-- open source
-- community Discord/GitHub
-- forum
-- webinar/event
-- guide/ebook download
-- migration guide (landing)
-- docs teaser
-- API status embed
-- awards
-- press logos
-- partner logos
-- social share
-- OG per landing
-- localized landing
-- programmatic SEO landing
-- App Store / Google Play badges
-- free tool / lead magnet
-- pricing auto-detect local currency
-- integration marketplace
-- AI features section (copilot demo)
-- customer logos by use-case with quotes
-- savings vs competitor calculator
-- public beta / early access signup
-- press / media coverage logos + quotes
-- landing page A/B test variants
-- landing personalization by referrer / campaign
-- Zapier / Make / n8n integration logos
-- Slack app / Discord bot / Telegram bot listings
-- ambassador program page
-- hero video autoplay muted
-- hero video captions / transcript
-- hero CTA scroll to pricing
-- hero trust logos row
-- hero free trial badge
-- feature grid icons custom
-- feature grid video per feature
-- feature comparison mini table
-- screenshot carousel
-- screenshot before/after slider
-- demo video chapters
-- demo video transcript
-- pricing toggle monthly/yearly save %
-- pricing per-seat calculator
-- pricing enterprise quote form
-- pricing FAQ per tier
-- FAQ category icons
-- FAQ last updated date
-- blog featured post
-- blog reading time
-- blog share buttons
-- changelog version numbers
-- changelog breaking change labels
-- roadmap public comments voting per item
-- roadmap ETA dates
-- testimonial company logo + role + photo
-- testimonial star rating per review
-- case study metrics (numbers)
-- case study PDF download
-- integration logo search by name
-- integration category API / auth / storage
-- integration setup video
-- use-case template gallery
-- use-case starter code
-- social proof live signup counter
+- headline menyatakan proposisi nilai produk
+- label kategori produk di atas headline
+- subheadline menjelaskan manfaat utama produk
+- visual produk di samping teks hero
+- CTA primer di hero
+- CTA sekunder di hero
+- keterangan syarat mulai di dekat CTA hero
+- tangkapan layar produk asli di halaman landing
+- grid fitur utama produk
+- ikon pendamping tiap fitur utama
+- grid kategori produk
+- tabel katalog produk
+- tabel cakupan runtime yang didukung
+- penjelasan cara kerja produk bertahap
+- demo interaktif tanpa perlu mendaftar
+- video demo produk dengan takarir
+- tur produk terpandu
+- sampel kode penggunaan produk
+- tombol salin pada sampel kode
+- seksi demo fitur AI produk
+- deretan logo pelanggan
+- testimoni pelanggan dengan nama dan peran
+- studi kasus pelanggan dengan hasil terukur
+- band statistik produk
+- strip aktivitas langsung produk
+- logo mitra dan liputan media
+- ulasan pihak ketiga yang dapat diverifikasi
+- direktori integrasi yang dapat dicari
+- halaman detail tiap integrasi
+- panduan pemasangan tiap integrasi
+- kartu kasus penggunaan
+- halaman kasus penggunaan
+- halaman produk per segmen pengguna
+- galeri templat kasus penggunaan
+- kode awal untuk kasus penggunaan
+- halaman harga produk
+- tabel perbandingan fitur antar paket
+- batas paket gratis dinyatakan terperinci
+- pengalih harga bulanan dan tahunan
+- penanda paket terpopuler
+- harga tampil dalam mata uang lokal pengunjung
+- keterangan pajak pada harga
+- paket enterprise dengan jalur hubungi penjualan
+- diskon pembayaran tahunan dinyatakan jelas
+- program harga khusus dinyatakan jelas
+- keterangan dapat berhenti berlangganan kapan saja
+- jaminan uang kembali dinyatakan jelas
+- tabel perbandingan dengan kompetitor
+- halaman alternatif kompetitor
+- perbandingan membangun sendiri melawan memakai produk
+- kalkulator perkiraan biaya penggunaan
+- panduan migrasi dari produk lain
+- seksi tanya jawab yang dapat dibuka tutup
+- pencarian di dalam tanya jawab
+- tautan menghubungi dukungan dari tanya jawab
+- formulir permintaan demo
+- validasi isian formulir lead
+- halaman terima kasih setelah formulir terkirim
+- formulir daftar tunggu
+- konfirmasi ganda langganan email
+- CTA lengket di layar kecil
+- tombol menghubungi melalui WhatsApp
+- penjadwalan demo dengan tim penjualan
+- alat gratis sebagai pintu masuk produk
+- pendaftaran akses awal produk
+- pelacakan konversi halaman landing
+- atribusi kunjungan dari parameter UTM
+- eksperimen A/B halaman landing
+- halaman landing menyesuaikan kampanye pengunjung
+- daftar artikel blog
+- pencarian artikel blog
+- artikel terkait di akhir artikel
+- changelog publik produk
+- langganan kabar changelog melalui email
+- roadmap publik produk
+- pengunjung dapat memberi suara pada roadmap
+- status pengerjaan tiap butir roadmap
+- halaman tentang tim produk
+- halaman karier dan lowongan terbuka
+- kit media dan aset merek untuk diunduh
+- halaman keamanan dan kepatuhan produk
+- halaman komunitas produk
+- forum komunitas pengguna
+- halaman webinar dan acara produk
+- panduan produk yang dapat diunduh
+- halaman landing dalam bahasa lain
+- tautan mengunduh aplikasi mobile
+- tombol bagikan halaman landing
+- band CTA penutup halaman
 
 ### Order
 
-1. ** 1. pricing + comparison + FAQ
-2. demo interaktif + screenshot produk
-3. social proof + testimoni + case study
-4. halaman per-endpoint + kalkulator
-5. use-case + blog/changelog + roadmap voting
-6. security/compliance + trust center + komunitas
+1. headline menyatakan proposisi nilai produk
+2. halaman harga produk
+3. demo interaktif tanpa perlu mendaftar
+4. formulir permintaan demo
+5. deretan logo pelanggan
+6. testimoni pelanggan dengan nama dan peran
+7. tabel perbandingan dengan kompetitor
+8. seksi tanya jawab yang dapat dibuka tutup
+9. kalkulator perkiraan biaya penggunaan
+10. halaman kasus penggunaan
 
 ## 03-onboarding
 
 Onboarding
 
-Item: 156 — Have 1, Missing 146.
+Item: 91 — Have 2, Missing 89.
 
 ### Item
 
-- Signup/login (email, OAuth, magic link, passkey)
-- SSO/SAML
-- signup email validation live
-- terms checkbox
-- captcha/Turnstile
-- honeypot
-- login remember me
-- login device trust
-- suspicious login alert
-- verifikasi email
-- resend verifikasi
-- verifikasi expiry
-- verifikasi change email
-- reset password
-- forgot password
-- reset token expiry
-- password strength
-- breached password check
-- MFA
-- MFA TOTP
-- MFA SMS
-- authenticator app
-- backup codes
-- recovery codes
-- MFA setup wizard QR code
-- backup codes download/print
-- setup profil
-- avatar upload
-- nama/display name
-- company
-- role
-- use case
-- bio
-- timezone
-- bahasa preferensi
-- buat workspace/org
-- rename workspace
-- workspace slug
-- workspace logo
-- delete workspace
-- transfer workspace
-- undang anggota
-- invite link
-- invite expiry
-- invite bulk
-- pending invites
-- resend invite
-- revoke invite
-- pilih role
-- role custom
-- permissions matrix
-- pilih plan/trial
-- plan comparison in onboarding
-- trial countdown
-- trial expiry
-- trial end reminders
-- trial convert
-- upgrade/downgrade trial
-- buat API key pertama
-- key scopes (onboarding)
-- key naming
-- key copy/download/show once
-- key expiry (onboarding)
-- key test call
-- wizard quickstart
-- wizard steps progress bar
-- wizard validation back/next save draft
-- tab bahasa (curl/js/python)
-- tab bahasa (go/php/ruby)
-- tab bahasa (Java/.NET)
-- sandbox interaktif
-- sandbox prefilled examples run share history
-- progress checklist
-- progress checklist persistent
-- progress checklist dismiss celebrate reward
-- coach mark/tooltip
-- tour interaktif
-- spotlight
-- skip tour
-- restart tour
-- empty state (onboarding)
-- seeded demo workspace
-- demo key
-- sample data
-- demo data reset
-- activation event (first API call sukses)
-- activation webhook test
-- dashboard tour
-- celebration
-- "skip for now"
-- skip resume later reminder
-- email drip
-- welcome email
-- onboarding checklist email
-- email drip day 0/1/3/7/14
-- email unsubscribe
-- in-app guide
-- help widget
-- delete account
-- export data (akun)
-- data deletion request
-- account deactivation
-- session management
-- device list
-- logout all devices
-- signup Apple (OAuth Apple)
-- OTP phone signup
-- email verification 6-digit code
-- username/handle unique
-- import data / existing API keys
-- onboarding survey after activation
-- biometric login setup (Face ID / fingerprint)
-- connect calendar / Slack during onboarding
-- team onboarding checklist per role
-- data import wizard (CSV / JSON / from competitor)
-- activation milestone rewards / badges
-- onboarding video tutorial
-- onboarding live demo booking (1:1)
-- onboarding concierge for enterprise
-- onboarding email in local language
-- account merge (link multiple OAuth accounts)
-- signup form password show/hide
-- signup form email domain check
-- signup form company size select
-- signup form referral source select
-- login with SSO button list
-- login with magic link resend timer
-- login captcha after 3 failed attempts
-- password reset via email code
-- password reset via SMS code
-- MFA backup via email code
-- MFA remember this device 30 days
-- profile avatar crop tool
-- profile display name uniqueness check
-- profile pronouns field
-- profile job title field
-- profile company website field
-- workspace invite via email CSV upload
-- workspace invite via Slack import
-- workspace role viewer / editor / admin descriptions
-- workspace billing owner transfer
-- plan trial 14 days no card
-- plan trial extension request
-- plan usage limit warning in onboarding
-- API key first call test result display
-- API key copy button with feedback
-- API key QR code for mobile
-- wizard step skip with reason
-- wizard progress saved across devices
-- wizard help video per step
-- sandbox example in Python
-- sandbox example in JavaScript
-- sandbox example in cURL
-- sandbox run history export
-- sandbox share via link with expiry
-- onboarding completion certificate / badge
+- daftar dengan email dan kata sandi
+- masuk dengan email dan kata sandi
+- masuk dengan Google
+- masuk dengan GitHub
+- masuk dengan Microsoft
+- masuk dengan Apple
+- tautan masuk sekali pakai lewat email
+- kode OTP masuk lewat WhatsApp
+- kode OTP masuk lewat SMS
+- masuk dengan passkey
+- SSO SAML untuk workspace perusahaan
+- SSO OIDC untuk workspace perusahaan
+- daftar hanya dengan undangan
+- daftar masuk daftar tunggu sebelum akses dibuka
+- ingat sesi masuk di perangkat tepercaya
+- biometrik perangkat untuk masuk kembali
+- tautkan beberapa akun login ke satu akun
+- layar persetujuan akses aplikasi pihak ketiga
+- validasi format email langsung saat mengetik
+- penolakan email sekali pakai saat daftar
+- penolakan domain email yang diblokir workspace
+- captcha pada formulir daftar dan masuk
+- batas percobaan masuk gagal sebelum penguncian sementara
+- peringatan masuk dari perangkat atau lokasi baru
+- persetujuan syarat layanan tercatat dengan versi dan waktu
+- verifikasi alamat email setelah daftar
+- kirim ulang email verifikasi
+- tautan verifikasi email yang kedaluwarsa dengan aman
+- verifikasi kepemilikan saat mengganti email
+- verifikasi nomor telepon akun
+- lupa kata sandi lewat tautan email
+- atur ulang kata sandi lewat kode WhatsApp
+- tautan atur ulang kata sandi yang kedaluwarsa dengan aman
+- indikator kekuatan kata sandi saat membuat kata sandi
+- penolakan kata sandi yang pernah bocor
+- ganti kata sandi saat sudah masuk
+- pemulihan akun saat akses email hilang
+- pemulihan MFA saat authenticator hilang
+- aktifkan MFA dengan aplikasi authenticator
+- aktifkan MFA lewat SMS
+- kode cadangan MFA yang bisa diunduh
+- buat ulang kode cadangan MFA
+- daftarkan passkey baru
+- lihat daftar passkey terdaftar
+- hapus passkey terdaftar
+- ingat perangkat tepercaya agar MFA tidak diminta berulang
+- lengkapi nama tampilan saat mulai
+- unggah foto profil saat mulai
+- pilih zona waktu saat mulai
+- buat workspace pertama setelah daftar
+- nama workspace yang bisa diubah saat pembuatan
+- alamat slug workspace yang unik
+- logo workspace saat pembuatan
+- verifikasi domain perusahaan untuk workspace
+- gabung otomatis ke workspace berdasarkan domain email terverifikasi
+- undang anggota lewat email saat mulai
+- tautan undangan yang bisa dibagikan
+- masa berlaku undangan anggota
+- undang banyak anggota sekaligus dari daftar email
+- lihat undangan yang masih menunggu
+- kirim ulang undangan anggota
+- cabut undangan anggota yang belum diterima
+- undang kolaborator tamu dari luar workspace
+- impor undangan anggota dari berkas CSV
+- bandingkan paket saat memilih paket awal
+- mulai trial tanpa kartu pembayaran
+- pengingat trial akan berakhir
+- peringatan batas pemakaian selama trial
+- pilih paket berbayar setelah trial berakhir
+- panduan mulai cepat bertahap sampai aktivasi pertama
+- perintah siap salin di panduan mulai cepat
+- indikator kemajuan langkah panduan mulai cepat
+- simpan draf langkah panduan dan lanjutkan nanti
+- lewati langkah panduan dan kembali lagi nanti
+- pengingat melanjutkan panduan yang belum selesai
+- daftar periksa aktivasi dengan status tiap langkah
+- tur interaktif fitur utama produk
+- lewati tur interaktif
+- data contoh agar produk tidak kosong saat pertama dibuka
+- workspace demo dengan data contoh
+- atur ulang data contoh ke keadaan awal
+- peristiwa aktivasi pertama tercatat untuk diukur
+- video tutorial memulai
+- jadwalkan demo langsung dengan tim produk
+- keadaan kosong yang mengarahkan pengguna ke langkah pertama
+- email selamat datang setelah daftar
+- rangkaian email panduan selama masa awal
+- email panduan dalam bahasa pilihan pengguna
+- berhenti berlangganan email panduan
+- widget bantuan di dalam produk selama masa awal
+- panduan di dalam produk sesuai konteks halaman
 
 ### Order
 
-1. ** 1. akun/auth + verifikasi + reset + MFA
-2. workspace + invite + role
-3. plan/trial + API key pertama
-4. wizard berprogress + seeded demo + activation
-5. email flow + delete/export + session/device
+1. daftar dengan email dan kata sandi
+2. masuk dengan Google
+3. verifikasi alamat email setelah daftar
+4. lupa kata sandi lewat tautan email
+5. aktifkan MFA dengan aplikasi authenticator
+6. masuk dengan passkey
+7. buat workspace pertama setelah daftar
+8. undang anggota lewat email saat mulai
+9. mulai trial tanpa kartu pembayaran
+10. daftar periksa aktivasi dengan status tiap langkah
 
 ## 04-dashboard-aplikasi
 
 Dashboard aplikasi
 
-Item: 211 — Have 5, Missing 200.
+Item: 116 — Have 6, Missing 110.
 
 ### Item
 
-- App shell (sidebar, collapse, active marker, mobile trigger)
-- mobile bottom nav
-- sidebar favorites/pinned
-- sidebar recent
-- sidebar search
-- sidebar sections collapsible groups
-- workspace switcher (dashboard)
-- workspace create/search/recent/logo
-- overview (KPI cards, chart, sparkline, activity feed, health)
-- chart types line/bar/area
-- date compare
-- export chart
-- drill down
-- usage per-endpoint
-- usage per-key
-- usage per-user
-- usage per-workspace
-- usage per-region
-- usage per-status code
-- usage per-error
-- usage per-hari/minggu/bulan
-- alert kuota 80%/100%
-- alert error spike
-- alert latency spike
-- alert downtime
-- alert webhook failure
-- alert billing
-- alert security login
-- alert channels email/in-app/webhook/Slack/Telegram/SMS
-- cost projection
-- overage warning
-- data table toolkit (sort, filter, paginate, bulk select, column config, export CSV)
-- export JSON
-- search
-- sort multi
-- filter advanced
-- paginate cursor/offset
-- bulk actions delete/export
-- column config save
-- row expand
-- inline edit
-- detail drawer
-- detail drawer tabs history related actions
-- form create/edit (validasi inline, autosave, dirty guard)
-- form draft
-- autosave conflict
-- settings (profil, keamanan, billing, API key, webhook, anggota, role, audit log, danger zone)
-- settings notifications preferences
-- settings appearance
-- settings language
-- settings timezone
-- settings data export
-- key scopes (dashboard)
-- last used + last IP
-- rotate key
-- revoke key
-- grace period delete
-- key expiry (dashboard)
-- key IP allowlist per key
-- key usage
-- key restore grace
-- billing (invoice, ganti kartu, ubah plan, meter pemakaian, warning kuota)
-- invoice PDF
-- tax/VAT
-- payment history
-- payment methods list/add/remove/default
-- card expiry warning
-- refund
-- cancel plan
-- cancel survey
-- prorate
-- credits
-- coupons
-- tax ID
-- billing address
-- billing email
-- usage-based billing
-- overage billing
-- dunning failed payment retry grace
-- usage & analytics (rate-limit, spend, p95 chart)
-- p99 chart
-- latency by region (dashboard analytics)
-- error rate
-- success rate
-- error breakdown
-- top endpoints/keys/IPs
-- geographic
-- time range picker + timezone
-- time range presets custom
-- compare previous
-- UTC/local
-- date format
-- log/request inspector + replay
-- redact secret otomatis
-- PII masking
-- timing waterfall
-- share log link
-- search filter logs
-- filter by status/method/endpoint/key/IP
-- saved filters
-- log retention
-- export logs
-- status & incident
-- incident history
-- incident detail
-- subscribe status (dashboard)
-- changelog
-- changelog in-app filter mark read
-- support/tiket
-- support tickets list priority attachments status reply close reopen
-- support SLA (dashboard)
-- response time
-- satisfaction rating
-- knowledge base search
-- feedback widget
-- feedback screenshot vote roadmap link
-- feature request
-- keyboard shortcuts
-- keyboard shortcuts custom
-- saved views
-- saved views share default
-- onboarding checklist
-- onboarding checklist in dashboard
-- toast
-- toast action button history
-- modal konfirmasi
-- modal type-to-confirm destructive
-- undo
-- undo delete key/workspace/member toast undo 10s
-- skeleton
-- skeleton per card
-- skeleton per table
-- skeleton per chart
-- error boundary
-- error boundary per widget
-- error retry
-- report error
-- error ID (dashboard)
-- state offline
-- offline queue actions retry sync
-- optimistic UI
-- optimistic rollback on error
-- empty state per section
-- loading state
-- error state
-- partial state
-- mobile responsive tables to cards
-- notifications in-app
-- activity log
-- audit export
-- team invite
-- remove member
-- transfer ownership
-- SSO enforcement
-- IP allowlist (dashboard)
-- session revoke
-- 2FA enforcement
-- API key usage chart
-- webhook delivery log (dashboard)
-- dashboard widgets drag-drop / rearrange
-- scheduled reports weekly (email/PDF)
-- bulk import members/keys via CSV
-- usage anomaly detection
-- in-app product updates feed
-- real-time collaboration (presence, comments, mentions)
-- version history / restore for settings & keys
-- custom branding / white label (logo, colors, custom domain)
-- SCIM user provisioning
-- AI usage insights (recommendations, cost optimization)
-- scheduled export to Google Drive / S3 / email
-- dashboard share link (public / private, expiry)
-- dashboard export PDF
-- dashboard time zone per user
-- dashboard dark mode per user
-- support ticket SLA by plan
-- support in multiple languages
-- KPI card click to drill down
-- KPI card date range selector
-- KPI card export CSV per card
-- chart zoom / pan
-- chart tooltip detailed
-- chart legend toggle
-- chart download PNG
-- usage table filter by date preset
-- usage table search by key ID
-- usage table export selected rows
-- alert rule create custom threshold
-- alert rule edit / delete
-- alert history log
-- alert mute for 1 hour / 1 day
-- billing invoice download per month
-- billing invoice email to finance
-- billing payment method expiry reminder
-- billing plan change preview (prorate preview)
-- log inspector filter by response time
-- log inspector filter by user agent
-- log inspector copy as cURL
-- log inspector download raw JSON
-- webhook delivery retry with new payload
-- webhook delivery filter by event
-- webhook delivery export CSV
-- support ticket attach screenshot
-- support ticket priority change
-- support ticket assign to agent
-- support ticket internal notes
-- saved view rename / delete
-- saved view set as default for team
-- settings audit log filter by user
-- settings danger zone confirm with password
-- team member last active date
-- team member role change history
+- ringkasan KPI utama di halaman awal dashboard
+- grafik tren metrik utama
+- pilihan rentang tanggal untuk analitik
+- bandingkan metrik dengan periode sebelumnya
+- pemakaian kuota terhadap batas paket
+- peringatan pemakaian mendekati batas kuota
+- proyeksi biaya dari pemakaian berjalan
+- metrik latensi persentil
+- tingkat galat layanan
+- daftar sumber daya tersibuk
+- umpan aktivitas langsung secara real-time
+- status kesehatan layanan
+- riwayat insiden layanan
+- pengguna aktif harian dan bulanan
+- skor kesehatan akun pelanggan
+- aturan peringatan dengan ambang kustom
+- riwayat peringatan yang pernah terpicu
+- kanal peringatan yang bisa dipilih pengguna
+- buat sumber daya inti produk
+- ubah sumber daya inti produk
+- hapus sumber daya inti produk
+- tempat sampah dengan pemulihan data terhapus
+- ubah banyak baris sekaligus
+- hapus banyak baris sekaligus
+- tabel data dengan pengurutan kolom
+- tabel data dengan filter
+- pencarian di dalam tabel data
+- penomoran halaman tabel data
+- pilih kolom tabel yang ditampilkan
+- ekspor tabel data ke CSV
+- tautan langsung ke tampilan tabel yang sudah terfilter
+- simpan tampilan tabel untuk dipakai lagi
+- bagikan tampilan tabel ke tim
+- rincian baris data dalam panel samping
+- formulir buat dan ubah dengan validasi sebaris
+- simpan draf formulir otomatis
+- impor data massal dari berkas CSV
+- pemetaan kolom saat impor data
+- laporan galat baris saat impor data
+- riwayat perubahan tiap objek data
+- alur persetujuan sebelum perubahan penting berlaku
+- lampiran berkas pada objek data
+- daftar anggota workspace
+- hapus anggota dari workspace
+- ubah peran anggota
+- peran kustom dengan izin yang bisa diatur
+- matriks izin per peran
+- pindahkan kepemilikan workspace
+- pindahkan kepemilikan konten anggota yang keluar
+- cabut akses anggota yang keluar dari perusahaan
+- peninjauan akses berkala untuk semua anggota
+- wajibkan SSO untuk semua anggota workspace
+- wajibkan MFA untuk semua anggota workspace
+- daftar sesi aktif akun
+- cabut sesi aktif tertentu
+- keluar dari semua perangkat
+- daftar aplikasi pihak ketiga yang terhubung
+- cabut akses aplikasi pihak ketiga
+- daftar IP yang diizinkan mengakses workspace
+- halaman checkout untuk berlangganan
+- paywall saat fitur berbayar diakses paket gratis
+- bayar dengan QRIS
+- bayar dengan virtual account bank
+- bayar dengan e-wallet
+- bayar dengan transfer bank
+- bayar dengan kartu kredit atau debit
+- kelola metode pembayaran tersimpan
+- peringatan metode pembayaran akan kedaluwarsa
+- ubah paket langganan naik atau turun
+- pratinjau selisih biaya sebelum ubah paket
+- perhitungan prorata saat ubah paket
+- tagihan berdasarkan jumlah kursi pengguna
+- tagihan berdasarkan pemakaian
+- batas belanja maksimum yang bisa diatur
+- jeda langganan sementara
+- batalkan langganan
+- masa tenggang data setelah langganan berakhir
+- daftar invoice langganan
+- unduh invoice dalam format PDF
+- riwayat pembayaran langganan
+- PPN tercantum pada invoice
+- NPWP perusahaan pada invoice
+- e-Faktur untuk transaksi yang memenuhi syarat
+- alamat penagihan perusahaan
+- harga dan tagihan dalam rupiah
+- pengingat pembayaran gagal
+- percobaan ulang pembayaran gagal otomatis
+- sengketa pembayaran dan chargeback tercatat
+- kredit saldo akun yang bisa dipakai membayar
+- pengembalian dana yang statusnya terlihat
+- pengaturan profil akun
+- pengaturan keamanan akun
+- pengaturan zona waktu dashboard
+- ekspor data akun pribadi
+- permintaan penghapusan data pribadi
+- hapus akun permanen dengan konfirmasi kata sandi
+- ubah nama workspace
+- hapus workspace dengan konfirmasi kata sandi
+- ekspor data workspace
+- catatan audit tindakan penting di workspace
+- filter catatan audit menurut pengguna
+- ekspor catatan audit
+- riwayat versi pengaturan workspace
+- buat tiket dukungan dari dashboard
+- daftar tiket dukungan beserta statusnya
+- balas tiket dukungan
+- lampiran tangkapan layar pada tiket dukungan
+- target waktu respons dukungan menurut paket
+- kirim umpan balik produk dari dashboard
+- usulkan fitur dan beri suara pada usulan
+- catatan perubahan produk di dalam dashboard
+- laporan terjadwal lewat email
+- tautan berbagi dashboard dengan masa berlaku
+- atur ulang susunan widget dashboard
+- tambah dan hapus widget dashboard
+- pintasan keyboard di dashboard
 
 ### Order
 
-1. ** 1. sidebar shell + KPI/chart + usage
-2. billing + invoice + alert kuota + dunning
-3. log inspector + webhook delivery + redact
-4. audit + anggota/role + saved views/export
-5. toast + error boundary + offline/undo/optimistic
+1. ringkasan KPI utama di halaman awal dashboard
+2. pemakaian kuota terhadap batas paket
+3. halaman checkout untuk berlangganan
+4. bayar dengan QRIS
+5. daftar invoice langganan
+6. daftar anggota workspace
+7. peran kustom dengan izin yang bisa diatur
+8. catatan audit tindakan penting di workspace
+9. buat sumber daya inti produk
+10. tempat sampah dengan pemulihan data terhapus
 
 ## 05-developer-facing
 
 Developer-facing
 
-Item: 164 — Have 5, Missing 155.
+Item: 102 — Have 5, Missing 97.
 
 ### Item
 
-- API key manager
-- create/rename/delete key
-- key prefix sk_/pk_
-- key expiry (API)
-- webhook + retry
-- webhook create/edit/delete/test
-- webhook retry manual
-- webhook bulk retry
-- webhook delivery log (developer)
-- test event
-- webhook delivery attempts
-- webhook response body headers
-- webhook signing secret rotate
-- retry policy config
-- endpoint URL validation
-- SSL check
-- event types catalog
-- playground
-- playground request builder
-- playground headers body editor JSON params auth
-- shareable playground link
-- playground history
-- saved requests
-- collections
-- environments sandbox/live
-- playground share link embed
-- playground import/export curl/Postman
-- OpenAPI viewer
-- OpenAPI download
-- OpenAPI download JSON/YAML
-- OpenAPI versioning
-- OpenAPI search try
-- OpenAPI changelog diff
-- OpenAPI spec validation
-- SDK snippet
-- SDK resmi (JS/Python)
-- SDK resmi (Go/PHP/Ruby)
-- SDK install npm/pip
-- SDK usage version changelog
-- SDK GitHub repo issues stars
-- Postman collection
-- Insomnia collection
-- Bruno
-- codegen curl/js/python/go/php/ruby
-- sandbox vs live key
-- sandbox data isolation
-- sandbox/live environment switcher banner
-- mock server
-- rate-limit visualizer
-- rate-limit gauge
-- per-endpoint rate limit
-- global rate limit
-- rate-limit per key per IP
-- rate-limit headers explain
-- rate-limit headers X-RateLimit
-- retry-after
-- burst
-- quota reset countdown
-- event stream overview
-- event stream SSE
-- event stream WebSocket
-- event filter pause/resume reconnect export
-- audit trail
-- audit filter actor/action/date
-- audit export CSV
-- audit retention IP user agent
-- changelog API
-- changelog API endpoint RSS webhook for changelog
-- error catalog
-- error code search
-- error HTTP status message cause fix example related docs
-- versioning + deprecation policy
-- versioning URL /v1 header version
-- deprecation date sunset
-- migration guide (API versioning)
-- breaking changes list
-- deprecation warnings header
-- idempotency key
-- idempotency TTL 24h replay conflict
-- CORS policy
-- CORS allowed origins preflight credentials docs
-- pagination conventions
-- pagination cursor offset limit max total count next/prev
-- sorting/filtering conventions
-- response envelope
-- request validation
-- auth methods Bearer/API key/query
-- auth OAuth2 JWT scopes
-- IP allowlist (API)
-- key scopes (API)
-- test keys
-- example requests per endpoint
-- response schema explorer
-- try it live
-- docs search
-- docs versioning
-- cookbook/recipes
-- tutorials/video courses
-- templates/starter kits
-- troubleshooting guide
-- FAQ developer
-- community forum (developer)
-- status per-endpoint
-- latency per-endpoint
-- uptime per-endpoint
-- batch endpoints
-- async jobs
-- file upload limits
-- timeout limits
-- payload limits
-- CLI tool
-- GraphQL / gRPC endpoint
-- Terraform / Pulumi provider
-- SDK mobile Swift/Kotlin
-- webhook signature verification example code
-- OAuth2 PKCE flow
-- API testing in CI / GitHub Action
-- scheduled automatic key rotation
-- AI code generation from OpenAPI
-- AI error explanation (explain error + fix suggestion)
-- API key scopes per endpoint (granular)
-- webhook testing UI with replay
-- API sandbox with fake / mock data per endpoint
-- status page API + webhook for status changes
-- API usage alerts per customer
-- API version sunset notification email
-- docs feedback (was this helpful) per page
-- docs offline PDF export
-- AI prompt history + AI usage limits
-- OpenAPI spec download per version
-- OpenAPI spec changelog per endpoint
-- SDK version pinning
-- SDK changelog per release
-- SDK example app repo
-- Postman collection environment variables
-- Postman collection pre-request scripts
-- codegen output TypeScript types
-- codegen output OpenAPI client
-- playground request save to collection
-- playground response save as example
-- playground environment variables
-- playground auth token auto-refresh
-- rate limit dashboard per key
-- rate limit alert at 80%
-- rate limit burst allowance display
-- event stream filter by event type
-- event stream pause / resume button
-- event stream export to file
-- error catalog error code 400 list
-- error catalog error code 401 list
-- error catalog error code 429 list
-- error catalog error code 500 list
-- versioning deprecation email per user
-- versioning migration checklist
-- idempotency key auto-generate
-- idempotency key replay response
-- CORS preflight test tool
-- pagination example with next token
-- sorting example asc / desc
-- auth OAuth2 refresh token flow
-- auth API key rotation via API
-- test keys with fake data
-- test keys expiry 7 days
-- community forum search by tag
+- halaman pengelolaan API key
+- pembuatan API key baru
+- penggantian nama API key
+- pencabutan API key
+- awalan API key yang membedakan kunci publik dan rahasia
+- masa berlaku dan kedaluwarsa API key
+- cakupan izin API key per endpoint
+- rotasi API key terjadwal
+- rotasi API key melalui API
+- daftar alamat IP yang diizinkan untuk API key
+- pembuatan endpoint webhook
+- penyuntingan endpoint webhook
+- penghapusan endpoint webhook
+- katalog jenis peristiwa webhook
+- pengiriman peristiwa uji webhook
+- log pengiriman webhook dengan isi permintaan dan respons
+- percobaan ulang pengiriman webhook secara otomatis dengan backoff
+- percobaan ulang pengiriman webhook secara manual
+- tanda tangan HMAC pada setiap pengiriman webhook
+- rotasi rahasia penandatanganan webhook
+- validasi URL endpoint webhook termasuk perlindungan SSRF
+- playground API interaktif untuk mencoba endpoint
+- editor permintaan playground untuk header dan isi JSON
+- tautan playground yang dapat dibagikan
+- riwayat permintaan playground
+- impor dan ekspor permintaan playground dalam format curl
+- dokumentasi API yang dihasilkan dari OpenAPI
+- unduhan spesifikasi OpenAPI dalam JSON dan YAML
+- pencarian dalam dokumentasi API
+- contoh permintaan dan respons untuk setiap endpoint
+- penjelajah skema respons endpoint
+- panduan memulai cepat untuk developer
+- resep integrasi untuk kasus penggunaan umum
+- panduan pemecahan masalah integrasi API
+- dokumentasi API dalam format Markdown yang dapat dibaca LLM
+- berkas llms.txt untuk produk sendiri
+- SDK resmi JavaScript dan TypeScript
+- SDK resmi Python
+- SDK resmi Go
+- koleksi Postman resmi
+- pembuatan kode klien dari OpenAPI
+- pembuatan tipe TypeScript dari OpenAPI
+- contoh aplikasi yang menggunakan SDK
+- catatan perubahan setiap rilis SDK
+- alat baris perintah resmi untuk API
+- lingkungan sandbox terpisah dari produksi
+- kunci sandbox terpisah dari kunci produksi
+- data contoh realistis di sandbox
+- server mock untuk pengujian tanpa memanggil API produksi
+- indikator visual lingkungan sandbox yang sedang aktif
+- pengujian API otomatis dalam CI
+- pengujian kontrak API terhadap konsumen
+- batas laju permintaan global
+- batas laju permintaan per endpoint
+- batas laju permintaan per API key
+- header batas laju pada setiap respons API
+- header Retry-After saat batas laju tercapai
+- tampilan sisa kuota dan waktu reset kuota
+- peringatan saat penggunaan mendekati batas laju
+- batas ukuran payload permintaan yang terdokumentasi
+- batas waktu permintaan yang terdokumentasi
+- batas unggahan berkas yang terdokumentasi
+- katalog kode error API yang dapat dicari
+- format error standar problem+json
+- pesan error yang menyebut penyebab dan cara perbaikan
+- kebijakan versi API yang terdokumentasi
+- pemberitahuan penghentian versi API sebelum tanggal sunset
+- panduan migrasi antar versi API
+- header peringatan deprecation pada respons API
+- catatan perubahan API per rilis
+- idempotensi untuk permintaan yang mengubah data
+- konvensi paginasi yang konsisten
+- konvensi pengurutan dan penyaringan yang konsisten
+- validasi permintaan dengan pesan kesalahan per kolom
+- kebijakan CORS yang terdokumentasi
+- dukungan ETag untuk permintaan bersyarat
+- kompresi respons API
+- ID permintaan pada setiap respons untuk penelusuran
+- otorisasi per objek untuk mencegah BOLA
+- pengujian keamanan API berdasarkan OWASP API Security Top 10
+- autentikasi OAuth 2.0 dengan PKCE untuk aplikasi pihak ketiga
+- cakupan izin OAuth yang granular
+- endpoint batch untuk operasi massal
+- pekerjaan asinkron dengan status yang dapat diperiksa
+- spesifikasi AsyncAPI untuk peristiwa asinkron
+- aliran peristiwa real-time melalui SSE
+- aliran peristiwa real-time melalui WebSocket
+- penyaringan aliran peristiwa berdasarkan jenis peristiwa
+- status kesehatan dan latensi per endpoint
+- halaman status API publik
+- langganan pemberitahuan perubahan status API
+- integrasi model LLM dengan konfigurasi per fitur
+- streaming respons LLM yang dapat dibatalkan pengguna
+- fallback otomatis antar model LLM saat model utama gagal
+- batas biaya token LLM per pengguna
+- eval kualitas keluaran LLM dengan dataset uji
+- guardrail terhadap prompt injection
+- moderasi konten masukan dan keluaran LLM
+- embedding dan pencarian vektor untuk data produk
+- server MCP agar produk dapat dipanggil AI agent
+- umpan balik kualitas jawaban LLM dari pengguna
+- redaksi data pribadi sebelum dikirim ke model LLM
 
 ### Order
 
-1. ** 1. webhook + delivery log + test/replay
-2. error catalog + versioning/deprecation
-3. SDK + Postman + codegen + shareable playground
-4. sandbox/live terpisah + mock server + idempotency
-5. audit + event types + per-endpoint rate limit/status
+1. pembuatan endpoint webhook
+2. tanda tangan HMAC pada setiap pengiriman webhook
+3. log pengiriman webhook dengan isi permintaan dan respons
+4. lingkungan sandbox terpisah dari produksi
+5. katalog kode error API yang dapat dicari
+6. kebijakan versi API yang terdokumentasi
+7. otorisasi per objek untuk mencegah BOLA
+8. idempotensi untuk permintaan yang mengubah data
+9. SDK resmi JavaScript dan TypeScript
+10. server MCP agar produk dapat dipanggil AI agent
 
 ## 06-lintas-potong
 
 Lintas-potong (sering dilupakan)
 
-Item: 190 — Have 5, Missing 184.
+Item: 109 — Have 5, Missing 104.
 
 ### Item
 
-- Design system (token, skala tipe, spacing, motion)
-- color
-- radius
-- shadow
-- components library
-- Storybook
-- Figma
-- icons
-- illustrations
-- empty states (design system)
-- semua state (empty/loading/error/partial)
-- success state
-- disabled state
-- skeleton state
-- a11y (fokus, kontras, keyboard, screen reader)
-- focus visible
-- contrast AAA
-- alt text
-- aria labels
-- reduced motion (a11y)
-- font size
-- color blind safe
-- performa (SSR/ISR/streaming, code splitting, image opt)
-- font opt
-- bundle size budget
-- Lighthouse score
-- Core Web Vitals
-- CDN
-- caching
-- lazy load
-- prefetch
-- service worker
-- SEO (meta, OG, sitemap, robots, structured data)
-- Twitter card
-- sitemap index
-- canonical
-- OG image per halaman
-- sitemap docs/tools
-- hreflang
-- analytics
-- product analytics funnel
-- retention
-- privacy
-- cookieless
-- opt-out
-- docs search analytics
-- error monitoring
-- log monitoring
-- release tracking
-- user feedback on error
-- error ID (monitoring)
-- i18n
-- i18n RTL
-- translation missing fallback
-- language detection
-- date/time/number/currency formatting
-- responsif
-- mobile 360
-- tablet
-- desktop
-- ultrawide
-- touch targets 44px
-- bottom nav
-- keamanan (CSRF, CSP, rate limit, sesi)
-- HSTS
-- X-Frame
-- password hashing
-- session expiry
-- brute force protection
-- secret scanning
-- dependency scanning
-- pen test
-- vulnerability disclosure
-- security headers test
-- backup/restore
-- DB backup
-- restore test
-- PITR
-- export data (GDPR)
-- disaster recovery
-- RTO/RPO
-- multi-region
-- multi-region failover
-- latency by region (infra)
-- PWA/offline docs
-- PWA push notifications
-- help center
-- help search
-- help articles categories
-- feedback helpful/not
-- contact
-- community
-- Terms of Service
-- Privacy Policy
-- Cookie Policy
-- SLA/uptime guarantee
-- Fair Use / Abuse Policy
-- Acceptable Use
-- Security Policy
-- Accessibility Statement document
-- security.txt
-- responsible disclosure
-- bug bounty
-- data retention
-- GDPR data deletion
-- DPA
-- subprocessors
-- compliance SOC2/GDPR/ISO
-- status history 90 hari
-- subscribe status (email/webhook/SMS)
-- incident postmortem
-- maintenance window
-- deprecation notices
-- release notes
-- public roadmap
-- feedback board
-- feature voting
-- comments
-- support SLA (lintas-potong)
-- uptime SLA
-- support live chat
-- support email
-- office hours
-- community forum (support)
-- Discord
-- referral program
-- affiliate
-- credits for referral
-- invite friends
-- enterprise contact sales
-- enterprise custom plan
-- enterprise SSO/SAML
-- enterprise DPA
-- enterprise security review
-- enterprise procurement
-- staging / preview environment
-- feature flags + gradual rollout
-- A/B testing
-- browser support matrix
-- DMCA / takedown policy
-- data region selector (EU/US/Asia)
-- incident communication templates
-- WCAG 2.2 AA certification / VPAT document
-- third-party licenses / open source attribution page
-- age restriction / COPPA / minors policy
-- export control / sanctions compliance
-- data classification (PII / sensitive tagging)
-- load / stress test results public
-- beta program / early access channel + feedback
-- privacy / terms / cookie policy version history
-- consent log (who consented when)
-- invoice language + tax exemption + purchase order / net terms
-- credits expiry + annual prepay discount
-- data anonymization tool
-- community guidelines + moderation policy
-- design token color palette page
-- design token spacing scale page
-- design token typography scale page
-- component button variants
-- component input variants
-- component modal variants
-- Storybook docs per component
-- Figma component library link
-- icon library search
-- illustration library
-- a11y keyboard focus order test
-- a11y screen reader test report
-- a11y color contrast checker tool
-- performance bundle size per page
-- performance image optimization report
-- performance font loading display swap
-- SEO meta title per page
-- SEO meta description per page
-- SEO robots.txt allow / disallow
-- SEO sitemap lastmod dates
-- analytics funnel step drop-off
-- analytics retention cohort table
-- analytics user journey map
-- error monitoring release version tag
-- error monitoring user impact count
-- i18n translation progress per language
-- i18n fallback language selector
-- i18n date format per locale
-- security CSP report-only mode
-- security HSTS preload list
-- security dependency update bot
-- backup restore drill report
-- backup encryption at rest
-- disaster recovery runbook public
-- help center article rating
+- token desain untuk warna dan tipografi dan jarak
+- pustaka komponen antarmuka yang terdokumentasi
+- dokumentasi komponen interaktif untuk setiap komponen
+- pustaka ikon yang konsisten
+- ilustrasi dan keadaan kosong yang dirancang khusus
+- keadaan kosong dan memuat dan error pada setiap tampilan
+- keadaan sukses dan nonaktif yang konsisten pada komponen
+- kerangka skeleton saat konten dimuat
+- mode gelap yang konsisten di seluruh antarmuka
+- tata letak responsif dari layar kecil sampai layar lebar
+- target sentuh minimal 44 piksel pada elemen interaktif
+- kepatuhan aksesibilitas WCAG 2.2 AA sebagai standar minimum
+- peningkatan kontras AAA sebagai opsi di atas standar AA
+- indikator fokus yang terlihat jelas saat navigasi keyboard
+- urutan fokus keyboard yang mengikuti urutan visual
+- navigasi keyboard penuh pada antarmuka utama
+- label aksesibel pada setiap elemen interaktif
+- teks alternatif pada gambar yang bermakna
+- pengumuman perubahan konten untuk pembaca layar
+- dukungan pengurangan gerak sesuai preferensi sistem
+- pengujian aksesibilitas dengan pembaca layar
+- pernyataan aksesibilitas publik
+- antarmuka dalam bahasa Indonesia dan Inggris
+- cadangan bahasa saat terjemahan belum tersedia
+- format tanggal dan angka dan mata uang sesuai locale
+- dukungan tata letak kanan ke kiri
+- zona waktu pengguna pada semua tampilan waktu
+- rendering sisi server untuk halaman publik
+- anggaran ukuran bundle yang dipantau setiap rilis
+- skor performa halaman kunci memenuhi ambang yang ditetapkan
+- Core Web Vitals halaman kunci memenuhi ambang yang ditetapkan
+- optimasi gambar otomatis termasuk format modern
+- pemuatan font tanpa menggeser tata letak
+- pemuatan malas untuk konten di luar layar
+- jaringan pengiriman konten untuk aset statis
+- cache aset statis dengan invalidasi yang benar
+- pemantauan performa pengguna nyata di lapangan
+- judul dan deskripsi meta unik untuk setiap halaman
+- gambar Open Graph untuk setiap halaman publik
+- peta situs XML yang mutakhir
+- berkas robots.txt yang benar
+- URL kanonis pada setiap halaman publik
+- data terstruktur schema.org pada halaman yang relevan
+- tautan hreflang untuk halaman multibahasa
+- pengalihan permanen saat URL berubah
+- kebijakan crawler AI yang dinyatakan eksplisit
+- header keamanan HTTP termasuk CSP dan HSTS
+- perlindungan CSRF pada formulir yang mengubah data
+- penyimpanan kata sandi dengan hashing modern
+- kedaluwarsa sesi dan pencabutan sesi jarak jauh
+- perlindungan terhadap percobaan masuk paksa
+- pemindaian rahasia yang bocor di repositori
+- pemindaian kerentanan dependensi secara berkala
+- pembaruan dependensi keamanan yang cepat
+- daftar bahan perangkat lunak SBOM yang mutakhir
+- pengujian penetrasi berkala
+- kebijakan pengungkapan kerentanan yang bertanggung jawab
+- berkas security.txt yang mutakhir
+- firewall aplikasi web WAF di depan layanan publik
+- mitigasi serangan DDoS
+- rekaman SPF untuk domain pengirim email
+- tanda tangan DKIM pada email keluar
+- kebijakan DMARC untuk domain pengirim email
+- pemantauan deliverability dan reputasi pengirim email
+- kebijakan privasi yang mutakhir
+- syarat layanan yang mutakhir
+- halaman kebijakan cookie
+- kepatuhan UU PDP untuk pemrosesan data pribadi
+- persetujuan pemrosesan data yang tercatat
+- hak subjek data untuk mengakses data pribadinya
+- hak subjek data untuk menghapus data pribadinya
+- kebijakan retensi dan penghapusan data yang dijalankan otomatis
+- klasifikasi data pribadi dan data sensitif
+- anonimisasi data untuk keperluan analitik
+- daftar subprosesor yang memproses data pengguna
+- perjanjian pemrosesan data untuk pelanggan bisnis
+- riwayat versi kebijakan privasi dan syarat layanan
+- pencatatan error aplikasi dengan konteks rilis
+- logging terstruktur yang dapat dicari
+- tracing terdistribusi antar layanan
+- alerting saat error atau latensi melewati ambang
+- SLO yang ditetapkan untuk layanan kunci
+- error budget yang dipantau terhadap SLO
+- ID error yang dapat dikutip pengguna saat melapor
+- laporan postmortem insiden besar
+- jendela pemeliharaan yang diumumkan sebelumnya
+- catatan rilis publik setiap versi
+- backup basis data otomatis berkala
+- uji pemulihan backup secara berkala
+- enkripsi backup saat disimpan
+- pemulihan titik waktu untuk basis data
+- rencana pemulihan bencana yang terdokumentasi
+- target waktu pemulihan dan kehilangan data yang ditetapkan
+- lingkungan staging yang menyerupai produksi
+- feature flag dengan peluncuran bertahap
+- pengujian beban sebelum peluncuran besar
+- pusat bantuan dengan artikel yang dapat dicari
+- dukungan melalui email
+- obrolan dukungan langsung di dalam produk
+- umpan balik kegunaan pada artikel bantuan
+- papan umpan balik dan permintaan fitur publik
+- peta jalan produk publik
+- program beta dengan kanal umpan balik
+- analitik produk tanpa cookie pelacak pihak ketiga
+- corong konversi untuk alur kunci
+- analitik retensi pengguna per kohort
+- eksperimen varian dengan pengukuran yang sah
+- persetujuan analitik yang dapat ditarik pengguna
+- atribusi sumber pendaftaran pengguna
 
 ### Order
 
-1. ** 1. OG/sitemap/robots + structured data + canonical
-2. CSP + keamanan + error monitoring + analytics
-3. i18n + a11y + responsif
-4. legal + SLA + security.txt + status history + postmortem
-5. backup/restore + PWA + help center + roadmap/feedback + referral/enterprise
+1. gambar Open Graph untuk setiap halaman publik
+2. peta situs XML yang mutakhir
+3. header keamanan HTTP termasuk CSP dan HSTS
+4. pencatatan error aplikasi dengan konteks rilis
+5. logging terstruktur yang dapat dicari
+6. alerting saat error atau latensi melewati ambang
+7. backup basis data otomatis berkala
+8. uji pemulihan backup secara berkala
+9. kepatuhan UU PDP untuk pemrosesan data pribadi
+10. pusat bantuan dengan artikel yang dapat dicari
 
 
 ## Audit report format

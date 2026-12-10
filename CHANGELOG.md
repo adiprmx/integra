@@ -4,7 +4,18 @@ Notable changes to this repo. Format follows [Keep a Changelog](https://keepacha
 
 Bahasa Indonesia: [`CHANGELOG.md`](i18n/id/CHANGELOG.md)
 
-## [Unreleased]
+## [2.0.0] — 2026-12-10
+
+### Changed
+
+- **Checklist overhauled: 1006 items deduplicated to 594 unique capabilities** (87 / 89 / 91 / 116 / 102 / 109 per section). The old list counted the same capability twice — once as a parent feature, once as micro-variants appended later — and bundled several features into slash items. Now: one item, one verifiable capability, one section; items rewritten in consistent Indonesian; vague one-word items, locked-in numbers, and third-party brand names removed.
+- **Have/Missing now map exactly per item**: 38 Have, 556 Missing, and Have + Missing = 594. The old group-shorthand status entries (85 validator warnings, 113 items unclassified on export) are gone. The validator now errors — not warns — on any status entry that is not an exact item name, any unclassified item, any item in two sections, and any Order entry that is not Missing.
+- `checklist/*.md` is now generated from `data/checklist.json` by `scripts/build_context.py` as a checkbox list, so JSON and Markdown cannot drift.
+- Gaps closed: headline/value proposition, Google/GitHub/Microsoft sign-in, passkeys, QRIS/virtual account/e-wallet/PPN/e-Faktur billing, WhatsApp OTP, AI/LLM platform items (model fallback, token cost caps, evals, prompt-injection guardrails, MCP), observability (structured logging, tracing, alerting, SLO), SPF/DKIM/DMARC, UU PDP data rights.
+
+### Removed
+
+- 412 duplicate, bundled, micro-variant, misplaced, and unverifiable items (see Changed above). Removing and renaming items is a major release, hence 2.0.0.
 
 ### Added
 
@@ -15,7 +26,7 @@ Bahasa Indonesia: [`CHANGELOG.md`](i18n/id/CHANGELOG.md)
 - `scripts/validate.py` — structure, README number consistency, duplicate items, dead links.
 - `scripts/build_context.py` — regenerates the context file, `--check` mode for CI.
 - `scripts/export.py` — CSV, JSON and Markdown export per section.
-- `tests/test_validate.py` — 10 stdlib unittest cases.
+- `tests/test_validate.py` — 14 stdlib unittest cases.
 - CI workflow `.github/workflows/validate.yml`.
 - `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, `ROADMAP.md`, `CITATION.cff`.
 - Issue forms: bug, new item, correction.
@@ -27,7 +38,7 @@ Bahasa Indonesia: [`CHANGELOG.md`](i18n/id/CHANGELOG.md)
 
 - `README.md` rewritten in English for a global audience, with visual sections and explicit Item / Have / Missing / Order definitions.
 - Banner, flow diagram and status chart redesigned in a typographic style: no gradients, hairlines only, one accent.
-- `scripts/build_context.py` now emits three files (`context/integra-context.md`, `llms-full.txt`, `llms.txt`).
+- `scripts/build_context.py` emits the context files (`context/integra-context.md`, `llms-full.txt`, `llms.txt`) and the six `checklist/*.md` files.
 - `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`, `ROADMAP.md`, `AGENTS.md` now English, with Indonesian mirrors.
 - `docs/how-to-use.md`, `docs/ai-instructions.md`, `docs/glossary.md` translated to English.
 - `docs/about.md` updated: description, topics, audience.

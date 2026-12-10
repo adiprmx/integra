@@ -3,11 +3,11 @@ message: "Kalau memakai Integra sebagai bahan konteks atau acuan audit, sitasi v
 title: "Integra — Product Completeness Checklist"
 abstract: >-
   Konteks proyek dan checklist kelengkapan untuk membangun website dan aplikasi:
-  1006 item dalam 6 bagian (shell global, landing/marketing, onboarding,
+  594 item dalam 6 bagian (shell global, landing/marketing, onboarding,
   dashboard aplikasi, developer-facing, lintas-potong), dengan urutan prioritas
   per bagian. Dirancang agar dibaca AI agent maupun manusia.
-version: "1.0.0"
-date-released: 2026-11-26
+version: "2.0.0"
+date-released: 2026-12-10
 license: MIT
 type: software
 repository-code: "https://github.com/adiprmx/integra"

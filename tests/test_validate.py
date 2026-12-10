@@ -42,27 +42,48 @@ def make_section(items, have=(), missing=(), order=()):
 class TestCheckSection(unittest.TestCase):
     def test_bersih_tanpa_masalah(self):
         report = validate.Report()
-        count = validate.check_section(0, make_section(["header sticky", "nav"]), report)
+        count = validate.check_section(
+            0, make_section(["header sticky", "nav"], have=["nav"], missing=["header sticky"]), report
+        )
         self.assertEqual(count, 2)
         self.assertEqual(report.errors, [])
         self.assertEqual(report.warnings, [])
 
     def test_duplikat_dilaporkan_sekali(self):
         report = validate.Report()
-        validate.check_section(0, make_section(["nav", "nav", "nav"]), report)
-        self.assertEqual(len(report.errors), 1)
-        self.assertIn("duplikat", report.errors[0])
+        validate.check_section(
+            0, make_section(["nav", "nav", "nav"], missing=["nav"]), report
+        )
+        duplicate_errors = [e for e in report.errors if "duplikat" in e]
+        self.assertEqual(len(duplicate_errors), 1)
 
     def test_kunci_hilang_error(self):
         report = validate.Report()
         validate.check_section(0, {"id": "01-x", "title": "X", "items": ["a"]}, report)
         self.assertTrue(any("tidak ada" in e for e in report.errors))
 
-    def test_penanda_tertinggal_jadi_peringatan(self):
+    def test_status_tidak_persis_jadi_error(self):
         report = validate.Report()
-        validate.check_section(0, make_section(["nav", "search"], have=["** nav"]), report)
-        self.assertEqual(report.errors, [])
-        self.assertTrue(any("berawalan" in w for w in report.warnings))
+        validate.check_section(
+            0, make_section(["nav", "search"], have=["** nav"], missing=["search"]), report
+        )
+        self.assertTrue(any("bukan nama item persis" in e for e in report.errors))
+
+    def test_status_harus_membagi_semua_item(self):
+        report = validate.Report()
+        validate.check_section(
+            0, make_section(["nav", "search"], have=["nav"]), report
+        )
+        self.assertTrue(any("belum terklasifikasi" in e for e in report.errors))
+
+    def test_order_hanya_item_missing(self):
+        report = validate.Report()
+        validate.check_section(
+            0,
+            make_section(["nav", "search"], have=["nav"], missing=["search"], order=["nav"]),
+            report,
+        )
+        self.assertTrue(any("order hanya boleh" in e for e in report.errors))
 
 
 class TestDataAsli(unittest.TestCase):
@@ -72,9 +93,9 @@ class TestDataAsli(unittest.TestCase):
     def test_enam_bagian(self):
         self.assertEqual(len(self.data["sections"]), 6)
 
-    def test_total_item_1006(self):
+    def test_total_item_594(self):
         total = sum(len(section["items"]) for section in self.data["sections"])
-        self.assertEqual(total, 1006)
+        self.assertEqual(total, 594)
 
     def test_validator_lulus(self):
         self.assertEqual(validate.main(), 0)
@@ -94,7 +115,7 @@ class TestBuildContext(unittest.TestCase):
         data = json.loads((ROOT / "data" / "checklist.json").read_text(encoding="utf-8"))
         for section in data["sections"]:
             self.assertIn(section["id"], text)
-        self.assertIn("| **Total** | **1006** |", text)
+        self.assertIn("| **Total** | **594** |", text)
 
     def test_llms_txt_ada_dan_menunjuk_file_lengkap(self):
         index = (ROOT / "llms.txt").read_text(encoding="utf-8")
@@ -104,7 +125,7 @@ class TestBuildContext(unittest.TestCase):
     def test_llms_full_versi_inggris(self):
         text = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
         self.assertIn("Usage rules", text)
-        self.assertIn("1006", text)
+        self.assertIn("594", text)
 
 
 if __name__ == "__main__":
