@@ -66,7 +66,11 @@ Aturan, tanpa pengecualian:
    keamanan, keadaan error dan kosong, test untuk alur kritis.
 6. Kerjakan bergelombang dan laporkan sesudah tiap bagian. Jangan
    berhenti di mockup.
-7. Checklist adalah lantai, bukan langit-langit. Ideku tidak ada batasnya:
+7. Infrastruktur diputuskan per lapisan sebelum kode: hosting, database,
+   storage, auth, cache, antrean, email, egress/IP/proxy, observability.
+   Untuk tiap lapisan sebutkan provider, plafon kuota, beban yang
+   diperkirakan, dan jalur cadangannya. Kuota diukur sebelum beban ditaruh.
+8. Checklist adalah lantai, bukan langit-langit. Ideku tidak ada batasnya:
    ciptakan fitur khas produk ini yang memang pantas ada, usulkan sebagai
    tambahan, dan bangun yang membuatnya tidak tertukar dengan produk lain.
 ```
@@ -237,7 +241,7 @@ data/        checklist.json (sumber kebenaran: 594 item, status, urutan), schema
 checklist/   enam bagian sebagai daftar centang, hasil generate dari JSON
 context/     integra-context.md — seluruh checklist dalam satu file siap tempel
 llms.txt     indeks untuk apa pun yang fetch URL; llms-full.txt konteks lengkapnya
-docs/        cara audit, glosarium, aturan agent, template prompt, assets/
+docs/        cara audit, glosarium, aturan agent, template prompt, stack, assets/
 scripts/     audit.py, validate.py, build_context.py, export.py — standard library saja
 tests/       16 test unittest
 i18n/id/     cermin bahasa Indonesia setiap dokumen

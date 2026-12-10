@@ -142,7 +142,11 @@ Aturan, tanpa pengecualian:
    keamanan, keadaan error dan kosong, test untuk alur kritis.
 6. Kerjakan bergelombang dan laporkan sesudah tiap bagian. Jangan
    berhenti di mockup.
-7. Checklist adalah lantai, bukan langit-langit. Ideku tidak ada batasnya:
+7. Infrastruktur diputuskan per lapisan sebelum kode: hosting, database,
+   storage, auth, cache, antrean, email, egress/IP/proxy, observability.
+   Untuk tiap lapisan sebutkan provider, plafon kuota, beban yang
+   diperkirakan, dan jalur cadangannya. Kuota diukur sebelum beban ditaruh.
+8. Checklist adalah lantai, bukan langit-langit. Ideku tidak ada batasnya:
    ciptakan fitur khas produk ini yang memang pantas ada, usulkan sebagai
    tambahan, dan bangun yang membuatnya tidak tertukar dengan produk lain.
 ```

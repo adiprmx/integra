@@ -140,7 +140,11 @@ Rules, no exceptions:
 5. Ship quality from the start: responsive, accessible, fast, secure
    headers, error and empty states, tests for the critical flows.
 6. Work in waves and report after each section. Do not stop at a mockup.
-7. The checklist is the floor, never the ceiling. My idea has no limits:
+7. Infrastructure is decided per layer before code: hosting, database,
+   storage, auth, cache, queue, email, egress/IP/proxy, observability.
+   For each layer state provider, quota ceiling, expected load, and the
+   backup lane. Quota is measured before load is placed.
+8. The checklist is the floor, never the ceiling. My idea has no limits:
    invent the product-specific features it deserves, propose them as
    additions, and build the ones that make it unmistakably mine.
 ```
