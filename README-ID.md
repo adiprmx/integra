@@ -44,7 +44,7 @@ tempel ke ChatGPT, Claude, Gemini, AI apa pun yang bisa fetch URL, kirim.
 Bilang saja seperti bilang ke manusia. Prompt-nya yang mengerjakan sisanya:
 
 ```text
-Buatkan gua website full-stack modern untuk sekolah.
+Buatkan gua website full-stack modern untuk <apa pun yang bisa kamu bayangkan>.
 
 Baca konteks proyek ini dulu dan jadikan kontrak pembangunannya:
 https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
@@ -66,10 +66,16 @@ Aturan, tanpa pengecualian:
    keamanan, keadaan error dan kosong, test untuk alur kritis.
 6. Kerjakan bergelombang dan laporkan sesudah tiap bagian. Jangan
    berhenti di mockup.
+7. Checklist adalah lantai, bukan langit-langit. Ideku tidak ada batasnya:
+   ciptakan fitur khas produk ini yang memang pantas ada, usulkan sebagai
+   tambahan, dan bangun yang membuatnya tidak tertukar dengan produk lain.
 ```
 
-Ganti satu kata benda, jadi produk lain: *sekolah*, *toko online*,
-*platform undangan digital*, *klinik*, *SaaS invoice*.
+Sekolah cuma contoh. Marketplace lapak pasar malam, klub teleskop, arsip
+keluarga, sesuatu yang belum ada namanya — kalimatnya milikmu, aturannya
+berlaku untuk semuanya.
+
+Itu cuma contoh — ide tidak ada batasnya, dan prompt-nya bilang begitu ke agent.
 Kalimat siap pakai lainnya: [`docs/prompt-templates.md`](i18n/id/docs/prompt-templates.md).
 
 ### 🌱 Baru memulai proyek

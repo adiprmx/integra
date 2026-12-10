@@ -42,7 +42,7 @@ ChatGPT, Claude, Gemini, any AI that can fetch a URL, and send.
 Say it like you would say it to a person. The prompt does the rest:
 
 ```text
-Build me a modern full-stack website for a school.
+Build me a modern full-stack website for <anything you can imagine>.
 
 Read this project context first and follow it as your build contract:
 https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
@@ -62,10 +62,16 @@ Rules, no exceptions:
 5. Ship quality from the start: responsive, accessible, fast, secure
    headers, error and empty states, tests for the critical flows.
 6. Work in waves and report after each section. Do not stop at a mockup.
+7. The checklist is the floor, never the ceiling. My idea has no limits:
+   invent the product-specific features it deserves, propose them as
+   additions, and build the ones that make it unmistakably mine.
 ```
 
-Swap one noun and it is another product: *a school*, *an online shop*,
-*a wedding invitation platform*, *a clinic*, *a SaaS for invoices*.
+A school is only an example. A marketplace for night-market stalls, a
+telescope club, a family archive, something nobody has named yet — the
+sentence is yours, the rules hold for all of them.
+
+Examples only — ideas are unlimited, and the prompt says so to the agent.
 More ready-made sentences: [`docs/prompt-templates.md`](docs/prompt-templates.md).
 
 ### 🌱 Starting a new project

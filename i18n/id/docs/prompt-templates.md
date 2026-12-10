@@ -142,6 +142,9 @@ Aturan, tanpa pengecualian:
    keamanan, keadaan error dan kosong, test untuk alur kritis.
 6. Kerjakan bergelombang dan laporkan sesudah tiap bagian. Jangan
    berhenti di mockup.
+7. Checklist adalah lantai, bukan langit-langit. Ideku tidak ada batasnya:
+   ciptakan fitur khas produk ini yang memang pantas ada, usulkan sebagai
+   tambahan, dan bangun yang membuatnya tidak tertukar dengan produk lain.
 ```
 
 Baris pertama siap pakai, aturan yang sama sesudahnya:
