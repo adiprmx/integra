@@ -1,5 +1,9 @@
 # Integra
 
+[![validate](https://github.com/adiprmx/integra/actions/workflows/validate.yml/badge.svg)](https://github.com/adiprmx/integra/actions/workflows/validate.yml)
+[![release](https://img.shields.io/github/v/release/adiprmx/integra)](https://github.com/adiprmx/integra/releases)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Checklist 594 item produk dalam enam bagian, plus konteks yang dibutuhkan AI untuk tahu mana yang masih kurang.
 
 <img src="docs/assets/status.svg" alt="Have per bagian: 6,9%, 8,1%, 0,6%, 2,4%, 3,0%, 2,6%, total 6,4%" width="100%">
@@ -38,13 +42,19 @@ Laporkan per bagian: Have, Missing, Order.
 ## Isinya
 
 ```text
-checklist/   enam bagian, 594 item, Markdown
-data/        checklist.json (sumber kebenaran), schema.json
-context/     integra-context.md, hasil generate dari JSON
-docs/        panduan audit, glosarium, aturan agent, template prompt
-i18n/        versi Indonesia setiap dokumen
+data/        checklist.json (sumber kebenaran: 594 item, status, urutan), schema.json
+checklist/   enam bagian sebagai daftar centang, hasil generate dari JSON
+context/     integra-context.md — seluruh checklist dalam satu file siap tempel
+llms.txt     indeks untuk apa pun yang fetch URL; llms-full.txt konteks lengkapnya
+docs/        cara audit, glosarium, aturan agent, template prompt, assets/
 scripts/     validate.py, build_context.py, export.py — standard library saja
-tests/       12 test unittest
+tests/       14 test unittest
+i18n/id/     cermin bahasa Indonesia setiap dokumen
+AGENTS.md    aturan kerja yang dibaca AI agent pertama kali (CLAUDE.md, GEMINI.md,
+             .cursorrules, .windsurfrules, pintu Copilot dan Aider menunjuk ke sini)
+README.md    README bahasa Inggris; CHANGELOG / ROADMAP / CONTRIBUTING /
+             SECURITY / SUPPORT / CODE_OF_CONDUCT di root, seperti biasa
+.github/     workflow CI, form issue, template pull request, Dependabot
 ```
 
 | No | Bagian | Item | Have | Missing |
@@ -65,7 +75,7 @@ Tiga kata, dan sisanya mengikuti:
 
 **Have** berarti item ada di produk berjalan dan berfungsi saat dipakai. **Missing** berarti tidak ada, setengah jadi, atau rusak saat diklik. **Order** adalah peringkat item Missing di dalam satu bagian, nomor 1 paling awal.
 
-Item baru dihitung Have setelah kamu memakainya, bukan saat muncul di file desain atau checklist tool lain. Karena itu angkanya 35, bukan 600.
+Item baru dihitung Have setelah kamu memakainya, bukan saat muncul di file desain atau checklist tool lain. Karena itu angkanya 38, bukan 594.
 
 Skor bagian = Have dibagi jumlah item bagian itu. Baca enam skornya, bukan total — shell rapi dengan onboarding rusak tetap kehilangan setiap pengguna di langkah daftar.
 
@@ -74,7 +84,7 @@ Skor bagian = Have dibagi jumlah item bagian itu. Baca enam skornya, bukan total
 ```bash
 python3 scripts/validate.py                 # data, angka README, tautan, pasangan bahasa, file pintu masuk
 python3 scripts/build_context.py --check    # file konteks cocok dengan JSON
-python3 -m unittest discover -s tests -v    # 12 test
+python3 -m unittest discover -s tests -v    # 14 test
 ```
 
 Tanpa dependency, tanpa build step. Python 3 standard library.
@@ -88,7 +98,7 @@ git clone https://github.com/adiprmx/integra && cd integra
 python3 scripts/validate.py
 ```
 
-Satu pull request, satu topik. Mengubah `data/checklist.json` wajib disertai perubahan Markdown pasangannya di PR yang sama. [`CONTRIBUTING.md`](CONTRIBUTING.md) memuat aturan item, format commit, dan hal yang ditolak validator.
+Satu pull request, satu topik. Mengubah `data/checklist.json` wajib disertai `python3 scripts/build_context.py` supaya Markdown dan file konteks hasil generate cocok. [`CONTRIBUTING.md`](CONTRIBUTING.md) memuat aturan item, format commit, dan hal yang ditolak validator.
 
 Review butuh beberapa hari; repo dirawat satu orang.
 

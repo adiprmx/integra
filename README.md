@@ -1,5 +1,9 @@
 # Integra
 
+[![validate](https://github.com/adiprmx/integra/actions/workflows/validate.yml/badge.svg)](https://github.com/adiprmx/integra/actions/workflows/validate.yml)
+[![release](https://img.shields.io/github/v/release/adiprmx/integra)](https://github.com/adiprmx/integra/releases)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A checklist of 594 product items in six sections, plus the context an AI needs to know which ones are still missing.
 
 <img src="docs/assets/status.svg" alt="Have per section: 6.9%, 15.7%, 2.2%, 5.2%, 4.9%, 4.6%, overall 6.4%" width="100%">
@@ -38,13 +42,19 @@ Report per section: Have, Missing, Order.
 ## What is inside
 
 ```text
-checklist/   six sections, 594 items, Markdown
-data/        checklist.json (source of truth), schema.json
-context/     integra-context.md, generated from the JSON
-docs/        audit guide, glossary, agent rules, prompt templates
-i18n/id/     Indonesian version of every document
+data/        checklist.json (source of truth: 594 items, status, order), schema.json
+checklist/   the six sections as checkbox lists, generated from the JSON
+context/     integra-context.md — the whole checklist as one paste-ready file
+llms.txt     index for anything that fetches URLs; llms-full.txt is the full context
+docs/        how to audit, glossary, agent rules, prompt templates, assets/
 scripts/     validate.py, build_context.py, export.py — standard library only
 tests/       14 unittest cases
+i18n/id/     Indonesian mirror of every document
+AGENTS.md    working rules every AI agent reads first (CLAUDE.md, GEMINI.md,
+             .cursorrules, .windsurfrules, Copilot and Aider entry files point here)
+README-ID.md Indonesian README; CHANGELOG / ROADMAP / CONTRIBUTING /
+             SECURITY / SUPPORT / CODE_OF_CONDUCT at the root, as usual
+.github/     CI workflow, issue forms, pull request template, Dependabot
 ```
 
 | # | Section | Items | Have | Missing |
@@ -65,7 +75,7 @@ Three words, and the rest of the repo follows from them:
 
 **Have** means the item exists in the running product and works when used. **Missing** means it is absent, half-built, or broken on click. **Order** is the ranking of Missing items inside a section, number 1 first.
 
-An item is only Have when you have used it, not when it appears in a design file or a checklist in some other tool. That is why the number is 35 and not 600.
+An item is only Have when you have used it, not when it appears in a design file or a checklist in some other tool. That is why the number is 38 and not 594.
 
 Score a section as Have divided by its items. Read the six scores, not the total — a polished shell with broken onboarding still loses every user at signup.
 
@@ -88,7 +98,7 @@ git clone https://github.com/adiprmx/integra && cd integra
 python3 scripts/validate.py
 ```
 
-One pull request, one topic. Change `data/checklist.json` and you must change the matching Markdown in the same PR. [`CONTRIBUTING.md`](CONTRIBUTING.md) has the item rules, commit format, and what the validator rejects.
+One pull request, one topic. Change `data/checklist.json`, then run `python3 scripts/build_context.py` so the generated Markdown and context files match. [`CONTRIBUTING.md`](CONTRIBUTING.md) has the item rules, commit format, and what the validator rejects.
 
 Review takes a few days; the repo is maintained by one person.
 
