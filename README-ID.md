@@ -34,6 +34,28 @@ enam bagiannya, dan 594 item berstatus yang bisa langsung dikerjakan agent.
 > **Missing** — tanpa pengecualian, tanpa pembulatan ke atas. Karena itu
 > angkanya **38**, bukan 594.
 
+## Copy. Paste. Beres.
+
+Tanpa install. Tanpa clone. Tempel ini ke ChatGPT, Claude, Gemini — AI apa
+pun yang bisa fetch URL — isi dua kosongannya, kirim:
+
+```text
+Kamu sedang membangun <nama produk>: <satu kalimat tentang produknya>.
+
+Baca konteks proyek ini dulu:
+https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
+
+Lalu audit produkku terhadap checklist-nya, satu bagian sekali jalan,
+mulai dari bagian yang paling penting untuk produkku. Untuk tiap bagian
+laporkan persis: Have (hanya dengan bukti), Missing, dan Order — item
+Missing diurutkan menurut dampak ke pengguna, nomor 1 paling awal.
+Jangan mengarang item checklist. Sesudah audit, bangun Order nomor 1
+dan kasih tahu cara membuktikan dia berfungsi. Lalu berhenti dan tunggu aku.
+```
+
+Itu seluruh produknya. Semua di bawah ini untuk yang mau mesinnya: file
+status sendiri, prompt per bagian, ekspor.
+
 ## Cara kerjanya
 
 ```mermaid

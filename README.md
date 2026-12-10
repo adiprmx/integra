@@ -32,6 +32,28 @@ sections are, and 594 items with a status an agent can act on.
 > **Have** means proven in the running product. Unproven means **Missing** —
 > no exceptions, no rounding up. That is why the number is **38**, not 594.
 
+## Copy. Paste. Done.
+
+No install. No clone. Paste this into ChatGPT, Claude, Gemini — any AI that
+can fetch a URL — fill the two blanks, send:
+
+```text
+You are building <product name>: <one sentence on what it is>.
+
+Read this project context first:
+https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
+
+Then audit my product against the checklist, one section at a time,
+starting with the section that matters most for my product. For each
+section report exactly: Have (only with proof), Missing, and Order —
+the Missing items ranked by user impact, number 1 first. Never invent
+checklist items. After the audit, build Order number 1 and tell me how
+to prove it works. Then stop and wait for me.
+```
+
+That is the whole product. Everything below is for people who want the
+machinery: their own status file, per-section prompts, exports.
+
 ## How it works
 
 ```mermaid
