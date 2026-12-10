@@ -34,6 +34,26 @@ enam bagiannya, dan 594 item berstatus yang bisa langsung dikerjakan agent.
 > **Missing** — tanpa pengecualian, tanpa pembulatan ke atas. Karena itu
 > angkanya **38**, bukan 594.
 
+## Dua separuh, satu produk — baca ini dulu
+
+Kamu tidak perlu mencari apa pun. Integra adalah **dua separuh yang tersambung**:
+
+| | **Integra** (repo ini) | **fullstack-needs** (riset di belakangnya) |
+|---|---|---|
+| Menjawab | **Apa** yang harus ada di produknya | **Di mana** tiap lapisan tinggal |
+| Isinya | 594 item, enam bagian, Have/Missing/Order | 160 kebutuhan infrastruktur, 1.000 entri provider dengan free tier dan vonisnya |
+| Mencakup | shell, landing, onboarding, dashboard, developer, lintas-potong | hosting, database, storage, KV/cache, auth, antrean, email, pembayaran, AI, **egress/IP/proxy**, DNS, observability |
+| Kamu pakai untuk | tahu apa yang kurang dan apa yang dibangun dulu | tahu ditaruh di mana, plafon kuotanya, dan jalur cadangannya |
+
+Versi ringkas separuh kedua ada di [`docs/stack.md`](i18n/id/docs/stack.md)
+— lapisan demi lapisan, diputuskan sebelum kode, kuota diukur sebelum beban
+ditaruh. Perburuan lengkapnya:
+[github.com/adiprmx/fullstack-needs](https://github.com/adiprmx/fullstack-needs).
+
+> [!NOTE]
+> Satu kalimat darimu → checklist menentukan kelengkapan produknya → peta
+> stack menentukan rumah tiap lapisannya → dibangun bergelombang, anti-gimmick.
+
 ## Copy. Paste. Beres.
 
 Tanpa install. Tanpa clone. Dua prompt — pilih punyamu, isi kosongannya,

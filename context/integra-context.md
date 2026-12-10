@@ -19,6 +19,22 @@ dibangun, untuk siapa, dan apa yang masih kurang.
 6. Skor dihitung per bagian: jumlah Punya dibagi jumlah item bagian itu.
    Jangan menggabungkan skor semua bagian menjadi satu angka.
 
+## Infrastruktur — tiap lapisan tinggal di mana
+
+Integra adalah dua separuh yang tersambung: checklist ini (apa yang harus
+ada) dan riset fullstack-needs (di mana tiap lapisan tinggal: 160 kebutuhan
+infrastruktur, 1.000 entri provider). Peta ringkasnya: docs/stack.md di repo
+ini. Perburuan lengkapnya: https://github.com/adiprmx/fullstack-needs
+
+Sebelum menulis kode, sebutkan stack sebagai tabel, satu baris per lapisan
+yang dibutuhkan produk: hosting frontend/CDN, edge compute, runtime backend,
+database, KV/cache, object storage, auth, realtime, antrean/cron, email,
+pembayaran, pencarian, AI/LLM, egress/IP/proxy, DNS, observability, analitik.
+Tiap baris: provider, plafon kuota, beban yang diperkirakan, jalur cadangan.
+Aturan: kuota diukur sebelum beban ditaruh; tiap jalur kritis punya jalur
+cadangan sejak hari pertama (combo/mix/rotate); jangan las mesin ke satu
+host; free-forever mengalahkan free-trial; diagnosis dari kode error resmi.
+
 ## Ringkasan
 
 | Section | Item | Punya | Belum |

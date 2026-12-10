@@ -32,6 +32,25 @@ sections are, and 594 items with a status an agent can act on.
 > **Have** means proven in the running product. Unproven means **Missing** —
 > no exceptions, no rounding up. That is why the number is **38**, not 594.
 
+## Two halves, one product — read this first
+
+You do not need to hunt for anything. Integra is **two connected halves**:
+
+| | **Integra** (this repo) | **fullstack-needs** (the research behind it) |
+|---|---|---|
+| Answers | **What** must exist in the product | **Where** every layer lives |
+| Contains | 594 items, six sections, Have/Missing/Order | 160 infrastructure needs, 1,000 provider entries with free tiers and verdicts |
+| Covers | shell, landing, onboarding, dashboard, developer, cross-cutting | hosting, database, storage, KV/cache, auth, queue, email, payments, AI, **egress/IP/proxy**, DNS, observability |
+| You use it to | know what is missing and what to build first | know where to put it, its quota ceiling, and its backup lane |
+
+The short version of the second half lives in [`docs/stack.md`](docs/stack.md)
+— layer by layer, decided before code, quota measured before load is placed.
+The full hunt: [github.com/adiprmx/fullstack-needs](https://github.com/adiprmx/fullstack-needs).
+
+> [!NOTE]
+> One sentence from you → the checklist decides the product's completeness →
+> the stack map decides every layer's home → built in waves, anti-gimmick.
+
 ## Copy. Paste. Done.
 
 No install. No clone. Two prompts — pick yours, fill the blanks, paste into

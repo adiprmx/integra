@@ -49,6 +49,40 @@ RULES_EN = """## Usage rules
 6. Score a section as Have divided by its item count. Never sum section scores into one number.
 """
 
+STACK_EN = """## Infrastructure — where every layer lives
+
+Integra is two connected halves: this checklist (what must exist) and the
+fullstack-needs research (where every layer lives: 160 infrastructure needs,
+1,000 provider entries). Short map: docs/stack.md in this repo. Full hunt:
+https://github.com/adiprmx/fullstack-needs
+
+Before writing code, state the stack as a table, one row per layer the
+product needs: frontend hosting/CDN, edge compute, backend runtime,
+database, KV/cache, object storage, auth, realtime, queue/cron, email,
+payments, search, AI/LLM, egress/IP/proxy, DNS, observability, analytics.
+Each row: provider, quota ceiling, expected load, backup lane.
+Rules: quota is measured before load is placed; every critical lane has a
+backup lane from day one (combo/mix/rotate); never weld the engine to one
+host; free-forever beats free-trial; diagnosis from the official error code.
+"""
+
+STACK_ID = """## Infrastruktur — tiap lapisan tinggal di mana
+
+Integra adalah dua separuh yang tersambung: checklist ini (apa yang harus
+ada) dan riset fullstack-needs (di mana tiap lapisan tinggal: 160 kebutuhan
+infrastruktur, 1.000 entri provider). Peta ringkasnya: docs/stack.md di repo
+ini. Perburuan lengkapnya: https://github.com/adiprmx/fullstack-needs
+
+Sebelum menulis kode, sebutkan stack sebagai tabel, satu baris per lapisan
+yang dibutuhkan produk: hosting frontend/CDN, edge compute, runtime backend,
+database, KV/cache, object storage, auth, realtime, antrean/cron, email,
+pembayaran, pencarian, AI/LLM, egress/IP/proxy, DNS, observability, analitik.
+Tiap baris: provider, plafon kuota, beban yang diperkirakan, jalur cadangan.
+Aturan: kuota diukur sebelum beban ditaruh; tiap jalur kritis punya jalur
+cadangan sejak hari pertama (combo/mix/rotate); jangan las mesin ke satu
+host; free-forever mengalahkan free-trial; diagnosis dari kode error resmi.
+"""
+
 FOOTER_ID = """
 ## Format laporan audit
 
@@ -116,7 +150,7 @@ Konteks proyek dan checklist kelengkapan untuk membangun website dan aplikasi.
 Dibuat supaya AI agent dan manusia memakai pemahaman yang sama tentang apa yang
 dibangun, untuk siapa, dan apa yang masih kurang.
 """
-        rules, footer = RULES_ID, FOOTER_ID
+        rules, footer = RULES_ID + "\n" + STACK_ID, FOOTER_ID
         summary = summary_table(sections, ("Item", "Punya", "Belum"), "## Ringkasan")
         have_label, missing_label = "Punya", "Belum"
         item_word, order_title = "Item", "Urutan pengerjaan"
@@ -132,7 +166,7 @@ Project context and a product completeness checklist for building websites and a
 It exists so that AI agents and humans share one understanding of what is being
 built, for whom, and what is still missing.
 """
-        rules, footer = RULES_EN, FOOTER_EN
+        rules, footer = RULES_EN + "\n" + STACK_EN, FOOTER_EN
         summary = summary_table(sections, ("Items", "Have", "Missing"), "## Summary")
         have_label, missing_label = "Have", "Missing"
         item_word, order_title = "Item", "Order"

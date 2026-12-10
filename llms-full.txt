@@ -18,6 +18,22 @@ built, for whom, and what is still missing.
 5. Always cite the section number (01-06) when referencing an item.
 6. Score a section as Have divided by its item count. Never sum section scores into one number.
 
+## Infrastructure — where every layer lives
+
+Integra is two connected halves: this checklist (what must exist) and the
+fullstack-needs research (where every layer lives: 160 infrastructure needs,
+1,000 provider entries). Short map: docs/stack.md in this repo. Full hunt:
+https://github.com/adiprmx/fullstack-needs
+
+Before writing code, state the stack as a table, one row per layer the
+product needs: frontend hosting/CDN, edge compute, backend runtime,
+database, KV/cache, object storage, auth, realtime, queue/cron, email,
+payments, search, AI/LLM, egress/IP/proxy, DNS, observability, analytics.
+Each row: provider, quota ceiling, expected load, backup lane.
+Rules: quota is measured before load is placed; every critical lane has a
+backup lane from day one (combo/mix/rotate); never weld the engine to one
+host; free-forever beats free-trial; diagnosis from the official error code.
+
 ## Summary
 
 | Section | Items | Have | Missing |
