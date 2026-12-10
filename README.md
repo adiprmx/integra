@@ -34,8 +34,28 @@ sections are, and 594 items with a status an agent can act on.
 
 ## Copy. Paste. Done.
 
-No install. No clone. Paste this into ChatGPT, Claude, Gemini — any AI that
-can fetch a URL — fill the two blanks, send:
+No install. No clone. Two prompts — pick yours, fill the blanks, paste into
+ChatGPT, Claude, Gemini, any AI that can fetch a URL, and send.
+
+### 🌱 Starting a new project
+
+```text
+I am starting a new product: <name> — <one sentence on what it is>.
+Target user: <who>.
+
+Read this project context first:
+https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
+
+Plan the build from the checklist: tell me which sections we build in
+which order, and why. Then start with section 01 (shell global) and
+02 (landing): build the Missing items in Order, number 1 first, one
+item at a time. After each item, tell me how to prove it works and
+mark it Have only once proven. Never invent checklist items — if my
+idea needs something outside the checklist, say so and propose it.
+Stop after each section and wait for me.
+```
+
+### 🏗️ Already have a project
 
 ```text
 You are building <product name>: <one sentence on what it is>.

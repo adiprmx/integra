@@ -36,8 +36,28 @@ enam bagiannya, dan 594 item berstatus yang bisa langsung dikerjakan agent.
 
 ## Copy. Paste. Beres.
 
-Tanpa install. Tanpa clone. Tempel ini ke ChatGPT, Claude, Gemini — AI apa
-pun yang bisa fetch URL — isi dua kosongannya, kirim:
+Tanpa install. Tanpa clone. Dua prompt — pilih punyamu, isi kosongannya,
+tempel ke ChatGPT, Claude, Gemini, AI apa pun yang bisa fetch URL, kirim.
+
+### 🌱 Baru memulai proyek
+
+```text
+Aku baru memulai produk baru: <nama> — <satu kalimat tentang produknya>.
+Pengguna sasaran: <siapa>.
+
+Baca konteks proyek ini dulu:
+https://raw.githubusercontent.com/adiprmx/integra/main/llms-full.txt
+
+Rencanakan pembangunannya dari checklist: kasih tahu bagian mana dibangun
+dengan urutan apa, dan kenapa. Lalu mulai dari bagian 01 (shell global)
+dan 02 (landing): bangun item Missing menurut Order, nomor 1 dulu, satu
+item sekali jalan. Sesudah tiap item, kasih tahu cara membuktikan dia
+berfungsi dan tandai Have hanya sesudah terbukti. Jangan mengarang item
+checklist — kalau ideku butuh sesuatu di luar checklist, bilang dan
+usulkan. Berhenti sesudah tiap bagian dan tunggu aku.
+```
+
+### 🏗️ Sudah punya proyek
 
 ```text
 Kamu sedang membangun <nama produk>: <satu kalimat tentang produknya>.
