@@ -8,7 +8,7 @@ English: [`CHANGELOG.md`](../../CHANGELOG.md)
 
 ### Ditambah
 
-- **196 item baru: 594 → 790** (117 / 119 / 126 / 151 / 134 / 143). Gelombang perluasan menutup lubang terukur: offline/PWA, aksesibilitas dalam, RTL, pertumbuhan referral dan afiliasi, komunitas, gamifikasi dan loyalitas, kalender, asisten dalam aplikasi, multi-tenant, kolaborasi real-time, SLA, kupon dan komisi, log audit, backup lintas wilayah, egress terkelola, tiket dukungan. Item baru mulai sebagai Missing; 38 Have terbukti tidak berubah.
+- **195 item baru: 594 → 789** (117 / 119 / 126 / 151 / 133 / 143). Gelombang perluasan menutup lubang terukur: offline/PWA, aksesibilitas dalam, RTL, pertumbuhan referral dan afiliasi, komunitas, gamifikasi dan loyalitas, kalender, asisten dalam aplikasi, multi-tenant, kolaborasi real-time, SLA, kupon dan komisi, log audit, backup lintas wilayah, egress terkelola, tiket dukungan. Item baru mulai sebagai Missing; 38 Have terbukti tidak berubah.
 
 ## [Unreleased]
 

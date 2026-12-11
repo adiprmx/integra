@@ -93,9 +93,9 @@ class TestDataAsli(unittest.TestCase):
     def test_enam_bagian(self):
         self.assertEqual(len(self.data["sections"]), 6)
 
-    def test_total_item_790(self):
+    def test_total_item_789(self):
         total = sum(len(section["items"]) for section in self.data["sections"])
-        self.assertEqual(total, 790)
+        self.assertEqual(total, 789)
 
     def test_validator_lulus(self):
         self.assertEqual(validate.main(), 0)
@@ -115,7 +115,7 @@ class TestBuildContext(unittest.TestCase):
         data = json.loads((ROOT / "data" / "checklist.json").read_text(encoding="utf-8"))
         for section in data["sections"]:
             self.assertIn(section["id"], text)
-        self.assertIn("| **Total** | **790** |", text)
+        self.assertIn("| **Total** | **789** |", text)
 
     def test_llms_txt_ada_dan_menunjuk_file_lengkap(self):
         index = (ROOT / "llms.txt").read_text(encoding="utf-8")
@@ -125,7 +125,7 @@ class TestBuildContext(unittest.TestCase):
     def test_llms_full_versi_inggris(self):
         text = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
         self.assertIn("Usage rules", text)
-        self.assertIn("790", text)
+        self.assertIn("789", text)
 
 
 if __name__ == "__main__":

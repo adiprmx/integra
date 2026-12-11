@@ -127,7 +127,7 @@ def main() -> int:
     data = load()
     if args.reset:
         if not args.yes:
-            answer = input("Kosongkan status 790 item? [y/N] ").strip().lower()
+            answer = input("Kosongkan status 789 item? [y/N] ").strip().lower()
             if answer not in ("y", "ya", "yes"):
                 print("dibatalkan")
                 return 1
@@ -136,7 +136,7 @@ def main() -> int:
         save(data)
         update_readmes(data)
         rebuild()
-        print("Status dikosongkan: 0 Have, 790 Missing. "
+        print("Status dikosongkan: 0 Have, 789 Missing. "
               "Berikutnya: python3 scripts/audit.py --section 01")
         return 0
 

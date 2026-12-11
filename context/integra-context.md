@@ -43,9 +43,9 @@ host; free-forever mengalahkan free-trial; diagnosis dari kode error resmi.
 | 02-landing-marketing | 119 | 14 | 105 |
 | 03-onboarding | 126 | 2 | 124 |
 | 04-dashboard-aplikasi | 151 | 6 | 145 |
-| 05-developer-facing | 134 | 5 | 129 |
+| 05-developer-facing | 133 | 5 | 128 |
 | 06-lintas-potong | 143 | 5 | 138 |
-| **Total** | **790** | **38** | **752** |
+| **Total** | **789** | **38** | **751** |
 
 ## Contents
 
@@ -654,7 +654,7 @@ Item: 151 — Punya 6, Belum 145.
 
 Developer-facing
 
-Item: 134 — Punya 5, Belum 129.
+Item: 133 — Punya 5, Belum 128.
 
 ### Item
 
@@ -776,7 +776,6 @@ Item: 134 — Punya 5, Belum 129.
 - API untuk mengelola anggota dan peran dalam workspace
 - API untuk membaca log audit workspace
 - token akses berumur pendek untuk integrasi server ke server
-- daftar aplikasi pihak ketiga yang terhubung ke akun
 - pencabutan akses aplikasi pihak ketiga dari akun
 - kuota penggunaan API per paket langganan
 - peringatan kuota API melalui webhook dan email

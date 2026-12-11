@@ -2,7 +2,7 @@
 
 English: [`docs/how-to-use.md`](../../../docs/how-to-use.md)
 
-Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang dikerjakan lebih dulu. **790 item** dalam **enam bagian**:
+Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang dikerjakan lebih dulu. **789 item** dalam **enam bagian**:
 
 | No | Bagian |
 |---|---|
@@ -13,7 +13,7 @@ Checklist ini mengaudit satu produk: apa yang ada, apa yang belum, dan apa yang 
 | 05 | Developer-facing |
 | 06 | Lintas-potong |
 
-Status repo saat ini: **38 Have, 752 Missing**.
+Status repo saat ini: **38 Have, 751 Missing**.
 
 <img src="assets/alur.svg" alt="Send the context, pick one section, work the order" width="100%">
 
@@ -32,7 +32,7 @@ Satu item satu status. Jangan menandai Have tanpa memeriksa produknya langsung.
 Status di repo ini milik satu produk. Reset, lalu audit produkmu per bagian:
 
 ```bash
-python3 scripts/audit.py --reset        # 0 Have, 790 Missing
+python3 scripts/audit.py --reset        # 0 Have, 789 Missing
 python3 scripts/audit.py --section 03   # y/n per item; ragu berarti Missing
 python3 scripts/validate.py             # semuanya tetap konsisten
 ```

@@ -6,8 +6,8 @@ Arah: menjadi file konteks yang dibaca AI sebelum membangun produk web. Checklis
 
 ## Sekarang — v2
 
-- [x] 790 item di enam bagian, konsisten antara JSON dan Markdown
-- [x] Rombak v2: 1006 item dideduplikasi jadi 790 kemampuan unik, satu item satu bagian, Have/Missing terpetakan persis per item (validator error bila tidak cocok), item AI/LLM dan konteks Indonesia ditambahkan
+- [x] 789 item di enam bagian, konsisten antara JSON dan Markdown
+- [x] Rombak v2: 1006 item dideduplikasi jadi 789 kemampuan unik, satu item satu bagian, Have/Missing terpetakan persis per item (validator error bila tidak cocok), item AI/LLM dan konteks Indonesia ditambahkan
 - [x] `AGENTS.md` sebagai aturan kerja AI agent
 - [x] `context/integra-context.md` sebagai satu file konteks siap tempel
 - [x] Validator otomatis di CI

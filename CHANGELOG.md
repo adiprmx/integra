@@ -8,7 +8,7 @@ Bahasa Indonesia: [`CHANGELOG.md`](i18n/id/CHANGELOG.md)
 
 ### Added
 
-- **196 new items: 594 → 790** (117 / 119 / 126 / 151 / 134 / 143). The expansion wave fills the measured gaps: offline/PWA, deep accessibility, RTL, referral and affiliate growth, community, gamification and loyalty, calendar, in-app assistant, multi-tenancy, real-time collaboration, SLA, coupons and commissions, audit logs, cross-region backup, managed egress, support tickets. New items start as Missing; the 38 proven Have are unchanged.
+- **195 new items: 594 → 789** (117 / 119 / 126 / 151 / 133 / 143). The expansion wave fills the measured gaps: offline/PWA, deep accessibility, RTL, referral and affiliate growth, community, gamification and loyalty, calendar, in-app assistant, multi-tenancy, real-time collaboration, SLA, coupons and commissions, audit logs, cross-region backup, managed egress, support tickets. New items start as Missing; the 38 proven Have are unchanged.
 
 ## [Unreleased]
 

@@ -6,8 +6,8 @@ Bahasa Indonesia: [`ROADMAP.md`](i18n/id/ROADMAP.md)
 
 ## Now — v2
 
-- [x] 790 items across six sections, consistent between JSON and Markdown
-- [x] v2 overhaul: 1006 items deduplicated to 790 unique capabilities, one item one section, Have/Missing mapped exactly per item (validator errors on any mismatch), AI/LLM and Indonesian-context items added
+- [x] 789 items across six sections, consistent between JSON and Markdown
+- [x] v2 overhaul: 1006 items deduplicated to 789 unique capabilities, one item one section, Have/Missing mapped exactly per item (validator errors on any mismatch), AI/LLM and Indonesian-context items added
 - [x] `AGENTS.md` as working rules for AI agents
 - [x] `context/integra-context.md` as one paste-ready context file
 - [x] Automated validator in CI

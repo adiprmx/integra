@@ -3,7 +3,7 @@
 Read [AGENTS.md](AGENTS.md) before changing anything here.
 
 - Source of truth: `data/checklist.json`, then `checklist/*.md`.
-- Six sections, 790 items, fixed. No seventh section.
+- Six sections, 789 items, fixed. No seventh section.
 - `Have` means proven working. Unproven is `Missing`.
 - Do not invent items; propose them.
 - Keep JSON and Markdown identical for the same item.

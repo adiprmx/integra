@@ -30,7 +30,7 @@ Set item menyasar produk web dan dashboard SaaS. Item lintas-potong (keamanan, l
 **Boleh membuang item yang tidak relevan?**
 Di salinanmu sendiri, boleh. Di repo ini item tidak dihapus. Kalau sebuah item salah konsep, buka issue dengan alasannya.
 
-**Mengapa Have hanya 38 dari 790?**
+**Mengapa Have hanya 38 dari 789?**
 Karena `Have` butuh bukti. Angka kecil yang jujur lebih berguna daripada angka besar tanpa verifikasi. Status bagian diisi saat kamu mengaudit produk tertentu.
 
 **Bagaimana AI memakai repo ini?**

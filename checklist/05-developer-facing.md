@@ -1,6 +1,6 @@
 # 05. Developer-facing
 
-134 item — 5 Punya, 129 Belum.
+133 item — 5 Punya, 128 Belum.
 
 File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
@@ -124,7 +124,6 @@ File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklis
 - [ ] API untuk mengelola anggota dan peran dalam workspace
 - [ ] API untuk membaca log audit workspace
 - [ ] token akses berumur pendek untuk integrasi server ke server
-- [ ] daftar aplikasi pihak ketiga yang terhubung ke akun
 - [ ] pencabutan akses aplikasi pihak ketiga dari akun
 - [ ] kuota penggunaan API per paket langganan
 - [ ] peringatan kuota API melalui webhook dan email

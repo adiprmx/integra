@@ -2,7 +2,7 @@
 
 Bahasa Indonesia: [`docs/how-to-use.md`](../i18n/id/docs/how-to-use.md)
 
-This checklist audits one product: what exists, what does not, and what to build first. **790 items** across **six sections**:
+This checklist audits one product: what exists, what does not, and what to build first. **789 items** across **six sections**:
 
 | # | Section |
 |---|---|
@@ -13,7 +13,7 @@ This checklist audits one product: what exists, what does not, and what to build
 | 05 | Developer-facing |
 | 06 | Cross-cutting |
 
-Current repo status: **38 Have, 752 Missing**.
+Current repo status: **38 Have, 751 Missing**.
 
 <img src="assets/alur.svg" alt="Send the context, pick one section, work the order" width="100%">
 
@@ -33,7 +33,7 @@ The status in this repo belongs to one product. Reset it, then audit yours
 section by section:
 
 ```bash
-python3 scripts/audit.py --reset        # 0 Have, 790 Missing
+python3 scripts/audit.py --reset        # 0 Have, 789 Missing
 python3 scripts/audit.py --section 03   # y/n per item; unsure means Missing
 python3 scripts/validate.py             # everything still consistent
 ```

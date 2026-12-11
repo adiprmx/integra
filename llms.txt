@@ -1,7 +1,7 @@
 # Integra
 
 > Project context and a product completeness checklist for teams building with AI.
-> 790 items across six sections. 38 proven, the rest missing. MIT.
+> 789 items across six sections. 38 proven, the rest missing. MIT.
 
 Integra gives an AI agent the project before it writes code: what is being
 built, for whom, and which parts are still unfinished. Items are one feature
