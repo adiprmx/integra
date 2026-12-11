@@ -4,6 +4,12 @@ Notable changes to this repo. Format follows [Keep a Changelog](https://keepacha
 
 Bahasa Indonesia: [`CHANGELOG.md`](i18n/id/CHANGELOG.md)
 
+## [2.1.0] — 2026-12-11
+
+### Added
+
+- **196 new items: 594 → 790** (117 / 119 / 126 / 151 / 134 / 143). The expansion wave fills the measured gaps: offline/PWA, deep accessibility, RTL, referral and affiliate growth, community, gamification and loyalty, calendar, in-app assistant, multi-tenancy, real-time collaboration, SLA, coupons and commissions, audit logs, cross-region backup, managed egress, support tickets. New items start as Missing; the 38 proven Have are unchanged.
+
 ## [Unreleased]
 
 ### Added

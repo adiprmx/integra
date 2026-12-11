@@ -12,10 +12,10 @@
 </p>
 
 > **Give the agent the project before it writes the code.**
-> 594 product items in six sections, each with a status — so "finished"
+> 790 product items in six sections, each with a status — so "finished"
 > stops being an opinion.
 
-| **594** items | **6** sections | **38** proven Have | **0** dependencies |
+| **790** items | **6** sections | **38** proven Have | **0** dependencies |
 |:---:|:---:|:---:|:---:|
 | one capability each | shell → cross-cutting | proof, not promises | Python standard library |
 
@@ -26,11 +26,11 @@ plausible dashboard: a billing page nobody asked for, four fonts in one empty
 state, toggles wired to nothing.
 
 **Integra is the missing input.** A context file that says what the six
-sections are, and 594 items with a status an agent can act on.
+sections are, and 790 items with a status an agent can act on.
 
 > [!IMPORTANT]
 > **Have** means proven in the running product. Unproven means **Missing** —
-> no exceptions, no rounding up. That is why the number is **38**, not 594.
+> no exceptions, no rounding up. That is why the number is **38**, not 790.
 
 ## Two halves, one product — read this first
 
@@ -39,7 +39,7 @@ You do not need to hunt for anything. Integra is **two connected halves**:
 | | **Integra** (this repo) | **fullstack-needs** (the research behind it) |
 |---|---|---|
 | Answers | **What** must exist in the product | **Where** every layer lives |
-| Contains | 594 items, six sections, Have/Missing/Order | 160 infrastructure needs, 1,000 provider entries with free tiers and verdicts |
+| Contains | 790 items, six sections, Have/Missing/Order | 160 infrastructure needs, 1,000 provider entries with free tiers and verdicts |
 | Covers | shell, landing, onboarding, dashboard, developer, cross-cutting | hosting, database, storage, KV/cache, auth, queue, email, payments, AI, **egress/IP/proxy**, DNS, observability |
 | You use it to | know what is missing and what to build first | know where to put it, its quota ceiling, and its backup lane |
 
@@ -145,7 +145,7 @@ flowchart TD
     E --> C
 ```
 
-One section at a time. <ins>Never all 594 at once.</ins> A polished shell with
+One section at a time. <ins>Never all 790 at once.</ins> A polished shell with
 broken onboarding still loses every user at signup — read the six scores,
 not the total.
 
@@ -172,7 +172,7 @@ The status in this repo belongs to one product. Make it yours:
 
 ```bash
 git clone https://github.com/adiprmx/integra && cd integra
-python3 scripts/audit.py --reset        # blank status: 0 Have, 594 Missing
+python3 scripts/audit.py --reset        # blank status: 0 Have, 790 Missing
 python3 scripts/audit.py --section 03   # answer y/n per item, one section
 ```
 
@@ -197,17 +197,17 @@ proven in your running product.
 
 ## The six sections
 
-<img src="docs/assets/status.svg" alt="Have per section: 6.9%, 15.7%, 2.2%, 5.2%, 4.9%, 4.6%, overall 6.4%" width="100%">
+<img src="docs/assets/status.svg" alt="Have per section: 5.1%, 11.8%, 1.6%, 4.0%, 3.7%, 3.5%, overall 4.8%" width="100%">
 
 | # | Section | Items | Have | Missing | Score |
 |:--:|---|--:|--:|--:|---|
-| 01 | [Shell global](checklist/01-shell-global.md) | 87 | 6 | 81 | `█░░░░░░░░░` 6.9% |
-| 02 | [Landing / marketing](checklist/02-landing-marketing.md) | 89 | 14 | 75 | `██░░░░░░░░` 15.7% |
-| 03 | [Onboarding](checklist/03-onboarding.md) | 91 | 2 | 89 | `░░░░░░░░░░` 2.2% |
-| 04 | [Dashboard](checklist/04-dashboard-aplikasi.md) | 116 | 6 | 110 | `█░░░░░░░░░` 5.2% |
-| 05 | [Developer-facing](checklist/05-developer-facing.md) | 102 | 5 | 97 | `░░░░░░░░░░` 4.9% |
-| 06 | [Cross-cutting](checklist/06-lintas-potong.md) | 109 | 5 | 104 | `░░░░░░░░░░` 4.6% |
-| | **Total** | **594** | **38** | **556** | **6.4%** |
+| 01 | [Shell global](checklist/01-shell-global.md) | 117 | 6 | 111 | `█░░░░░░░░░` 5.1% |
+| 02 | [Landing / marketing](checklist/02-landing-marketing.md) | 119 | 14 | 105 | `█░░░░░░░░░` 11.8% |
+| 03 | [Onboarding](checklist/03-onboarding.md) | 126 | 2 | 124 | `░░░░░░░░░░` 1.6% |
+| 04 | [Dashboard](checklist/04-dashboard-aplikasi.md) | 151 | 6 | 145 | `░░░░░░░░░░` 4.0% |
+| 05 | [Developer-facing](checklist/05-developer-facing.md) | 134 | 5 | 129 | `░░░░░░░░░░` 3.7% |
+| 06 | [Cross-cutting](checklist/06-lintas-potong.md) | 143 | 5 | 138 | `░░░░░░░░░░` 3.5% |
+| | **Total** | **790** | **38** | **752** | **4.8%** |
 
 The numbers come from `data/checklist.json` and are checked in CI. Edit the
 JSON without updating this table and the build fails.
@@ -252,7 +252,7 @@ An audit reports exactly that, per section:
 ## Repository structure
 
 ```text
-data/        checklist.json (source of truth: 594 items, status, order), schema.json
+data/        checklist.json (source of truth: 790 items, status, order), schema.json
 checklist/   the six sections as checkbox lists, generated from the JSON
 context/     integra-context.md — the whole checklist as one paste-ready file
 llms.txt     index for anything that fetches URLs; llms-full.txt is the full context
@@ -302,7 +302,7 @@ English is the default. Every document has an Indonesian counterpart under
 [`i18n/id/`](i18n/id), and CI fails if one goes missing.
 [README-ID.md](README-ID.md) is the Indonesian README.
 
-The 594 items themselves are in Indonesian, the language they were written
+The 790 items themselves are in Indonesian, the language they were written
 and reviewed in. They are short technical labels, so agents handle them
 without translation.
 

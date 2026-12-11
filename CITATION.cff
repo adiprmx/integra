@@ -3,7 +3,7 @@ message: "Kalau memakai Integra sebagai bahan konteks atau acuan audit, sitasi v
 title: "Integra — Product Completeness Checklist"
 abstract: >-
   Konteks proyek dan checklist kelengkapan untuk membangun website dan aplikasi:
-  594 item dalam 6 bagian (shell global, landing/marketing, onboarding,
+  790 item dalam 6 bagian (shell global, landing/marketing, onboarding,
   dashboard aplikasi, developer-facing, lintas-potong), dengan urutan prioritas
   per bagian. Dirancang agar dibaca AI agent maupun manusia.
 version: "2.0.0"

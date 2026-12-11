@@ -1,6 +1,6 @@
 # 03. Onboarding
 
-91 item — 2 Punya, 89 Belum.
+126 item — 2 Punya, 124 Belum.
 
 File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
@@ -97,6 +97,41 @@ File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklis
 - [ ] berhenti berlangganan email panduan
 - [ ] widget bantuan di dalam produk selama masa awal
 - [ ] panduan di dalam produk sesuai konteks halaman
+- [ ] pilih tujuan utama penggunaan saat mulai
+- [ ] pilih peran pengguna saat mulai agar panduan menyesuaikan
+- [ ] rekomendasi template workspace menurut jenis usaha
+- [ ] poin penyelesaian untuk tiap langkah aktivasi
+- [ ] lencana pencapaian setelah aktivasi pertama selesai
+- [ ] level kemajuan pengguna selama masa awal
+- [ ] tantangan harian untuk menyelesaikan penyiapan akun
+- [ ] tautan referral pribadi setelah daftar
+- [ ] masukkan kode referral saat daftar
+- [ ] hadiah referral yang terlihat statusnya bagi pengundang
+- [ ] undang teman dari daftar kontak perangkat
+- [ ] gabung ke workspace dengan kode undangan
+- [ ] minta persetujuan admin untuk bergabung ke workspace
+- [ ] pilih peran anggota saat mengirim undangan
+- [ ] atur batas akses tamu saat mengundang kolaborator
+- [ ] beralih antar workspace setelah bergabung ke banyak workspace
+- [ ] buat workspace tambahan dari akun yang sama
+- [ ] impor data awal dari produk lain saat mulai
+- [ ] hubungkan integrasi pertama dalam panduan mulai
+- [ ] hubungkan kalender untuk penjadwalan otomatis
+- [ ] pengingat kalender untuk sesi panduan terjadwal
+- [ ] izin notifikasi push diminta pada momen yang relevan
+- [ ] atur preferensi notifikasi saat mulai
+- [ ] asisten percakapan untuk menjawab pertanyaan saat daftar
+- [ ] tawaran bantuan manusia saat pengguna tersangkut di panduan
+- [ ] pilih bahasa antarmuka saat mulai
+- [ ] pilih mata uang tampilan saat mulai
+- [ ] atur ukuran teks dan kontras saat mulai
+- [ ] unduh data awal untuk dipakai tanpa koneksi
+- [ ] sisa kuota trial yang terlihat selama masa awal
+- [ ] rekomendasi paket berdasarkan jumlah anggota tim
+- [ ] verifikasi identitas untuk fitur yang mewajibkannya
+- [ ] lengkapi profil perusahaan untuk keperluan penagihan
+- [ ] persetujuan pemrosesan data yang granular saat daftar
+- [ ] cek ketersediaan nama pengguna secara langsung
 
 ## Urutan pengerjaan
 

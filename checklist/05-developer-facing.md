@@ -1,6 +1,6 @@
 # 05. Developer-facing
 
-102 item — 5 Punya, 97 Belum.
+134 item — 5 Punya, 129 Belum.
 
 File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
@@ -108,6 +108,38 @@ File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklis
 - [ ] server MCP agar produk dapat dipanggil AI agent
 - [ ] umpan balik kualitas jawaban LLM dari pengguna
 - [ ] redaksi data pribadi sebelum dikirim ke model LLM
+- [ ] laporan ketersediaan API per bulan untuk pelanggan
+- [ ] kredit layanan otomatis saat SLA API tidak tercapai
+- [ ] jendela pemeliharaan API yang diumumkan ke developer
+- [ ] riwayat insiden API dengan akar penyebab dan tindak lanjut
+- [ ] API untuk membuat dan menonaktifkan kode kupon
+- [ ] API untuk memvalidasi kupon sebelum pembayaran
+- [ ] API untuk membaca saldo dan riwayat komisi mitra
+- [ ] API untuk menerbitkan dan mengunduh faktur pelanggan
+- [ ] API untuk menghitung pajak transaksi per wilayah
+- [ ] webhook peristiwa pembayaran berhasil dan gagal
+- [ ] webhook peristiwa langganan berubah paket
+- [ ] ekspor data pelanggan melalui API dalam format terbuka
+- [ ] impor data massal melalui API dengan laporan baris gagal
+- [ ] API untuk mengelola anggota dan peran dalam workspace
+- [ ] API untuk membaca log audit workspace
+- [ ] token akses berumur pendek untuk integrasi server ke server
+- [ ] daftar aplikasi pihak ketiga yang terhubung ke akun
+- [ ] pencabutan akses aplikasi pihak ketiga dari akun
+- [ ] kuota penggunaan API per paket langganan
+- [ ] peringatan kuota API melalui webhook dan email
+- [ ] tagihan kelebihan penggunaan API yang terperinci per endpoint
+- [ ] dataset eval LLM yang berversi dan dapat dibandingkan antar rilis
+- [ ] pengukuran biaya token LLM per fitur dan per pelanggan
+- [ ] cache respons LLM untuk permintaan yang berulang persis
+- [ ] batas konkurensi permintaan LLM per pelanggan
+- [ ] jejak prompt dan respons LLM yang dapat ditelusuri untuk audit
+- [ ] pengujian regresi kualitas LLM sebelum rilis model baru
+- [ ] API untuk mengelola embedding dan indeks vektor pelanggan
+- [ ] umpan perubahan data pelanggan untuk sinkronisasi sistem luar
+- [ ] replay peristiwa webhook dari rentang waktu tertentu
+- [ ] simulasi kegagalan API di sandbox untuk menguji penanganan error
+- [ ] sertifikasi integrasi mitra sebelum akses produksi diberikan
 
 ## Urutan pengerjaan
 

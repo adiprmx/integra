@@ -24,7 +24,7 @@ These rules apply to any AI agent that reads, audits or edits this repo. The sho
   - 05 Developer-facing
   - 06 Cross-cutting
 - **Do not claim an item exists without proof.** `Have` only when the item is present and working in the audited product. Otherwise `Missing`.
-- **Do not change the official numbers without evidence.** Current: 594 items, 38 Have, 556 Missing. They change only through a reviewed pull request that passes the validator.
+- **Do not change the official numbers without evidence.** Current: 790 items, 38 Have, 752 Missing. They change only through a reviewed pull request that passes the validator.
 
 ## Audit reporting
 

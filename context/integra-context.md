@@ -39,13 +39,13 @@ host; free-forever mengalahkan free-trial; diagnosis dari kode error resmi.
 
 | Section | Item | Punya | Belum |
 |---|--:|--:|--:|
-| 01-shell-global | 87 | 6 | 81 |
-| 02-landing-marketing | 89 | 14 | 75 |
-| 03-onboarding | 91 | 2 | 89 |
-| 04-dashboard-aplikasi | 116 | 6 | 110 |
-| 05-developer-facing | 102 | 5 | 97 |
-| 06-lintas-potong | 109 | 5 | 104 |
-| **Total** | **594** | **38** | **556** |
+| 01-shell-global | 117 | 6 | 111 |
+| 02-landing-marketing | 119 | 14 | 105 |
+| 03-onboarding | 126 | 2 | 124 |
+| 04-dashboard-aplikasi | 151 | 6 | 145 |
+| 05-developer-facing | 134 | 5 | 129 |
+| 06-lintas-potong | 143 | 5 | 138 |
+| **Total** | **790** | **38** | **752** |
 
 ## Contents
 
@@ -53,7 +53,7 @@ host; free-forever mengalahkan free-trial; diagnosis dari kode error resmi.
 
 Shell global
 
-Item: 87 — Punya 6, Belum 81.
+Item: 117 — Punya 6, Belum 111.
 
 ### Item
 
@@ -144,6 +144,36 @@ Item: 87 — Punya 6, Belum 81.
 - warna tema browser mengikuti tema produk
 - tampilan menghormati safe-area perangkat
 - banner membuka produk di aplikasi mobile
+- halaman terakhir tetap terbuka saat perangkat offline
+- aksi yang dilakukan saat offline masuk antrean sinkronisasi
+- indikator antrean sinkronisasi yang belum terkirim
+- indikator kualitas koneksi jaringan pengguna
+- mode hemat data untuk koneksi lambat
+- konten pilihan dapat diunduh untuk dibaca offline
+- pintasan layar utama menuju halaman penting aplikasi
+- produk dapat menerima bagikan dari aplikasi lain
+- pengalih ukuran teks antarmuka
+- mode kontras tinggi untuk keterbacaan
+- indikator fokus keyboard terlihat jelas di semua elemen
+- halaman tetap terbaca saat diperbesar dua kali lipat
+- mode baca untuk halaman berisi teks panjang
+- pencarian global dapat diisi dengan dikte suara
+- tata letak mengikuti arah baca bahasa terpilih
+- format mata uang mengikuti wilayah pengguna
+- zona waktu pengguna terdeteksi dan ditampilkan
+- pemutar media tetap berjalan saat berpindah halaman
+- peta lokasi layanan terdekat dari posisi pengguna
+- indikator jumlah pengguna yang sedang aktif
+- lencana pencapaian tampil di menu pengguna
+- bilah kemajuan kelengkapan profil di menu pengguna
+- tombol mengundang teman dari menu pengguna
+- kode undangan pribadi dapat disalin dari menu pengguna
+- banner promosi musiman dengan hitung mundur
+- kalender acara produk dapat dibuka dari header
+- pengingat acara yang diikuti pengguna
+- umpan balik getar pada aksi penting di perangkat mobile
+- gestur usap untuk menutup drawer navigasi
+- tombol aksi utama melayang di layar kecil
 
 ### Urutan pengerjaan
 
@@ -162,7 +192,7 @@ Item: 87 — Punya 6, Belum 81.
 
 Landing / marketing
 
-Item: 89 — Punya 14, Belum 75.
+Item: 119 — Punya 14, Belum 105.
 
 ### Item
 
@@ -255,6 +285,36 @@ Item: 89 — Punya 14, Belum 75.
 - tautan mengunduh aplikasi mobile
 - tombol bagikan halaman landing
 - band CTA penutup halaman
+- data terstruktur mesin pencari pada halaman publik
+- halaman landing khusus tiap kota layanan
+- glosarium istilah produk yang dapat dicari
+- halaman program referral dengan syarat imbalan jelas
+- halaman program afiliasi dengan komisi dinyatakan terbuka
+- landing menyesuaikan kata kunci iklan pengunjung
+- penilaian bintang pelanggan tampil di hero
+- lencana sertifikasi dan penghargaan produk
+- video testimoni pelanggan dengan takarir
+- rekaman webinar dapat ditonton tanpa mendaftar
+- tur virtual produk atau lokasi layanan
+- peta cabang dan titik layanan produk
+- kalender acara publik dengan pendaftaran peserta
+- galeri karya pengguna yang dipamerkan publik
+- papan peringkat pengguna teraktif publik
+- tantangan komunitas berkala dengan hadiah dinyatakan
+- podcast produk dapat didengarkan dari halaman landing
+- laporan riset industri dapat diunduh gratis
+- buku elektronik panduan dapat diunduh gratis
+- templat gratis sebagai pintu masuk produk
+- kalkulator penghematan biaya bagi calon pelanggan
+- kuis interaktif untuk menilai kebutuhan pengunjung
+- penilaian kesiapan digital pengunjung dengan hasil skor
+- pernyataan aksesibilitas produk di halaman publik
+- halaman landing menyesuaikan negara pengunjung
+- mata uang harga mengikuti negara pengunjung secara otomatis
+- seksi liputan media dengan tautan artikel asli
+- jumlah pengguna aktif dinyatakan dengan sumber data
+- garansi layanan dinyatakan dengan syarat tertulis
+- halaman mitra resmi produk
 
 ### Urutan pengerjaan
 
@@ -273,7 +333,7 @@ Item: 89 — Punya 14, Belum 75.
 
 Onboarding
 
-Item: 91 — Punya 2, Belum 89.
+Item: 126 — Punya 2, Belum 124.
 
 ### Item
 
@@ -368,6 +428,41 @@ Item: 91 — Punya 2, Belum 89.
 - berhenti berlangganan email panduan
 - widget bantuan di dalam produk selama masa awal
 - panduan di dalam produk sesuai konteks halaman
+- pilih tujuan utama penggunaan saat mulai
+- pilih peran pengguna saat mulai agar panduan menyesuaikan
+- rekomendasi template workspace menurut jenis usaha
+- poin penyelesaian untuk tiap langkah aktivasi
+- lencana pencapaian setelah aktivasi pertama selesai
+- level kemajuan pengguna selama masa awal
+- tantangan harian untuk menyelesaikan penyiapan akun
+- tautan referral pribadi setelah daftar
+- masukkan kode referral saat daftar
+- hadiah referral yang terlihat statusnya bagi pengundang
+- undang teman dari daftar kontak perangkat
+- gabung ke workspace dengan kode undangan
+- minta persetujuan admin untuk bergabung ke workspace
+- pilih peran anggota saat mengirim undangan
+- atur batas akses tamu saat mengundang kolaborator
+- beralih antar workspace setelah bergabung ke banyak workspace
+- buat workspace tambahan dari akun yang sama
+- impor data awal dari produk lain saat mulai
+- hubungkan integrasi pertama dalam panduan mulai
+- hubungkan kalender untuk penjadwalan otomatis
+- pengingat kalender untuk sesi panduan terjadwal
+- izin notifikasi push diminta pada momen yang relevan
+- atur preferensi notifikasi saat mulai
+- asisten percakapan untuk menjawab pertanyaan saat daftar
+- tawaran bantuan manusia saat pengguna tersangkut di panduan
+- pilih bahasa antarmuka saat mulai
+- pilih mata uang tampilan saat mulai
+- atur ukuran teks dan kontras saat mulai
+- unduh data awal untuk dipakai tanpa koneksi
+- sisa kuota trial yang terlihat selama masa awal
+- rekomendasi paket berdasarkan jumlah anggota tim
+- verifikasi identitas untuk fitur yang mewajibkannya
+- lengkapi profil perusahaan untuk keperluan penagihan
+- persetujuan pemrosesan data yang granular saat daftar
+- cek ketersediaan nama pengguna secara langsung
 
 ### Urutan pengerjaan
 
@@ -386,7 +481,7 @@ Item: 91 — Punya 2, Belum 89.
 
 Dashboard aplikasi
 
-Item: 116 — Punya 6, Belum 110.
+Item: 151 — Punya 6, Belum 145.
 
 ### Item
 
@@ -506,6 +601,41 @@ Item: 116 — Punya 6, Belum 110.
 - atur ulang susunan widget dashboard
 - tambah dan hapus widget dashboard
 - pintasan keyboard di dashboard
+- tampilan kalender untuk jadwal dan tenggat
+- buat acara kalender dari dashboard
+- acara berulang dengan pola pengulangan yang bisa diatur
+- pengingat acara sebelum jadwal dimulai
+- sinkronisasi kalender dengan layanan kalender eksternal
+- undang peserta ke acara kalender
+- poin aktivitas pengguna yang tercatat di dashboard
+- lencana pencapaian untuk tonggak penggunaan
+- papan peringkat aktivitas antar anggota tim
+- rentetan hari aktif yang terlihat pengguna
+- tantangan berkala dengan hadiah di dalam aplikasi
+- saldo poin loyalitas yang bisa ditukar
+- tingkat keanggotaan berdasarkan aktivitas atau belanja
+- lacak undangan referral yang berhasil bergabung
+- klaim hadiah referral dari dashboard
+- asisten percakapan di dalam dashboard
+- saran tindakan berikutnya berdasarkan data pengguna
+- ringkasan otomatis aktivitas periode berjalan
+- pengalih workspace untuk pengguna banyak workspace
+- data tiap workspace terpisah dan tidak tercampur
+- izin akses per proyek di dalam workspace
+- izin akses per folder atau koleksi data
+- komentar pada objek data dengan penyebutan anggota
+- indikator anggota yang sedang melihat halaman yang sama
+- penyuntingan bersama secara real-time
+- penyelesaian konflik saat dua anggota mengubah data yang sama
+- pusat notifikasi di dalam dashboard
+- notifikasi push untuk peristiwa penting
+- atur preferensi notifikasi per jenis peristiwa
+- mode offline untuk membaca data dashboard
+- antrean perubahan offline yang tersinkron saat koneksi kembali
+- status sinkronisasi data yang terlihat pengguna
+- tema gelap dan terang yang bisa dipilih pengguna
+- atur ukuran teks dashboard untuk aksesibilitas
+- navigasi dashboard sepenuhnya dengan keyboard
 
 ### Urutan pengerjaan
 
@@ -524,7 +654,7 @@ Item: 116 — Punya 6, Belum 110.
 
 Developer-facing
 
-Item: 102 — Punya 5, Belum 97.
+Item: 134 — Punya 5, Belum 129.
 
 ### Item
 
@@ -630,6 +760,38 @@ Item: 102 — Punya 5, Belum 97.
 - server MCP agar produk dapat dipanggil AI agent
 - umpan balik kualitas jawaban LLM dari pengguna
 - redaksi data pribadi sebelum dikirim ke model LLM
+- laporan ketersediaan API per bulan untuk pelanggan
+- kredit layanan otomatis saat SLA API tidak tercapai
+- jendela pemeliharaan API yang diumumkan ke developer
+- riwayat insiden API dengan akar penyebab dan tindak lanjut
+- API untuk membuat dan menonaktifkan kode kupon
+- API untuk memvalidasi kupon sebelum pembayaran
+- API untuk membaca saldo dan riwayat komisi mitra
+- API untuk menerbitkan dan mengunduh faktur pelanggan
+- API untuk menghitung pajak transaksi per wilayah
+- webhook peristiwa pembayaran berhasil dan gagal
+- webhook peristiwa langganan berubah paket
+- ekspor data pelanggan melalui API dalam format terbuka
+- impor data massal melalui API dengan laporan baris gagal
+- API untuk mengelola anggota dan peran dalam workspace
+- API untuk membaca log audit workspace
+- token akses berumur pendek untuk integrasi server ke server
+- daftar aplikasi pihak ketiga yang terhubung ke akun
+- pencabutan akses aplikasi pihak ketiga dari akun
+- kuota penggunaan API per paket langganan
+- peringatan kuota API melalui webhook dan email
+- tagihan kelebihan penggunaan API yang terperinci per endpoint
+- dataset eval LLM yang berversi dan dapat dibandingkan antar rilis
+- pengukuran biaya token LLM per fitur dan per pelanggan
+- cache respons LLM untuk permintaan yang berulang persis
+- batas konkurensi permintaan LLM per pelanggan
+- jejak prompt dan respons LLM yang dapat ditelusuri untuk audit
+- pengujian regresi kualitas LLM sebelum rilis model baru
+- API untuk mengelola embedding dan indeks vektor pelanggan
+- umpan perubahan data pelanggan untuk sinkronisasi sistem luar
+- replay peristiwa webhook dari rentang waktu tertentu
+- simulasi kegagalan API di sandbox untuk menguji penanganan error
+- sertifikasi integrasi mitra sebelum akses produksi diberikan
 
 ### Urutan pengerjaan
 
@@ -648,7 +810,7 @@ Item: 102 — Punya 5, Belum 97.
 
 Lintas-potong (sering dilupakan)
 
-Item: 109 — Punya 5, Belum 104.
+Item: 143 — Punya 5, Belum 138.
 
 ### Item
 
@@ -761,6 +923,40 @@ Item: 109 — Punya 5, Belum 104.
 - eksperimen varian dengan pengukuran yang sah
 - persetujuan analitik yang dapat ditarik pengguna
 - atribusi sumber pendaftaran pengguna
+- log audit untuk setiap perubahan data penting
+- log audit yang tidak dapat diubah setelah ditulis
+- ekspor log audit untuk pemeriksaan kepatuhan
+- isolasi data antar tenant yang teruji otomatis
+- batas sumber daya per tenant yang ditegakkan platform
+- domain kustom per tenant dengan sertifikat otomatis
+- pencadangan lintas wilayah untuk data kritis
+- latihan pemulihan bencana terjadwal dengan laporan hasil
+- failover layanan ke wilayah cadangan yang teruji
+- enkripsi data saat transit untuk semua koneksi internal
+- rotasi rahasia dan kunci enkripsi secara berkala
+- manajemen rahasia terpusat tanpa rahasia di kode sumber
+- pemantauan biaya infrastruktur per layanan
+- peringatan saat biaya infrastruktur melewati anggaran
+- atribusi biaya infrastruktur per tenant
+- pengelolaan jalur egress keluar dengan daftar tujuan yang diizinkan
+- pemantauan reputasi alamat IP pengirim dan egress
+- jalur egress cadangan saat jalur utama terblokir
+- sistem tiket dukungan dengan prioritas dan status yang jelas
+- target waktu respons dukungan per tingkat prioritas
+- eskalasi tiket dukungan yang melewati target respons
+- basis pengetahuan internal untuk tim dukungan
+- survei kepuasan setelah tiket dukungan selesai
+- perhitungan pajak penjualan yang mengikuti aturan wilayah pelanggan
+- nomor faktur berurutan yang tidak dapat dilompati
+- rekonsiliasi pembayaran dengan catatan transaksi harian
+- pengelolaan kode kupon dan masa berlakunya
+- pengelolaan komisi mitra dan jadwal pembayarannya
+- deteksi transaksi mencurigakan sebelum pembayaran diproses
+- anggaran kinerja halaman yang menggagalkan rilis bila terlampaui
+- pemantauan ukuran dan biaya query basis data terberat
+- pengarsipan data lama ke penyimpanan murah yang tetap dapat dicari
+- portabilitas data pelanggan dalam format terbuka yang terdokumentasi
+- penghapusan akun yang menghapus data di semua layanan turunan
 
 ### Urutan pengerjaan
 

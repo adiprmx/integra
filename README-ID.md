@@ -12,10 +12,10 @@
 </p>
 
 > **Kasih agent proyeknya sebelum dia nulis kode.**
-> 594 item produk dalam enam bagian, masing-masing ada statusnya — supaya
+> 790 item produk dalam enam bagian, masing-masing ada statusnya — supaya
 > kata "selesai" berhenti jadi opini.
 
-| **594** item | **6** bagian | **38** Have terbukti | **0** dependency |
+| **790** item | **6** bagian | **38** Have terbukti | **0** dependency |
 |:---:|:---:|:---:|:---:|
 | satu kemampuan per item | shell → lintas-potong | bukti, bukan janji | Python standard library |
 
@@ -27,12 +27,12 @@ minta, empat font dalam satu empty state, toggle yang nggak nyambung ke
 mana-mana.
 
 **Integra adalah masukan yang hilang itu.** Satu file konteks yang menyebut
-enam bagiannya, dan 594 item berstatus yang bisa langsung dikerjakan agent.
+enam bagiannya, dan 790 item berstatus yang bisa langsung dikerjakan agent.
 
 > [!IMPORTANT]
 > **Have** berarti terbukti di produk yang berjalan. Tidak terbukti berarti
 > **Missing** — tanpa pengecualian, tanpa pembulatan ke atas. Karena itu
-> angkanya **38**, bukan 594.
+> angkanya **38**, bukan 790.
 
 ## Dua separuh, satu produk — baca ini dulu
 
@@ -41,7 +41,7 @@ Kamu tidak perlu mencari apa pun. Integra adalah **dua separuh yang tersambung**
 | | **Integra** (repo ini) | **fullstack-needs** (riset di belakangnya) |
 |---|---|---|
 | Menjawab | **Apa** yang harus ada di produknya | **Di mana** tiap lapisan tinggal |
-| Isinya | 594 item, enam bagian, Have/Missing/Order | 160 kebutuhan infrastruktur, 1.000 entri provider dengan free tier dan vonisnya |
+| Isinya | 790 item, enam bagian, Have/Missing/Order | 160 kebutuhan infrastruktur, 1.000 entri provider dengan free tier dan vonisnya |
 | Mencakup | shell, landing, onboarding, dashboard, developer, lintas-potong | hosting, database, storage, KV/cache, auth, antrean, email, pembayaran, AI, **egress/IP/proxy**, DNS, observability |
 | Kamu pakai untuk | tahu apa yang kurang dan apa yang dibangun dulu | tahu ditaruh di mana, plafon kuotanya, dan jalur cadangannya |
 
@@ -150,7 +150,7 @@ flowchart TD
     E --> C
 ```
 
-Satu bagian sekali jalan. <ins>Jangan 594 sekaligus.</ins> Shell yang rapi
+Satu bagian sekali jalan. <ins>Jangan 790 sekaligus.</ins> Shell yang rapi
 dengan onboarding rusak tetap kehilangan setiap pengguna di langkah daftar —
 baca enam skornya, bukan totalnya.
 
@@ -177,7 +177,7 @@ Status di repo ini milik satu produk. Jadikan milikmu:
 
 ```bash
 git clone https://github.com/adiprmx/integra && cd integra
-python3 scripts/audit.py --reset        # status kosong: 0 Have, 594 Missing
+python3 scripts/audit.py --reset        # status kosong: 0 Have, 790 Missing
 python3 scripts/audit.py --section 03   # jawab y/n per item, satu bagian
 ```
 
@@ -202,17 +202,17 @@ yang sudah terbukti di produkmu yang berjalan.
 
 ## Enam bagiannya
 
-<img src="docs/assets/status.svg" alt="Have per bagian: 6,9%, 15,7%, 2,2%, 5,2%, 4,9%, 4,6%, keseluruhan 6,4%" width="100%">
+<img src="docs/assets/status.svg" alt="Have per bagian: 5,1%, 11,8%, 1,6%, 4,0%, 3,7%, 3,5%, keseluruhan 4,8%" width="100%">
 
 | No | Bagian | Item | Have | Missing | Skor |
 |:--:|---|--:|--:|--:|---|
-| 01 | [Shell global](checklist/01-shell-global.md) | 87 | 6 | 81 | `█░░░░░░░░░` 6,9% |
-| 02 | [Landing / marketing](checklist/02-landing-marketing.md) | 89 | 14 | 75 | `██░░░░░░░░` 15,7% |
-| 03 | [Onboarding](checklist/03-onboarding.md) | 91 | 2 | 89 | `░░░░░░░░░░` 2,2% |
-| 04 | [Dashboard](checklist/04-dashboard-aplikasi.md) | 116 | 6 | 110 | `█░░░░░░░░░` 5,2% |
-| 05 | [Developer-facing](checklist/05-developer-facing.md) | 102 | 5 | 97 | `░░░░░░░░░░` 4,9% |
-| 06 | [Lintas-potong](checklist/06-lintas-potong.md) | 109 | 5 | 104 | `░░░░░░░░░░` 4,6% |
-| | **Total** | **594** | **38** | **556** | **6,4%** |
+| 01 | [Shell global](checklist/01-shell-global.md) | 117 | 6 | 111 | `█░░░░░░░░░` 5,1% |
+| 02 | [Landing / marketing](checklist/02-landing-marketing.md) | 119 | 14 | 105 | `█░░░░░░░░░` 11,8% |
+| 03 | [Onboarding](checklist/03-onboarding.md) | 126 | 2 | 124 | `░░░░░░░░░░` 1,6% |
+| 04 | [Dashboard](checklist/04-dashboard-aplikasi.md) | 151 | 6 | 145 | `░░░░░░░░░░` 4,0% |
+| 05 | [Developer-facing](checklist/05-developer-facing.md) | 134 | 5 | 129 | `░░░░░░░░░░` 3,7% |
+| 06 | [Lintas-potong](checklist/06-lintas-potong.md) | 143 | 5 | 138 | `░░░░░░░░░░` 3,5% |
+| | **Total** | **790** | **38** | **752** | **4,8%** |
 
 Angka dibaca dari `data/checklist.json` dan diperiksa CI. Ubah JSON tanpa
 memperbarui tabel ini, build gagal.
@@ -257,7 +257,7 @@ Audit melaporkan persis itu, per bagian:
 ## Struktur repo
 
 ```text
-data/        checklist.json (sumber kebenaran: 594 item, status, urutan), schema.json
+data/        checklist.json (sumber kebenaran: 790 item, status, urutan), schema.json
 checklist/   enam bagian sebagai daftar centang, hasil generate dari JSON
 context/     integra-context.md — seluruh checklist dalam satu file siap tempel
 llms.txt     indeks untuk apa pun yang fetch URL; llms-full.txt konteks lengkapnya
@@ -308,7 +308,7 @@ Bahasa Inggris adalah bawaan. Setiap dokumen punya pasangan bahasa Indonesia
 di [`i18n/id/`](i18n/id), dan CI gagal kalau ada yang hilang.
 [README.md](README.md) adalah README bahasa Inggris.
 
-594 itemnya sendiri berbahasa Indonesia, bahasa tempat item ditulis dan
+790 itemnya sendiri berbahasa Indonesia, bahasa tempat item ditulis dan
 direview. Isinya label teknis pendek, jadi agent bekerja tanpa terjemahan.
 
 ## Lisensi

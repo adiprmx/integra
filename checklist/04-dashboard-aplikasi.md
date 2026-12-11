@@ -1,6 +1,6 @@
 # 04. Dashboard aplikasi
 
-116 item — 6 Punya, 110 Belum.
+151 item — 6 Punya, 145 Belum.
 
 File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
@@ -122,6 +122,41 @@ File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklis
 - [ ] atur ulang susunan widget dashboard
 - [ ] tambah dan hapus widget dashboard
 - [ ] pintasan keyboard di dashboard
+- [ ] tampilan kalender untuk jadwal dan tenggat
+- [ ] buat acara kalender dari dashboard
+- [ ] acara berulang dengan pola pengulangan yang bisa diatur
+- [ ] pengingat acara sebelum jadwal dimulai
+- [ ] sinkronisasi kalender dengan layanan kalender eksternal
+- [ ] undang peserta ke acara kalender
+- [ ] poin aktivitas pengguna yang tercatat di dashboard
+- [ ] lencana pencapaian untuk tonggak penggunaan
+- [ ] papan peringkat aktivitas antar anggota tim
+- [ ] rentetan hari aktif yang terlihat pengguna
+- [ ] tantangan berkala dengan hadiah di dalam aplikasi
+- [ ] saldo poin loyalitas yang bisa ditukar
+- [ ] tingkat keanggotaan berdasarkan aktivitas atau belanja
+- [ ] lacak undangan referral yang berhasil bergabung
+- [ ] klaim hadiah referral dari dashboard
+- [ ] asisten percakapan di dalam dashboard
+- [ ] saran tindakan berikutnya berdasarkan data pengguna
+- [ ] ringkasan otomatis aktivitas periode berjalan
+- [ ] pengalih workspace untuk pengguna banyak workspace
+- [ ] data tiap workspace terpisah dan tidak tercampur
+- [ ] izin akses per proyek di dalam workspace
+- [ ] izin akses per folder atau koleksi data
+- [ ] komentar pada objek data dengan penyebutan anggota
+- [ ] indikator anggota yang sedang melihat halaman yang sama
+- [ ] penyuntingan bersama secara real-time
+- [ ] penyelesaian konflik saat dua anggota mengubah data yang sama
+- [ ] pusat notifikasi di dalam dashboard
+- [ ] notifikasi push untuk peristiwa penting
+- [ ] atur preferensi notifikasi per jenis peristiwa
+- [ ] mode offline untuk membaca data dashboard
+- [ ] antrean perubahan offline yang tersinkron saat koneksi kembali
+- [ ] status sinkronisasi data yang terlihat pengguna
+- [ ] tema gelap dan terang yang bisa dipilih pengguna
+- [ ] atur ukuran teks dashboard untuk aksesibilitas
+- [ ] navigasi dashboard sepenuhnya dengan keyboard
 
 ## Urutan pengerjaan
 

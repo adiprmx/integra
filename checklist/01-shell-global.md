@@ -1,6 +1,6 @@
 # 01. Shell global
 
-87 item — 6 Punya, 81 Belum.
+117 item — 6 Punya, 111 Belum.
 
 File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
@@ -93,6 +93,36 @@ File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklis
 - [ ] warna tema browser mengikuti tema produk
 - [ ] tampilan menghormati safe-area perangkat
 - [ ] banner membuka produk di aplikasi mobile
+- [ ] halaman terakhir tetap terbuka saat perangkat offline
+- [ ] aksi yang dilakukan saat offline masuk antrean sinkronisasi
+- [ ] indikator antrean sinkronisasi yang belum terkirim
+- [ ] indikator kualitas koneksi jaringan pengguna
+- [ ] mode hemat data untuk koneksi lambat
+- [ ] konten pilihan dapat diunduh untuk dibaca offline
+- [ ] pintasan layar utama menuju halaman penting aplikasi
+- [ ] produk dapat menerima bagikan dari aplikasi lain
+- [ ] pengalih ukuran teks antarmuka
+- [ ] mode kontras tinggi untuk keterbacaan
+- [ ] indikator fokus keyboard terlihat jelas di semua elemen
+- [ ] halaman tetap terbaca saat diperbesar dua kali lipat
+- [ ] mode baca untuk halaman berisi teks panjang
+- [ ] pencarian global dapat diisi dengan dikte suara
+- [ ] tata letak mengikuti arah baca bahasa terpilih
+- [ ] format mata uang mengikuti wilayah pengguna
+- [ ] zona waktu pengguna terdeteksi dan ditampilkan
+- [ ] pemutar media tetap berjalan saat berpindah halaman
+- [ ] peta lokasi layanan terdekat dari posisi pengguna
+- [ ] indikator jumlah pengguna yang sedang aktif
+- [ ] lencana pencapaian tampil di menu pengguna
+- [ ] bilah kemajuan kelengkapan profil di menu pengguna
+- [ ] tombol mengundang teman dari menu pengguna
+- [ ] kode undangan pribadi dapat disalin dari menu pengguna
+- [ ] banner promosi musiman dengan hitung mundur
+- [ ] kalender acara produk dapat dibuka dari header
+- [ ] pengingat acara yang diikuti pengguna
+- [ ] umpan balik getar pada aksi penting di perangkat mobile
+- [ ] gestur usap untuk menutup drawer navigasi
+- [ ] tombol aksi utama melayang di layar kecil
 
 ## Urutan pengerjaan
 

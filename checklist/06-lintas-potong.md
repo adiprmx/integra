@@ -1,6 +1,6 @@
 # 06. Lintas-potong (sering dilupakan)
 
-109 item — 5 Punya, 104 Belum.
+143 item — 5 Punya, 138 Belum.
 
 File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
@@ -115,6 +115,40 @@ File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklis
 - [ ] eksperimen varian dengan pengukuran yang sah
 - [ ] persetujuan analitik yang dapat ditarik pengguna
 - [ ] atribusi sumber pendaftaran pengguna
+- [ ] log audit untuk setiap perubahan data penting
+- [ ] log audit yang tidak dapat diubah setelah ditulis
+- [ ] ekspor log audit untuk pemeriksaan kepatuhan
+- [ ] isolasi data antar tenant yang teruji otomatis
+- [ ] batas sumber daya per tenant yang ditegakkan platform
+- [ ] domain kustom per tenant dengan sertifikat otomatis
+- [ ] pencadangan lintas wilayah untuk data kritis
+- [ ] latihan pemulihan bencana terjadwal dengan laporan hasil
+- [ ] failover layanan ke wilayah cadangan yang teruji
+- [ ] enkripsi data saat transit untuk semua koneksi internal
+- [ ] rotasi rahasia dan kunci enkripsi secara berkala
+- [ ] manajemen rahasia terpusat tanpa rahasia di kode sumber
+- [ ] pemantauan biaya infrastruktur per layanan
+- [ ] peringatan saat biaya infrastruktur melewati anggaran
+- [ ] atribusi biaya infrastruktur per tenant
+- [ ] pengelolaan jalur egress keluar dengan daftar tujuan yang diizinkan
+- [ ] pemantauan reputasi alamat IP pengirim dan egress
+- [ ] jalur egress cadangan saat jalur utama terblokir
+- [ ] sistem tiket dukungan dengan prioritas dan status yang jelas
+- [ ] target waktu respons dukungan per tingkat prioritas
+- [ ] eskalasi tiket dukungan yang melewati target respons
+- [ ] basis pengetahuan internal untuk tim dukungan
+- [ ] survei kepuasan setelah tiket dukungan selesai
+- [ ] perhitungan pajak penjualan yang mengikuti aturan wilayah pelanggan
+- [ ] nomor faktur berurutan yang tidak dapat dilompati
+- [ ] rekonsiliasi pembayaran dengan catatan transaksi harian
+- [ ] pengelolaan kode kupon dan masa berlakunya
+- [ ] pengelolaan komisi mitra dan jadwal pembayarannya
+- [ ] deteksi transaksi mencurigakan sebelum pembayaran diproses
+- [ ] anggaran kinerja halaman yang menggagalkan rilis bila terlampaui
+- [ ] pemantauan ukuran dan biaya query basis data terberat
+- [ ] pengarsipan data lama ke penyimpanan murah yang tetap dapat dicari
+- [ ] portabilitas data pelanggan dalam format terbuka yang terdokumentasi
+- [ ] penghapusan akun yang menghapus data di semua layanan turunan
 
 ## Urutan pengerjaan
 

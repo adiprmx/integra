@@ -36,7 +36,7 @@ Its purpose: give an AI the same understanding a human has of what is being buil
 2. **Do not add a section.** Always six.
 3. **Do not claim status without proof.** `Have` means the item exists in the running product and works. Unproven means `Missing`.
 4. **One status per item, one section per item.** `have` and `missing` together must list every item exactly once, by exact item name; `order` lists Missing items only. The validator errors on any mismatch.
-5. **Do not change the official numbers without evidence.** Current: 594 items, 38 Have, 556 Missing. They move only through a pull request that passes `scripts/validate.py`.
+5. **Do not change the official numbers without evidence.** Current: 790 items, 38 Have, 752 Missing. They move only through a pull request that passes `scripts/validate.py`.
 6. **Keep spelling identical** between `data/checklist.json` and `checklist/*.md`.
 7. **One pull request, one topic.**
 

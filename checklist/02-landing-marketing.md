@@ -1,6 +1,6 @@
 # 02. Landing / marketing
 
-89 item — 14 Punya, 75 Belum.
+119 item — 14 Punya, 105 Belum.
 
 File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklist.json`. Jangan diedit manual; ubah JSON-nya, lalu jalankan generatornya.
 
@@ -95,6 +95,36 @@ File ini dihasilkan otomatis oleh `scripts/build_context.py` dari `data/checklis
 - [ ] tautan mengunduh aplikasi mobile
 - [ ] tombol bagikan halaman landing
 - [x] band CTA penutup halaman
+- [ ] data terstruktur mesin pencari pada halaman publik
+- [ ] halaman landing khusus tiap kota layanan
+- [ ] glosarium istilah produk yang dapat dicari
+- [ ] halaman program referral dengan syarat imbalan jelas
+- [ ] halaman program afiliasi dengan komisi dinyatakan terbuka
+- [ ] landing menyesuaikan kata kunci iklan pengunjung
+- [ ] penilaian bintang pelanggan tampil di hero
+- [ ] lencana sertifikasi dan penghargaan produk
+- [ ] video testimoni pelanggan dengan takarir
+- [ ] rekaman webinar dapat ditonton tanpa mendaftar
+- [ ] tur virtual produk atau lokasi layanan
+- [ ] peta cabang dan titik layanan produk
+- [ ] kalender acara publik dengan pendaftaran peserta
+- [ ] galeri karya pengguna yang dipamerkan publik
+- [ ] papan peringkat pengguna teraktif publik
+- [ ] tantangan komunitas berkala dengan hadiah dinyatakan
+- [ ] podcast produk dapat didengarkan dari halaman landing
+- [ ] laporan riset industri dapat diunduh gratis
+- [ ] buku elektronik panduan dapat diunduh gratis
+- [ ] templat gratis sebagai pintu masuk produk
+- [ ] kalkulator penghematan biaya bagi calon pelanggan
+- [ ] kuis interaktif untuk menilai kebutuhan pengunjung
+- [ ] penilaian kesiapan digital pengunjung dengan hasil skor
+- [ ] pernyataan aksesibilitas produk di halaman publik
+- [ ] halaman landing menyesuaikan negara pengunjung
+- [ ] mata uang harga mengikuti negara pengunjung secara otomatis
+- [ ] seksi liputan media dengan tautan artikel asli
+- [ ] jumlah pengguna aktif dinyatakan dengan sumber data
+- [ ] garansi layanan dinyatakan dengan syarat tertulis
+- [ ] halaman mitra resmi produk
 
 ## Urutan pengerjaan
 

@@ -36,7 +36,7 @@ Tujuannya: memberi AI pemahaman yang sama dengan manusia tentang apa yang dibang
 2. **Jangan menambah bagian.** Selalu enam.
 3. **Jangan klaim status tanpa bukti.** `Have` berarti item ada di produk berjalan dan berfungsi. Tidak terbukti berarti `Missing`.
 4. **Satu status per item, satu bagian per item.** `have` dan `missing` bersama harus memuat setiap item tepat sekali, dengan nama item persis; `order` hanya berisi item Missing. Validator error bila ada yang tidak cocok.
-5. **Jangan ubah angka resmi tanpa bukti.** Sekarang: 594 item, 38 Have, 556 Missing. Angka berubah hanya lewat pull request yang lolos `scripts/validate.py`.
+5. **Jangan ubah angka resmi tanpa bukti.** Sekarang: 790 item, 38 Have, 752 Missing. Angka berubah hanya lewat pull request yang lolos `scripts/validate.py`.
 6. **Ejaan harus identik** antara `data/checklist.json` dan `checklist/*.md`.
 7. **Satu pull request, satu topik.**
 
